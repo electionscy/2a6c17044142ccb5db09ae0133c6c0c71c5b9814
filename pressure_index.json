@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-07-19 22:16",
+  "generated_at": "2026-07-20 22:18",
   "today_index": 24.8,
   "today_risk": "LOW",
   "today_risk_color": "#16a34a",
   "forecast": [
     {
-      "date": "2026-07-19",
-      "day": "Σαβ",
+      "date": "2026-07-20",
+      "day": "Κυρ",
       "index": 24.8,
       "risk": "LOW",
       "risk_color": "#16a34a",
       "confidence": 1.0,
-      "wave_height": 0.48
-    },
-    {
-      "date": "2026-07-20",
-      "day": "Κυρ",
-      "index": 24.5,
-      "risk": "LOW",
-      "risk_color": "#16a34a",
-      "confidence": 0.91,
-      "wave_height": 0.4
+      "wave_height": 0.46
     },
     {
       "date": "2026-07-21",
       "day": "Δευ",
-      "index": 24.2,
+      "index": 24.5,
       "risk": "LOW",
       "risk_color": "#16a34a",
-      "confidence": 0.82,
-      "wave_height": 0.38
+      "confidence": 0.91,
+      "wave_height": 0.44
     },
     {
       "date": "2026-07-22",
       "day": "Τρι",
-      "index": 23.9,
+      "index": 24.2,
       "risk": "LOW",
       "risk_color": "#16a34a",
-      "confidence": 0.73,
-      "wave_height": 0.48
+      "confidence": 0.82,
+      "wave_height": 0.44
     },
     {
       "date": "2026-07-23",
       "day": "Τετ",
-      "index": 22.1,
+      "index": 22.4,
       "risk": "LOW",
       "risk_color": "#16a34a",
-      "confidence": 0.64,
-      "wave_height": 0.62
+      "confidence": 0.73,
+      "wave_height": 0.58
     },
     {
       "date": "2026-07-24",
       "day": "Πεμ",
-      "index": 21.8,
+      "index": 22.1,
       "risk": "LOW",
       "risk_color": "#16a34a",
-      "confidence": 0.55,
-      "wave_height": 1.16
+      "confidence": 0.64,
+      "wave_height": 1.14
     },
     {
       "date": "2026-07-25",
       "day": "Παρ",
-      "index": 19.5,
+      "index": 19.8,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
+      "confidence": 0.55,
+      "wave_height": 1.64
+    },
+    {
+      "date": "2026-07-26",
+      "day": "Σαβ",
+      "index": 21.5,
+      "risk": "LOW",
+      "risk_color": "#16a34a",
       "confidence": 0.46,
-      "wave_height": 1.44
+      "wave_height": 0.82
     }
   ],
   "components": {
