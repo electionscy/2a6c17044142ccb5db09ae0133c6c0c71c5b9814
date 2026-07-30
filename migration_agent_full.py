@@ -65,62 +65,60 @@ def cosine_similarity(vec1, vec2):
     """Calculate cosine similarity between two vectors"""
     if vec1 is None or vec2 is None or len(vec1) == 0 or len(vec2) == 0:
         return 0
-    
     dot_product = sum(a * b for a, b in zip(vec1, vec2))
     magnitude1 = math.sqrt(sum(a ** 2 for a in vec1))
     magnitude2 = math.sqrt(sum(b ** 2 for b in vec2))
-    
     if magnitude1 == 0 or magnitude2 == 0:
         return 0
-    
     return dot_product / (magnitude1 * magnitude2)
 
-def is_duplicate(new_summary, today_str):
+def is_duplicate(new_title, new_summary, today_str):
     """
-    Ελέγχει αν υπάρχει ήδη παρόμοιο signal σήμερα
-    Χρησιμοποιεί semantic similarity (embeddings) με threshold 0.80
+    Ελέγχει αν υπάρχει ήδη παρόμοιο signal στη βάση.
+    1) Exact title match σε ΟΛΗ τη βάση (γρήγορο)
+    2) Semantic similarity σήμερα (embeddings)
     """
     conn = sqlite3.connect(DB_FILE)
     cursor = conn.cursor()
-    
+
     try:
-        # Πάρε όλα τα summaries από σήμερα
+        # --- Έλεγχος 1: Exact title match σε ολόκληρη τη βάση ---
+        cursor.execute("SELECT COUNT(*) FROM signals WHERE title = ?", (new_title,))
+        if cursor.fetchone()[0] > 0:
+            print(f"  [DUP-TITLE] Υπάρχει ήδη: {new_title[:60]}")
+            return True
+
+        # --- Έλεγχος 2: Semantic similarity μόνο για σήμερα ---
         cursor.execute(
             "SELECT summary FROM signals WHERE date = ? LIMIT 100",
             (today_str,)
         )
         existing = cursor.fetchall()
-        
+
         if not existing:
             return False
-        
-        # Compute embedding του νέου summary
+
         new_emb = get_embedding(new_summary)
         if new_emb is None:
-            # Fallback σε word overlap αν το embedding αποτύχει
             new_words = set(new_summary.lower().split())
             for (ex_summary,) in existing:
                 ex_words = set(ex_summary.lower().split())
-                overlap = len(new_words & ex_words) / len(new_words | ex_words)
+                overlap = len(new_words & ex_words) / max(len(new_words | ex_words), 1)
                 if overlap > 0.65:
                     return True
             return False
-        
-        # Compare με όλα τα existing summaries
+
         for (ex_summary,) in existing:
             ex_emb = get_embedding(ex_summary)
             if ex_emb is None:
                 continue
-            
             similarity = cosine_similarity(new_emb, ex_emb)
-            
-            # Threshold: 0.80 (80% similarity = duplicate)
             if similarity >= 0.95:
-                print(f"  [DUP] Similarity {similarity:.1%} > 80%")
+                print(f"  [DUP-SEM] Similarity {similarity:.1%}")
                 return True
-        
+
         return False
-    
+
     finally:
         conn.close()
 
@@ -132,7 +130,7 @@ def init_db():
     """Initialize database"""
     conn = sqlite3.connect(DB_FILE)
     cursor = conn.cursor()
-    
+
     cursor.execute("""
         CREATE TABLE IF NOT EXISTS signals (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -148,39 +146,47 @@ def init_db():
             locations TEXT,
             category TEXT,
             confidence REAL,
+            link TEXT,
             created_at DATETIME DEFAULT CURRENT_TIMESTAMP
         )
     """)
-    
+
+    # Προσθήκη link column αν δεν υπάρχει (για παλιές βάσεις)
+    try:
+        cursor.execute("ALTER TABLE signals ADD COLUMN link TEXT")
+        print("✅ Προστέθηκε link column στη βάση")
+    except sqlite3.OperationalError:
+        pass  # Ήδη υπάρχει
+
     conn.commit()
     conn.close()
 
-def save_signal(date, source, title, summary, score, embedding=None, entities=None):
+def save_signal(date, source, title, summary, score, embedding=None, entities=None, link=None):
     """Save signal to database"""
     import json
     conn = sqlite3.connect(DB_FILE)
     cursor = conn.cursor()
-    
+
     try:
         embedding_blob = embedding.tobytes() if embedding is not None else None
-        
+
         countries = json.dumps(entities.get('countries', []), ensure_ascii=False) if entities else None
         people = json.dumps(entities.get('people', []), ensure_ascii=False) if entities else None
         organizations = json.dumps(entities.get('organizations', []), ensure_ascii=False) if entities else None
         locations = json.dumps(entities.get('locations', []), ensure_ascii=False) if entities else None
         category = entities.get('category', 'Other') if entities else None
         confidence = entities.get('confidence', 0.0) if entities else None
-        
+
         cursor.execute("""
-            INSERT OR IGNORE INTO signals 
+            INSERT OR IGNORE INTO signals
             (date, source, title, summary, score, embedding,
-             countries, people, organizations, locations, category, confidence)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+             countries, people, organizations, locations, category, confidence, link)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """, (date, source, title, summary, score, embedding_blob,
-              countries, people, organizations, locations, category, confidence))
-        
+              countries, people, organizations, locations, category, confidence, link))
+
         conn.commit()
-        return True
+        return cursor.rowcount > 0
     except sqlite3.IntegrityError:
         return False
     finally:
@@ -205,7 +211,6 @@ try:
 except Exception as _e:
     print("config.json load warning:", _e)
     KEYWORDS = []
-# Cyprus/Levant-specific fallback keywords μόνο
 KEYWORDS += ["migrant","smuggl","irregular","asylum seeker","coast guard","border crossing","deportat","detention"]
 KEYWORDS = list(dict.fromkeys(KEYWORDS))
 print(f"RSS feeds total: {len(RSS_FEEDS)} | keywords: {len(KEYWORDS)}")
@@ -214,22 +219,26 @@ def scan_rss():
     """Σάρωση RSS feeds για migration-related content"""
     today_str = datetime.now().strftime("%Y-%m-%d")
     count = 0
-    
+
     for feed_url in RSS_FEEDS:
         try:
             print(f"📡 Scanning {feed_url[:50]}...")
             feed = feedparser.parse(feed_url)
-            
+
             for entry in feed.entries[:20]:
-                title = entry.get('title', '')
+                title = entry.get('title', '').strip()
                 summary = entry.get('summary', '')[:500]
-                
+                link = entry.get('link', '') or entry.get('url', '')
+
+                if not title:
+                    continue
+
                 # Filter 1 — migration-related keywords
                 text_lower = (title + " " + summary).lower()
                 if not any(kw.lower() in text_lower for kw in KEYWORDS):
                     continue
 
-                # Filter 2 — geographic proximity (Levant/Cyprus corridor)
+                # Filter 2 — geographic proximity
                 GEO_TERMS = [
                     "cyprus", "κύπρος", "κυπρ",
                     "lebanon", "لبنان", "λίβανος",
@@ -248,29 +257,29 @@ def scan_rss():
                 ]
                 if not any(gt in text_lower for gt in GEO_TERMS):
                     continue
-                
-                # Check for duplicates
-                if is_duplicate(summary, today_str):
+
+                # Check for duplicates (title-based + semantic)
+                if is_duplicate(title, summary, today_str):
                     continue
-                
+
                 # Score με Gemini
                 score = score_signal(title, summary)
-                
+
                 # Get embedding
                 embedding = get_embedding(summary)
-                
+
                 # Extract entities
                 entities = extract_entities(title, summary)
                 print(f"  [CAT] {entities.get('category', 'Other')} | {entities.get('countries', [])}")
-                
+
                 # Save
-                if save_signal(today_str, urlparse(feed_url).netloc, title, summary, score, embedding, entities):
+                if save_signal(today_str, urlparse(feed_url).netloc, title, summary, score, embedding, entities, link):
                     count += 1
                     print(f"  ✅ Saved: {title[:60]}...")
-        
+
         except Exception as e:
             print(f"  ❌ Error scanning {feed_url}: {str(e)}")
-    
+
     return count
 
 # ═══════════════════════════════════════════════════════════════════════════
@@ -284,11 +293,10 @@ def score_signal(title, summary):
         Rate this migration-related signal from 1-10:
         Title: {title}
         Summary: {summary}
-        
+
         Scoring: 1-3 (low impact), 4-6 (medium), 7-10 (high impact)
         Reply with ONLY a number.
         """
-        
         response = gemini_model.generate_content(prompt)
         score_text = response.text.strip()
         return int(''.join(filter(str.isdigit, score_text[:2]))) or 5
@@ -304,26 +312,25 @@ def export_csv():
     conn = sqlite3.connect(DB_FILE)
     df = pd.read_sql("SELECT * FROM signals ORDER BY score DESC, date DESC", conn)
     conn.close()
-    
     df.to_csv(CSV_FILE, index=False)
     print(f"📊 Exported {len(df)} signals to {CSV_FILE}")
 
 def main():
     print("╔════════════════════════════════════════════╗")
     print("║  OSINT Migration Intelligence Agent (Β.1) ║")
-    print("║  Semantic Deduplication                   ║")
+    print("║  Semantic Deduplication + Title Check     ║")
     print("╚════════════════════════════════════════════╝")
-    
+
     init_db()
-    
+
     print("\n🔍 Scanning RSS feeds...")
     count = scan_rss()
-    
+
     print(f"\n✅ Added {count} new signals")
-    
+
     print("\n📊 Exporting to CSV...")
     export_csv()
-    
+
     print("\n✅ Done!")
 
 if __name__ == "__main__":

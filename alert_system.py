@@ -23,6 +23,11 @@ SMTP_PASS  = os.getenv("SMTP_PASS", "")
 RECIPIENTS = [
     "mixalispolidorou@gmail.com",
     "marketing@cypronetwork.com",
+    "crousos@mip.gov.cy",
+    "lkaoullas@mip.gov.cy",
+    "phadjinicolaou@mip.gov.cy",
+    "anikolaidou@pio.moi.gov.cy",
+    "sviolari@asylum.mip.gov.cy",
 ]
 
 ALERT_THRESHOLD = 8  # Score >= 8 → email
