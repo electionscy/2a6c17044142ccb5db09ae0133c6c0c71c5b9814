@@ -94,3 +94,6 @@
 2026-08-01 05:34:59,408 | WARNING | DTM API failed: No secrets found. Valid paths for a secrets.toml file or secret directories are: /home/agent/.streamlit/secrets.toml, /home/agent/migration_agent/.streamlit/secrets.toml
 2026-08-01 19:09:45,779 | INFO | Email sent: [Migration Alert] 2 High-Priority Signals — 2026-08-01
 2026-08-02 19:07:51,897 | INFO | Email sent: [Migration Alert] 3 High-Priority Signals — 2026-08-02
+2026-08-03 11:49:40,854 | INFO | DB load OK: 2191 records
+2026-08-03 11:49:44,569 | WARNING | DTM API failed: No secrets found. Valid paths for a secrets.toml file or secret directories are: /home/agent/.streamlit/secrets.toml, /home/agent/migration_agent/.streamlit/secrets.toml
+2026-08-03 19:11:11,108 | INFO | Email sent: [Migration Alert] 10 High-Priority Signals — 2026-08-03
