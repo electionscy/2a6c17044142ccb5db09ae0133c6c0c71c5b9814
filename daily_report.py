@@ -161,7 +161,7 @@ def generate_daily_report(target_date=None):
     # ── Pressure Index ──
     pdf.section_title("ΔΕΙΚΤΗΣ ΜΕΤΑΝΑΣΤΕΥΤΙΚΗΣ ΠΙΕΣΗΣ")
     pdf.set_font("Regular", "", 9)
-    pdf.cell(95, 7, f"Deiktis simeras: {pi_index}", new_x=XPos.RIGHT, new_y=YPos.TOP)
+    pdf.cell(95, 7, f"Δείκτης σήμερα: {pi_index}", new_x=XPos.RIGHT, new_y=YPos.TOP)
     pdf.cell(95, 7, f"Κατηγορία: {pi_risk}", new_x=XPos.LMARGIN, new_y=YPos.NEXT)
     pdf.ln(3)
 
