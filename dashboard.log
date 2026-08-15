@@ -128,3 +128,6 @@
 2026-08-14 19:13:50,734 | INFO | Email '[Migration Alert] 13 High-Priority Signals — 2026-08-14' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
 2026-08-14 19:13:50,751 | INFO | Attached: OSINT_Report_2026-08-14.pdf
 2026-08-14 19:13:53,178 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 14/08/2026' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
+2026-08-15 19:12:15,282 | ERROR | Email failed: (550, b'The associated domain with your API key is not verified. Please, create a new API key with full access or with a verified domain.')
+2026-08-15 19:12:15,290 | INFO | Attached: OSINT_Report_2026-08-15.pdf
+2026-08-15 19:12:17,711 | ERROR | Email failed: (550, b'The associated domain with your API key is not verified. Please, create a new API key with full access or with a verified domain.')
