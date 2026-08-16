@@ -54,8 +54,8 @@ load_env()
 # ── Config: Resend SMTP ──
 SMTP_HOST = os.getenv("SMTP_HOST", "smtp.resend.com")
 SMTP_PORT = int(os.getenv("SMTP_PORT", "465"))
-SMTP_USER = "resend"                       # κυριολεκτικά η λέξη "resend"
-SMTP_PASS = os.getenv("RESEND_API_KEY", "")  # το API key (re_...)
+SMTP_USER = os.getenv("SMTP_USER", "")
+SMTP_PASS = os.getenv("SMTP_PASS", "")
 
 MAIL_FROM = os.getenv("MAIL_FROM",
                       "OSINT Migration Intelligence <osint@cypronetwork.com>")

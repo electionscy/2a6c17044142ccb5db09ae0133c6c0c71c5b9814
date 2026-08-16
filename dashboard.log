@@ -131,3 +131,15 @@
 2026-08-15 19:12:15,282 | ERROR | Email failed: (550, b'The associated domain with your API key is not verified. Please, create a new API key with full access or with a verified domain.')
 2026-08-15 19:12:15,290 | INFO | Attached: OSINT_Report_2026-08-15.pdf
 2026-08-15 19:12:17,711 | ERROR | Email failed: (550, b'The associated domain with your API key is not verified. Please, create a new API key with full access or with a verified domain.')
+2026-08-16 06:19:34,211 | INFO | DB load OK: 2632 records
+2026-08-16 06:19:38,208 | WARNING | DTM API failed: No secrets found. Valid paths for a secrets.toml file or secret directories are: /home/agent/.streamlit/secrets.toml, /home/agent/migration_agent/.streamlit/secrets.toml
+2026-08-16 06:54:15,821 | WARNING | Δεν βρέθηκε report για 2026-08-16 — χρήση πιο πρόσφατου: 2026-08-15
+2026-08-16 06:54:15,830 | INFO | Attached: OSINT_Report_2026-08-15.pdf
+2026-08-16 06:54:15,967 | ERROR | Email failed: Connection unexpectedly closed
+2026-08-16 06:57:02,665 | ERROR | Email failed: Connection unexpectedly closed
+2026-08-16 06:59:01,048 | WARNING | Δεν βρέθηκε report για 2026-08-16 — χρήση πιο πρόσφατου: 2026-08-15
+2026-08-16 06:59:01,055 | INFO | Attached: OSINT_Report_2026-08-15.pdf
+2026-08-16 06:59:02,542 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 15/08/2026' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
+2026-08-16 19:11:30,779 | INFO | Email '[Migration Alert] 14 High-Priority Signals — 2026-08-16' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
+2026-08-16 19:11:30,797 | INFO | Attached: OSINT_Report_2026-08-16.pdf
+2026-08-16 19:11:32,430 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 16/08/2026' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
