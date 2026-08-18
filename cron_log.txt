@@ -23525,3 +23525,304 @@ baseline 2024) δινει αποτελεσματα συμβατα με την α
 [2026-08-17 19:13:11] ✅ Backup successful: backups/migration_data_2026-08-17_19-13-10.db
 [2026-08-17 19:13:11] Pushing to GitHub...
 [2026-08-17 19:13:11] Pushing to GitHub...
+[master ee74258] Auto-sync 2026-08-17 19:13:11
+ 10 files changed, 489 insertions(+), 42 deletions(-)
+ create mode 100644 reports/OSINT_Report_2026-08-17.pdf
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/electionscy/2a6c17044142ccb5db09ae0133c6c0c71c5b9814.git/'
+[2026-08-17 19:13:12] ⚠️  Origin push had issues
+[2026-08-17 19:13:12] ⚠️  Origin push had issues
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/electionscy/migration-agent-dashboard.git/'
+[2026-08-17 19:13:12] ⚠️  Dashboard push had issues
+[2026-08-17 19:13:12] ⚠️  Dashboard push had issues
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100      2 100      2   0      0     68      0                              0100      2 100      2   0      0     68      0                              0100      2 100      2   0      0     68      0                              0
+OK[2026-08-17 19:13:12] ✅ ALL TASKS COMPLETED
+[2026-08-17 19:13:12] ✅ ALL TASKS COMPLETED
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100      2 100      2   0      0     25      0                              0100      2 100      2   0      0     25      0                              0100      2 100      2   0      0     24      0                              0
+OK[2026-08-18 19:00:01] === OSINT ENGINE START ===
+[2026-08-18 19:00:01] === OSINT ENGINE START ===
+[2026-08-18 19:00:01] Starting RSS scan...
+[2026-08-18 19:00:01] Starting RSS scan...
+/home/agent/migration_agent/migration_agent_full.py:29: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading embedding model...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 30477.85it/s]
+RSS feeds total: 22 | keywords: 72
+╔════════════════════════════════════════════╗
+║  OSINT Migration Intelligence Agent (Β.1) ║
+║  Semantic Deduplication + Title Check     ║
+╚════════════════════════════════════════════╝
+
+🔍 Scanning RSS feeds...
+📡 Scanning https://npasyria.com/en/feed/...
+  [CAT] Humanitarian | ['Syria']
+  ✅ Saved: Syrian security forces arrest former regime major general ov...
+  [CAT] Other | ['Syria']
+  ✅ Saved: IAEA Director says Syria has tons of nuclear material...
+  [CAT] Other | ['Syria']
+  ✅ Saved: Syrian Ministry of Culture discusses cultural needs, proposa...
+  [CAT] Border Crisis | ['Israel', 'Syria']
+  ✅ Saved: Israeli force makes incursion near Beit Jinn in Damascus...
+  [CAT] Policy Change | ['Lebanon', 'Syria']
+  ✅ Saved: Lebanon to hand former Syrian regime general to Damascus...
+  [CAT] Other | ['Syria']
+  ✅ Saved: Internal Security, traffic police hold parade in Syria’s Kob...
+  [CAT] Other | ['Syria', 'Israel']
+  ✅ Saved: Syria condemns Israeli strikes on military airport in Idlib...
+  [CAT] Other | ['Syria']
+  ✅ Saved: Syria arrests senior ISIS military leader in Aleppo...
+  [CAT] Other | ['Syria']
+  ✅ Saved: Syria court sentences Bashar al-Assad’s cousin to death...
+  [CAT] Humanitarian | ['Syria']
+  ✅ Saved: Unidentified aircraft strike Abu al-Duhur airbase in Idlib...
+📡 Scanning https://english.enabbaladi.net/feed/...
+📡 Scanning https://syriadirect.org/feed/...
+  [DUP-TITLE] Υπάρχει ήδη: Syria’s wells run dry, old grievances run deep
+  [DUP-TITLE] Υπάρχει ήδη: Rushed justice won’t bury Syria’s past
+  [DUP-TITLE] Υπάρχει ήδη: The Plunder of Syria: Syria’s greatest archaeological losses
+  [DUP-TITLE] Υπάρχει ήδη: From Exile to Damascus: Our new chapter begins
+  [DUP-TITLE] Υπάρχει ήδη: ‘Waiting for chaos’: IS adapts under pressure, betting on th
+  [DUP-TITLE] Υπάρχει ήδη: Outside the plan: Urban growth outpaces roads and services i
+  [DUP-TITLE] Υπάρχει ήδη: The living and the dead return home to Afrin
+  [DUP-TITLE] Υπάρχει ήδη: ‘A repellent environment’: How Israel is reshaping life in s
+  [DUP-TITLE] Υπάρχει ήδη: Child recruitment persists despite SDF-Damascus integration 
+  [DUP-TITLE] Υπάρχει ήδη: Nationality law reform: Who has the ‘right to have rights’ i
+📡 Scanning https://daraj.media/feed/...
+📡 Scanning https://al-akhbar.com/rss...
+📡 Scanning https://megaphone.com.lb/feed/...
+📡 Scanning https://www.lebanon24.com/rss...
+📡 Scanning https://www.evrensel.net/rss/haber.xml...
+📡 Scanning https://bianet.org/rss/english...
+  [CAT] Other | ['Turkey', 'Israel', 'Syria']
+  ✅ Saved: Turkey condemns Israeli airstrikes on military airbase in Sy...
+  [CAT] Other | ['Turkey', 'Ukraine', 'US']
+  ✅ Saved: Turkey plans to send cluster munitions to Ukraine, US congre...
+  [DUP-TITLE] Υπάρχει ήδη: Nearly 4,000 prisoners could be released under Turkey’s Kurd
+  [DUP-TITLE] Υπάρχει ήδη: 'I chased people, not photographs
+  [DUP-TITLE] Υπάρχει ήδη: Education Ministry audits Armenian schools over enrollment o
+📡 Scanning https://www.turkishminute.com/feed/...
+  [CAT] Other | ['US', 'Israel', 'Syria', 'Turkey']
+  ✅ Saved: US rebukes Israel after strike on Syrian airbase linked to T...
+  [CAT] Policy Change | ['Turkey', 'Armenia']
+  ✅ Saved: Turkey probes Armenian schools over student admissions...
+  [CAT] Policy Change | ['Turkey', 'Iran', 'United States', 'Israel']
+  ✅ Saved: [OPINION] Erdoğan’s risky gamble: Could the Mecca Pact pull ...
+  [CAT] Other | ['Turkey']
+  ✅ Saved: AKP takes control of İzmir district as divided opposition pa...
+  [CAT] Other | ['Turkey']
+  ✅ Saved: Turkey seizes assets of 818 people over gang probes...
+  [CAT] Other | ['US', 'Turkey']
+  ✅ Saved: US political streamer Hasan Piker says Erdoğan’s rise brough...
+  [CAT] Policy Change | ['Turkey']
+  ✅ Saved: Health minister claims Turkey ranks 2nd worldwide in smoking...
+  [CAT] Policy Change | ['Turkey']
+  ✅ Saved: Turkey’s landmark PKK peace process law takes effect after p...
+📡 Scanning https://www.gazeteduvar.com.tr/rss...
+📡 Scanning https://www.dailysabah.com/rss...
+📡 Scanning https://www.hurriyetdailynews.com/rss...
+📡 Scanning https://www.madamasr.com/en/feed/...
+  [DUP-TITLE] Υπάρχει ήδη: ‘Privacy chaos’: From fraudulent SIM registration to biometr
+  [DUP-TITLE] Υπάρχει ήδη: Why Cairo didn’t turn up for the Quad defense pact party
+📡 Scanning https://egyptianstreets.com/feed/...
+  [CAT] Other | ['Egypt']
+  ✅ Saved: Sailing in Style: Inside Egypt’s New Wave of Luxury Nile Cru...
+  [DUP-TITLE] Υπάρχει ήδη: El-Sisi, Jared Kushner Stress Need to Uphold Gaza Ceasefire 
+  [DUP-TITLE] Υπάρχει ήδη: Crossing the Threshold, Where Two Worlds Meet  Gayer-Anderso
+  [DUP-TITLE] Υπάρχει ήδη: Egypt, Turkey Sign Cooperation Agreements in Alamein, Discus
+  [DUP-TITLE] Υπάρχει ήδη: Man Kills Four After Opening Fire on Ex-Wife’s Family Near C
+  [DUP-TITLE] Υπάρχει ήδη: Egypt Denies Killer of Family in New Cairo Was a Policeman
+  [DUP-TITLE] Υπάρχει ήδη: Egypt Is Now Giving Young People a Platform to Share Their I
+📡 Scanning https://www.thenewhumanitarian.org/rss...
+📡 Scanning https://feeds.bbci.co.uk/arabic/rss.xml...
+📡 Scanning https://www.aljazeera.com/xml/rss/all.xml...
+  [CAT] Other | ['Syria', 'Israel', 'Turkey']
+  ✅ Saved: Analysis: Syrian airbase attack is an Israeli message to Dam...
+📡 Scanning https://www.middleeasteye.net/rss...
+  [CAT] Other | ['Israel', 'Syria', 'United States']
+  ✅ Saved: Trump envoy 'deeply concerned' by Israeli strikes on Syrian ...
+  [CAT] Other | ['Turkey', 'Israel', 'Syria']
+  ✅ Saved: Turkey condemns Israeli air strikes on Syrian base...
+📡 Scanning https://www.al-monitor.com/rss...
+  [CAT] Other | ['Israel', 'Syria', 'Turkey', 'United States']
+  ✅ Saved: What we know about Israeli strikes on Syrian air base tied t...
+  [DUP-TITLE] Υπάρχει ήδη: What we know about Israeli strikes on Syrian air base tied t
+  [DUP-TITLE] Υπάρχει ήδη: What we know about Israeli strikes on Syrian air base tied t
+  [DUP-TITLE] Υπάρχει ήδη: What we know about Israeli strikes on Syrian air base tied t
+  [CAT] Other | ['Syria', 'US']
+  ✅ Saved: Syria announces capture of senior ISIS official near Manbij:...
+  [DUP-TITLE] Υπάρχει ήδη: Syria announces capture of senior ISIS official near Manbij:
+📡 Scanning https://www.infomigrants.net/en/rss...
+📡 Scanning https://arij.net/feed/...
+
+✅ Added 26 new signals
+
+📊 Exporting to CSV...
+📊 Exported 2729 signals to /home/agent/migration_agent/migration_data.csv
+
+✅ Done!
+[2026-08-18 19:05:19] ✅ RSS scan complete
+[2026-08-18 19:05:19] ✅ RSS scan complete
+[2026-08-18 19:05:19] Starting Telegram scan...
+[2026-08-18 19:05:19] Starting Telegram scan...
+[2026-08-18 19:10:19] ⚠️  Telegram scan had issues
+[2026-08-18 19:10:19] ⚠️  Telegram scan had issues
+[2026-08-18 19:10:19] Running entity extraction & Gemini enrichment...
+[2026-08-18 19:10:19] Running entity extraction & Gemini enrichment...
+Enriching 41 signals...
+✅ Enriched 41 signals
+[2026-08-18 19:14:03] ✅ Entity extraction complete
+[2026-08-18 19:14:03] ✅ Entity extraction complete
+[2026-08-18 19:14:03] Exporting CSV...
+[2026-08-18 19:14:03] Exporting CSV...
+Exported 2746 records to CSV
+[2026-08-18 19:14:04] Generating Migration Pressure Index...
+[2026-08-18 19:14:04] Generating Migration Pressure Index...
+✅ Pressure Index v2: 17.3 (MINIMAL)
+   Anchor (αφίξεις): 18.5 | Gate (ροές): 0.5 | Conflict: +8.0
+   Ρυθμός: ~200/μήνα vs baseline 565/μήνα
+   Αναφορές άμεσων ροών (14δ): 0
+   Transit/staging signals (14δ): 0 → bump +0
+
+   7-day forecast:
+   Δευ 2026-08-18 | █           17.3 | MINIMAL
+   Τρι 2026-08-19 | █           18.8 | MINIMAL
+   Τετ 2026-08-20 | █           18.8 | MINIMAL
+   Πεμ 2026-08-21 | █           18.8 | MINIMAL
+   Παρ 2026-08-22 | █           18.8 | MINIMAL
+   Σαβ 2026-08-23 | █           17.3 | MINIMAL
+   Κυρ 2026-08-24 | █           18.8 | MINIMAL
+[2026-08-18 19:14:04] ✅ Pressure Index complete
+[2026-08-18 19:14:04] ✅ Pressure Index complete
+[2026-08-18 19:14:04] Logging prediction for validation...
+[2026-08-18 19:14:04] Logging prediction for validation...
+
+╔══════════════════════════════════════════════════════════════╗
+║  ΕΠΙΚΥΡΩΣΗ ΜΟΝΤΕΛΟΥ — Δεικτης Μεταναστευτικης Πιεσης          ║
+╚══════════════════════════════════════════════════════════════╝
+
+================================================================
+1. ANCHOR CALIBRATION — εναντι πραγματικων ιστορικων αφιξεων
+================================================================
+Περιοδος                 Ρυθμος/μ  Anchor   Κατηγορια  Match
+----------------------------------------------------------------
+2022 (peak κρισης)           1792    85.0        HIGH     OK
+2023                          889    63.7    MODERATE     OK
+2024 (baseline)               567    50.1    MODERATE     OK
+2025 (Ιαν-Ιουλ ann.)          202    18.8     MINIMAL     OK
+----------------------------------------------------------------
+Συμφωνια κατηγοριων: 4/4 (100%)
+
+Ερμηνεια: Το anchor αναπαραγει σωστα τη σειρα και τις κατηγοριες
+κινδυνου των γνωστων ιστορικων περιοδων. Η βαθμονομηση (50 στο
+baseline 2024) δινει αποτελεσματα συμβατα με την αναδρομικη γνωση.
+
+================================================================
+2. SENSITIVITY ANALYSIS — ευρωστια στις παραμετρους
+================================================================
+Ερωτημα: αλλαζει το ΣΥΜΠΕΡΑΣΜΑ αν πειραξουμε τις 'αυθαιρετες'
+παραμετρους; Εξεταζουμε τον τρεχοντα ρυθμο (~200/μηνα).
+
+Σεναριο                            Anchor    Κατηγορια
+----------------------------------------------------------------
+Κεντρικο (baseline=565, coef=21)     18.5      MINIMAL
+
+Μεταβολη baseline ±20%:
+  baseline=452                          25.3          LOW
+  baseline=508                          21.8          LOW
+  baseline=565                          18.5      MINIMAL
+  baseline=621                          15.7      MINIMAL
+  baseline=678                          13.0      MINIMAL
+
+Μεταβολη coef ±30%:
+  coef=14.7                            28.0          LOW
+  coef=17.8                            23.3          LOW
+  coef=21                              18.5      MINIMAL
+  coef=24.1                            13.9      MINIMAL
+  coef=27.3                             9.1      MINIMAL
+
+Ευρος κατηγοριων σε ολο το grid (±20% baseline, ±30% coef): ['LOW', 'MINIMAL']
+
+✅ ΕΥΡΩΣΤΟ: Το συμπερασμα 'χαμηλη/ελαχιστη πιεση' παραμενει σταθερο
+   ακομα κι οταν πειραξουμε σημαντικα τις παραμετρους. Οι ακριβεις
+   τιμες (21, 565) ΔΕΝ ειναι κρισιμες — το μοντελο δεν ειναι ευθραυστο.
+
+================================================================
+3. PROSPECTIVE VALIDATION — καταγραφη προβλεψης
+================================================================
+✅ Καταγραφηκε η προβλεψη της 2026-08-18: index=17.3 (MINIMAL)
+   Συνολο καταγεγραμμενων προβλεψεων: 61
+
+Πως δουλευει η prospective επικυρωση:
+  • Καθε μερα καταγραφεται η προβλεψη (μαζι με την auto_run).
+  • Οταν γινονται γνωστες οι πραγματικες αφιξεις (μηνιαια, απο
+    UNHCR/CyStat), συμπληρωνεται το πεδιο 'actual_arrivals'.
+  • Μετα απο ~2-3 μηνες, συγκρινουμε προβλεψεις vs πραγματικοτητα
+    και υπολογιζουμε σφαλμα (MAE) — τοτε εχουμε ΠΡΑΓΜΑΤΙΚΗ επικυρωση.
+
+================================================================
+ΣΥΝΟΛΙΚΗ ΕΤΥΜΗΓΟΡΙΑ
+================================================================
+  Anchor calibration:  4/4 κατηγοριες σωστες
+  Ευρωστια:            ΝΑΙ (κατηγοριες: ['LOW', 'MINIMAL'])
+  Prospective log:     Ενεργο
+
+  Τι ΕΧΕΙ επικυρωθει: η βαθμονομηση του anchor (κυριαρχος παραγοντας)
+  ειναι συμβατη με ιστορικα δεδομενα ΚΑΙ ευρωστη στις παραμετρους.
+
+  Τι ΔΕΝ εχει επικυρωθει ακομα: η προγνωστικη ακριβεια του πληρους
+  μοντελου (gates) — απαιτει prospective δεδομενα 2-3 μηνων.
+
+[2026-08-18 19:14:05] ✅ Validation log updated
+[2026-08-18 19:14:05] ✅ Validation log updated
+[2026-08-18 19:14:05] Generating daily PDF report...
+[2026-08-18 19:14:05] Generating daily PDF report...
+✅ PDF: /home/agent/migration_agent/reports/OSINT_Report_2026-08-18.pdf (43 signals)
+[2026-08-18 19:14:05] ✅ Daily report complete
+[2026-08-18 19:14:05] ✅ Daily report complete
+[2026-08-18 19:14:05] Checking email alerts...
+[2026-08-18 19:14:05] Checking email alerts...
+
+── Φάση Δ: Email System (Resend) ──
+  Ώρα Κύπρου: 18/08/2026 22:14
+  Αποστολέας: OSINT Migration Intelligence <osint@cypronetwork.com>
+  Παραλήπτες: 7
+
+1. Έλεγχος high alerts (score ≥ 8)...
+  Βρέθηκαν 11 νέα high alerts — αποστολή email...
+  ✅ Στάλθηκε σε όλους τους 7 παραλήπτες
+
+2. Έλεγχος pressure index (≥ 50)...
+  Δείκτης 17.3 < 50 — δεν απαιτείται ειδοποίηση.
+
+3. Αποστολή Ημερήσιας Αναφοράς PDF...
+  Αποστολή αναφοράς 2026-08-18 (OSINT_Report_2026-08-18.pdf)...
+  ✅ Στάλθηκε σε όλους τους 7 παραλήπτες
+
+✅ Email system complete.
+[2026-08-18 19:14:10] ✅ Email alerts complete
+[2026-08-18 19:14:10] ✅ Email alerts complete
+[2026-08-18 19:14:10] === OSINT ENGINE END ===
+[2026-08-18 19:14:10] === OSINT ENGINE END ===
+[2026-08-18 19:14:10] Backing up database to B2...
+[2026-08-18 19:14:10] Backing up database to B2...
+[2026-08-18 19:14:10] Starting B2 backup...
+[2026-08-18 19:14:10] Starting B2 backup...
+[2026-08-18 19:14:11] Uploading to B2: backups/migration_data_2026-08-18_19-14-11.db
+[2026-08-18 19:14:11] Uploading to B2: backups/migration_data_2026-08-18_19-14-11.db
+[2026-08-18 19:14:12] ✅ Backup successful: backups/migration_data_2026-08-18_19-14-11.db
+[2026-08-18 19:14:12] ✅ Backup successful: backups/migration_data_2026-08-18_19-14-11.db
+[2026-08-18 19:14:12] Pushing to GitHub...
+[2026-08-18 19:14:12] Pushing to GitHub...
