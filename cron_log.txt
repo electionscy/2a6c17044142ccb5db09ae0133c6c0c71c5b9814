@@ -24442,3 +24442,976 @@ baseline 2024) δινει αποτελεσματα συμβατα με την α
 [2026-08-20 19:15:26] ✅ Backup successful: backups/migration_data_2026-08-20_19-15-25.db
 [2026-08-20 19:15:26] Pushing to GitHub...
 [2026-08-20 19:15:26] Pushing to GitHub...
+[master ef6af06] Auto-sync 2026-08-20 19:15:27
+ 10 files changed, 512 insertions(+), 46 deletions(-)
+ create mode 100644 reports/OSINT_Report_2026-08-20.pdf
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/electionscy/2a6c17044142ccb5db09ae0133c6c0c71c5b9814.git/'
+[2026-08-20 19:15:27] ⚠️  Origin push had issues
+[2026-08-20 19:15:27] ⚠️  Origin push had issues
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/electionscy/migration-agent-dashboard.git/'
+[2026-08-20 19:15:28] ⚠️  Dashboard push had issues
+[2026-08-20 19:15:28] ⚠️  Dashboard push had issues
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100      2 100      2   0      0     52      0                              0100      2 100      2   0      0     51      0                              0100      2 100      2   0      0     51      0                              0
+OK[2026-08-20 19:15:28] ✅ ALL TASKS COMPLETED
+[2026-08-20 19:15:28] ✅ ALL TASKS COMPLETED
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100      2 100      2   0      0     18      0                              0100      2 100      2   0      0     17      0                              0100      2 100      2   0      0     17      0                              0
+OK[2026-08-21 19:00:01] === OSINT ENGINE START ===
+[2026-08-21 19:00:01] === OSINT ENGINE START ===
+[2026-08-21 19:00:01] Starting RSS scan...
+[2026-08-21 19:00:01] Starting RSS scan...
+/home/agent/migration_agent/migration_agent_full.py:29: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading embedding model...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 43222.33it/s]
+RSS feeds total: 22 | keywords: 72
+╔════════════════════════════════════════════╗
+║  OSINT Migration Intelligence Agent (Β.1) ║
+║  Semantic Deduplication + Title Check     ║
+╚════════════════════════════════════════════╝
+
+🔍 Scanning RSS feeds...
+📡 Scanning https://npasyria.com/en/feed/...
+  [CAT] Humanitarian | ['Syria']
+  ✅ Saved: Syria’s Ghouta survivors’ group documents 1,466 chemical att...
+  [CAT] Other | ['Sweden', 'Syria']
+  ✅ Saved: Sword attack injures three at Swedish high school...
+  [CAT] Other | ['Syria', 'Israel', 'Pakistan']
+  ✅ Saved: Syrian FM rules out strategic Israel deal amid ongoing attac...
+  [DUP-SEM] Similarity 96.2%
+  [DUP-SEM] Similarity 95.8%
+  [CAT] Other | ['Syria']
+  ✅ Saved: Abdi remarks mark shift toward SDF integration – al-Hilali...
+  [CAT] Humanitarian | ['Russia', 'Ukraine', 'Syria']
+  ✅ Saved: Guterres condemns Russian strikes on Kyiv, urges de-escalati...
+  [CAT] Policy Change | ['Syria']
+  ✅ Saved: SDF commander Mazloum Abdi declares integration complete...
+  [DUP-TITLE] Υπάρχει ήδη: 184 displaced families return to Syria’s Idlib
+  [DUP-TITLE] Υπάρχει ήδη: Mazloum Abdi, Hasakah officials attend Qamishli centenary ce
+📡 Scanning https://english.enabbaladi.net/feed/...
+📡 Scanning https://syriadirect.org/feed/...
+  [DUP-TITLE] Υπάρχει ήδη: Ties of blood: The afterlife of Syria’s jihadist networks fr
+  [DUP-TITLE] Υπάρχει ήδη: Syria’s wells run dry, old grievances run deep
+  [DUP-TITLE] Υπάρχει ήδη: Rushed justice won’t bury Syria’s past
+  [DUP-TITLE] Υπάρχει ήδη: The Plunder of Syria: Syria’s greatest archaeological losses
+  [DUP-TITLE] Υπάρχει ήδη: From Exile to Damascus: Our new chapter begins
+  [DUP-TITLE] Υπάρχει ήδη: ‘Waiting for chaos’: IS adapts under pressure, betting on th
+  [DUP-TITLE] Υπάρχει ήδη: Outside the plan: Urban growth outpaces roads and services i
+  [DUP-TITLE] Υπάρχει ήδη: The living and the dead return home to Afrin
+  [DUP-TITLE] Υπάρχει ήδη: ‘A repellent environment’: How Israel is reshaping life in s
+  [DUP-TITLE] Υπάρχει ήδη: Child recruitment persists despite SDF-Damascus integration 
+📡 Scanning https://daraj.media/feed/...
+📡 Scanning https://al-akhbar.com/rss...
+📡 Scanning https://megaphone.com.lb/feed/...
+📡 Scanning https://www.lebanon24.com/rss...
+📡 Scanning https://www.evrensel.net/rss/haber.xml...
+📡 Scanning https://bianet.org/rss/english...
+  [CAT] Other | ['Turkey', 'Israel']
+  ✅ Saved: Turkey’s Bahçeli outlines plan to contain Israel involving w...
+  [CAT] Other | ['Turkey']
+  ✅ Saved: Turtle figurines found at 15,000-year-old ritual site in nor...
+  [CAT] Other | ['Turkey', 'Europe', 'Africa']
+  ✅ Saved: Dozens of migrating storks die on power lines in northwester...
+  [DUP-TITLE] Υπάρχει ήδη: Turkish military personnel were not at Syrian airbase 'durin
+  [DUP-TITLE] Υπάρχει ήδη: What does Israel's Abu al-Duhur attack mean?
+  [DUP-TITLE] Υπάρχει ήδη: Explosive drone hits police center in northeastern Turkey
+  [DUP-TITLE] Υπάρχει ήδη: Turkey condemns Israeli airstrikes on military airbase in Sy
+  [DUP-TITLE] Υπάρχει ήδη: Turkey plans to send cluster munitions to Ukraine, US congre
+📡 Scanning https://www.turkishminute.com/feed/...
+  [CAT] Other | ['Turkey', 'Israel', 'Syria']
+  ✅ Saved: Main opposition leader says Turkey united against Netanyahu ...
+  [CAT] Policy Change | ['Turkey']
+  ✅ Saved: Turkey fines Meta over curbs on pro-Palestinian posts...
+  [CAT] Policy Change | ['Syria', 'Turkey', 'Saudi Arabia', 'Pakistan']
+  ✅ Saved: Syria weighs joining Turkey-Saudi-Pakistan defense pact...
+  [CAT] Other | ['Turkey']
+  ✅ Saved: Mayor of CHP stronghold Eskişehir quits party for Özel’s New...
+  [CAT] Other | ['Turkey', 'Israel']
+  ✅ Saved: Turkey begins process for INTERPOL Red Notices for Netanyahu...
+  [CAT] Other | ['Turkey']
+  ✅ Saved: Turkey releases singer Mabel Matiz under travel ban in obsce...
+  [CAT] Humanitarian | ['Turkey', 'Qatar', 'Egypt', 'Israel', 'US']
+  ✅ Saved: Turkey, Qatar and Egypt warn Israeli strikes threaten Gaza c...
+  [CAT] Other | ['Turkey', 'Syria', 'Israel']
+  ✅ Saved: Turkey, Syria seek to avoid clash with Israel: report...
+  [CAT] Other | ['Turkey', 'Israel', 'Syria']
+  ✅ Saved: Bahçeli calls for suspension of Israel’s UN membership, prop...
+  [CAT] Other | ['Greece', 'Turkey']
+  ✅ Saved: Festival brings Greek exiles back to island home they never ...
+📡 Scanning https://www.gazeteduvar.com.tr/rss...
+📡 Scanning https://www.dailysabah.com/rss...
+📡 Scanning https://www.hurriyetdailynews.com/rss...
+📡 Scanning https://www.madamasr.com/en/feed/...
+  [DUP-TITLE] Υπάρχει ήδη: ‘Privacy chaos’: From fraudulent SIM registration to biometr
+📡 Scanning https://egyptianstreets.com/feed/...
+  [CAT] Other | ['Egypt']
+  ✅ Saved: Egypt Approves New Oil and Gas Free Zone in New Alamein...
+  [CAT] Other | ['Egypt']
+  ✅ Saved: Meet the Egyptian Programmer Who Invented a Robot Tour Guide...
+  [DUP-TITLE] Υπάρχει ήδη: Are Egyptian Workers Being Laid Off Across the UAE? Egypt Re
+  [DUP-TITLE] Υπάρχει ήδη: Egypt’s Nuclear Regulator Responds to Safety Concerns Over E
+  [DUP-TITLE] Υπάρχει ήδη: Sailing in Style: Inside Egypt’s New Wave of Luxury Nile Cru
+  [DUP-TITLE] Υπάρχει ήδη: El-Sisi, Jared Kushner Stress Need to Uphold Gaza Ceasefire 
+  [DUP-TITLE] Υπάρχει ήδη: Crossing the Threshold, Where Two Worlds Meet  Gayer-Anderso
+  [DUP-TITLE] Υπάρχει ήδη: Egypt, Turkey Sign Cooperation Agreements in Alamein, Discus
+📡 Scanning https://www.thenewhumanitarian.org/rss...
+📡 Scanning https://feeds.bbci.co.uk/arabic/rss.xml...
+📡 Scanning https://www.aljazeera.com/xml/rss/all.xml...
+📡 Scanning https://www.middleeasteye.net/rss...
+  [CAT] Policy Change | ['Turkey', 'Israel']
+  ✅ Saved: Turkey to seek Interpol notice for Netanyahu in Gaza flotill...
+  [CAT] Policy Change | ['Turkey', 'Egypt', 'Israel']
+  ✅ Saved: Middle Eastern powers condemn Israeli settlement policies, r...
+  [CAT] Policy Change | ['Turkey']
+  ✅ Saved: Turkey requests Interpol red notice for Netanyahu over Sumud...
+📡 Scanning https://www.al-monitor.com/rss...
+  [DUP-TITLE] Υπάρχει ήδη: Turkey to seek Interpol notice for Netanyahu in Gaza flotill
+  [CAT] Policy Change | ['Turkey', 'Israel', 'Syria']
+  ✅ Saved: Turkey seeks Interpol Red Notices for Netanyahu over Gaza fl...
+  [DUP-TITLE] Υπάρχει ήδη: Turkey seeks Interpol Red Notices for Netanyahu over Gaza fl
+  [DUP-TITLE] Υπάρχει ήδη: Turkey seeks Interpol Red Notices for Netanyahu over Gaza fl
+  [DUP-TITLE] Υπάρχει ήδη: Turkey seeks Interpol Red Notices for Netanyahu over Gaza fl
+📡 Scanning https://www.infomigrants.net/en/rss...
+📡 Scanning https://arij.net/feed/...
+
+✅ Added 25 new signals
+
+📊 Exporting to CSV...
+📊 Exported 2854 signals to /home/agent/migration_agent/migration_data.csv
+
+✅ Done!
+[2026-08-21 19:04:59] ✅ RSS scan complete
+[2026-08-21 19:04:59] ✅ RSS scan complete
+[2026-08-21 19:04:59] Starting Telegram scan...
+[2026-08-21 19:04:59] Starting Telegram scan...
+[2026-08-21 19:09:59] ⚠️  Telegram scan had issues
+[2026-08-21 19:09:59] ⚠️  Telegram scan had issues
+[2026-08-21 19:09:59] Running entity extraction & Gemini enrichment...
+[2026-08-21 19:09:59] Running entity extraction & Gemini enrichment...
+Enriching 41 signals...
+✅ Enriched 41 signals
+[2026-08-21 19:13:30] ✅ Entity extraction complete
+[2026-08-21 19:13:30] ✅ Entity extraction complete
+[2026-08-21 19:13:30] Exporting CSV...
+[2026-08-21 19:13:30] Exporting CSV...
+Exported 2861 records to CSV
+[2026-08-21 19:13:31] Generating Migration Pressure Index...
+[2026-08-21 19:13:31] Generating Migration Pressure Index...
+✅ Pressure Index v2: 18.8 (MINIMAL)
+   Anchor (αφίξεις): 18.5 | Gate (ροές): 0.5 | Conflict: +8.0
+   Ρυθμός: ~200/μήνα vs baseline 565/μήνα
+   Αναφορές άμεσων ροών (14δ): 0
+   Transit/staging signals (14δ): 0 → bump +0
+
+   7-day forecast:
+   Πεμ 2026-08-21 | █           18.8 | MINIMAL
+   Παρ 2026-08-22 | █           18.8 | MINIMAL
+   Σαβ 2026-08-23 | █           17.3 | MINIMAL
+   Κυρ 2026-08-24 | █           18.8 | MINIMAL
+   Δευ 2026-08-25 | █           18.8 | MINIMAL
+   Τρι 2026-08-26 | █           18.8 | MINIMAL
+   Τετ 2026-08-27 | █           18.8 | MINIMAL
+[2026-08-21 19:13:32] ✅ Pressure Index complete
+[2026-08-21 19:13:32] ✅ Pressure Index complete
+[2026-08-21 19:13:32] Logging prediction for validation...
+[2026-08-21 19:13:32] Logging prediction for validation...
+
+╔══════════════════════════════════════════════════════════════╗
+║  ΕΠΙΚΥΡΩΣΗ ΜΟΝΤΕΛΟΥ — Δεικτης Μεταναστευτικης Πιεσης          ║
+╚══════════════════════════════════════════════════════════════╝
+
+================================================================
+1. ANCHOR CALIBRATION — εναντι πραγματικων ιστορικων αφιξεων
+================================================================
+Περιοδος                 Ρυθμος/μ  Anchor   Κατηγορια  Match
+----------------------------------------------------------------
+2022 (peak κρισης)           1792    85.0        HIGH     OK
+2023                          889    63.7    MODERATE     OK
+2024 (baseline)               567    50.1    MODERATE     OK
+2025 (Ιαν-Ιουλ ann.)          202    18.8     MINIMAL     OK
+----------------------------------------------------------------
+Συμφωνια κατηγοριων: 4/4 (100%)
+
+Ερμηνεια: Το anchor αναπαραγει σωστα τη σειρα και τις κατηγοριες
+κινδυνου των γνωστων ιστορικων περιοδων. Η βαθμονομηση (50 στο
+baseline 2024) δινει αποτελεσματα συμβατα με την αναδρομικη γνωση.
+
+================================================================
+2. SENSITIVITY ANALYSIS — ευρωστια στις παραμετρους
+================================================================
+Ερωτημα: αλλαζει το ΣΥΜΠΕΡΑΣΜΑ αν πειραξουμε τις 'αυθαιρετες'
+παραμετρους; Εξεταζουμε τον τρεχοντα ρυθμο (~200/μηνα).
+
+Σεναριο                            Anchor    Κατηγορια
+----------------------------------------------------------------
+Κεντρικο (baseline=565, coef=21)     18.5      MINIMAL
+
+Μεταβολη baseline ±20%:
+  baseline=452                          25.3          LOW
+  baseline=508                          21.8          LOW
+  baseline=565                          18.5      MINIMAL
+  baseline=621                          15.7      MINIMAL
+  baseline=678                          13.0      MINIMAL
+
+Μεταβολη coef ±30%:
+  coef=14.7                            28.0          LOW
+  coef=17.8                            23.3          LOW
+  coef=21                              18.5      MINIMAL
+  coef=24.1                            13.9      MINIMAL
+  coef=27.3                             9.1      MINIMAL
+
+Ευρος κατηγοριων σε ολο το grid (±20% baseline, ±30% coef): ['LOW', 'MINIMAL']
+
+✅ ΕΥΡΩΣΤΟ: Το συμπερασμα 'χαμηλη/ελαχιστη πιεση' παραμενει σταθερο
+   ακομα κι οταν πειραξουμε σημαντικα τις παραμετρους. Οι ακριβεις
+   τιμες (21, 565) ΔΕΝ ειναι κρισιμες — το μοντελο δεν ειναι ευθραυστο.
+
+================================================================
+3. PROSPECTIVE VALIDATION — καταγραφη προβλεψης
+================================================================
+✅ Καταγραφηκε η προβλεψη της 2026-08-21: index=18.8 (MINIMAL)
+   Συνολο καταγεγραμμενων προβλεψεων: 64
+
+Πως δουλευει η prospective επικυρωση:
+  • Καθε μερα καταγραφεται η προβλεψη (μαζι με την auto_run).
+  • Οταν γινονται γνωστες οι πραγματικες αφιξεις (μηνιαια, απο
+    UNHCR/CyStat), συμπληρωνεται το πεδιο 'actual_arrivals'.
+  • Μετα απο ~2-3 μηνες, συγκρινουμε προβλεψεις vs πραγματικοτητα
+    και υπολογιζουμε σφαλμα (MAE) — τοτε εχουμε ΠΡΑΓΜΑΤΙΚΗ επικυρωση.
+
+================================================================
+ΣΥΝΟΛΙΚΗ ΕΤΥΜΗΓΟΡΙΑ
+================================================================
+  Anchor calibration:  4/4 κατηγοριες σωστες
+  Ευρωστια:            ΝΑΙ (κατηγοριες: ['LOW', 'MINIMAL'])
+  Prospective log:     Ενεργο
+
+  Τι ΕΧΕΙ επικυρωθει: η βαθμονομηση του anchor (κυριαρχος παραγοντας)
+  ειναι συμβατη με ιστορικα δεδομενα ΚΑΙ ευρωστη στις παραμετρους.
+
+  Τι ΔΕΝ εχει επικυρωθει ακομα: η προγνωστικη ακριβεια του πληρους
+  μοντελου (gates) — απαιτει prospective δεδομενα 2-3 μηνων.
+
+[2026-08-21 19:13:32] ✅ Validation log updated
+[2026-08-21 19:13:32] ✅ Validation log updated
+[2026-08-21 19:13:32] Generating daily PDF report...
+[2026-08-21 19:13:32] Generating daily PDF report...
+✅ PDF: /home/agent/migration_agent/reports/OSINT_Report_2026-08-21.pdf (32 signals)
+[2026-08-21 19:13:32] ✅ Daily report complete
+[2026-08-21 19:13:32] ✅ Daily report complete
+[2026-08-21 19:13:32] Checking email alerts...
+[2026-08-21 19:13:32] Checking email alerts...
+
+── Φάση Δ: Email System (Resend) ──
+  Ώρα Κύπρου: 21/08/2026 22:13
+  Αποστολέας: OSINT Migration Intelligence <osint@cypronetwork.com>
+  Παραλήπτες: 7
+
+1. Έλεγχος high alerts (score ≥ 8)...
+  Βρέθηκαν 11 νέα high alerts — αποστολή email...
+  ✅ Στάλθηκε σε όλους τους 7 παραλήπτες
+
+2. Έλεγχος pressure index (≥ 50)...
+  Δείκτης 18.8 < 50 — δεν απαιτείται ειδοποίηση.
+
+3. Αποστολή Ημερήσιας Αναφοράς PDF...
+  Αποστολή αναφοράς 2026-08-21 (OSINT_Report_2026-08-21.pdf)...
+  ✅ Στάλθηκε σε όλους τους 7 παραλήπτες
+
+✅ Email system complete.
+[2026-08-21 19:13:37] ✅ Email alerts complete
+[2026-08-21 19:13:37] ✅ Email alerts complete
+[2026-08-21 19:13:37] === OSINT ENGINE END ===
+[2026-08-21 19:13:37] === OSINT ENGINE END ===
+[2026-08-21 19:13:37] Backing up database to B2...
+[2026-08-21 19:13:37] Backing up database to B2...
+[2026-08-21 19:13:37] Starting B2 backup...
+[2026-08-21 19:13:37] Starting B2 backup...
+[2026-08-21 19:13:38] Uploading to B2: backups/migration_data_2026-08-21_19-13-38.db
+[2026-08-21 19:13:38] Uploading to B2: backups/migration_data_2026-08-21_19-13-38.db
+[2026-08-21 19:13:38] ❌ Backup failed: This call with these parameters is not allowed for this auth token
+[2026-08-21 19:13:38] ❌ Backup failed: This call with these parameters is not allowed for this auth token
+[2026-08-21 19:13:38] Traceback (most recent call last):
+  File "/home/agent/migration_agent/backup_to_b2.py", line 37, in <module>
+    bucket.upload_local_file(local_file=DB_FILE, file_name=remote_name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/logfury/_logfury/trace_call.py", line 86, in wrapper
+    return function(*wrapee_args, **wrapee_kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/version_utils.py", line 142, in wrapper
+    return func(*args, **kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/v2/bucket.py", line 89, in upload_local_file
+    return super().upload_local_file(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        local_file,
+        ^^^^^^^^^^^
+    ...<13 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/logfury/_logfury/trace_call.py", line 86, in wrapper
+    return function(*wrapee_args, **wrapee_kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/bucket.py", line 704, in upload_local_file
+    return self.concatenate(
+           ~~~~~~~~~~~~~~~~^
+        sources,
+        ^^^^^^^^
+    ...<9 lines>...
+        custom_upload_timestamp=custom_upload_timestamp,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/logfury/_logfury/trace_call.py", line 86, in wrapper
+    return function(*wrapee_args, **wrapee_kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/bucket.py", line 1238, in concatenate
+    return self.create_file(
+           ~~~~~~~~~~~~~~~~^
+        list(WriteIntent.wrap_sources_iterator(outbound_sources)),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<17 lines>...
+        content_language=content_language,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/logfury/_logfury/trace_call.py", line 86, in wrapper
+    return function(*wrapee_args, **wrapee_kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/bucket.py", line 1011, in create_file
+    return self._create_file(
+           ~~~~~~~~~~~~~~~~~^
+        self.api.services.emerger.emerge,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<18 lines>...
+        content_language=content_language,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/bucket.py", line 1158, in _create_file
+    return emerger_method(
+        self.id_,
+    ...<13 lines>...
+        **kwargs,
+    )
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/logfury/_logfury/trace_call.py", line 86, in wrapper
+    return function(*wrapee_args, **wrapee_kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/transfer/emerge/emerger.py", line 174, in emerge
+    return self._emerge(
+           ~~~~~~~~~~~~^
+        EmergePlanner.get_emerge_plan,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<14 lines>...
+        custom_upload_timestamp=custom_upload_timestamp,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/transfer/emerge/emerger.py", line 116, in _emerge
+    return self.emerge_executor.execute_emerge_plan(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        emerge_plan,
+        ^^^^^^^^^^^^
+    ...<12 lines>...
+        custom_upload_timestamp=custom_upload_timestamp,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/transfer/emerge/executor.py", line 82, in execute_emerge_plan
+    return execution.execute_plan(emerge_plan)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/transfer/emerge/executor.py", line 125, in execute_plan
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 450, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/transfer/outbound/upload_manager.py", line 218, in _upload_small_file
+    response = self.services.session.upload_file(
+        bucket_id,
+    ...<9 lines>...
+        custom_upload_timestamp=custom_upload_timestamp,
+    )
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/version_utils.py", line 142, in wrapper
+    return func(*args, **kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/v2/session.py", line 72, in upload_file
+    return super().upload_file(
+           ~~~~~~~~~~~~~~~~~~~^
+        bucket_id,
+        ^^^^^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 374, in upload_file
+    return self._wrap_token(
+           ~~~~~~~~~~~~~~~~^
+        self.raw_api.upload_file,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        custom_upload_timestamp=custom_upload_timestamp,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 473, in _wrap_token
+    return self._execute_with_auth_retry(partial_callback)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 486, in _execute_with_auth_retry
+    return callback()
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 566, in _upload_small
+    upload_url, upload_auth_token = self._get_upload_data(bucket_id)
+                                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 549, in _get_upload_data
+    response = self.get_upload_url(bucket_id)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 232, in get_upload_url
+    return self._wrap_default_token(self.raw_api.get_upload_url, bucket_id)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 467, in _wrap_default_token
+    return self._wrap_token(raw_api_method, TokenType.API, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 473, in _wrap_token
+    return self._execute_with_auth_retry(partial_callback)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 486, in _execute_with_auth_retry
+    return callback()
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 478, in _api_token_callback
+    return raw_api_method(api_url, account_auth_token, *args, **kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/raw_api.py", line 742, in get_upload_url
+    return self._post_json(api_url, 'b2_get_upload_url', account_auth_token, bucketId=bucket_id)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/raw_api.py", line 558, in _post_json
+    return self.b2_http.post_json_return_json(url, headers, params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 387, in post_json_return_json
+    return self.post_content_return_json(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        url,
+        ^^^^
+    ...<7 lines>...
+        _timeout=timeout,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 357, in post_content_return_json
+    return self.request_content_return_json(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        'POST', url, headers, data, try_count, post_params, _timeout=_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 313, in request_content_return_json
+    response = self.request(
+        method,
+    ...<5 lines>...
+        _timeout=_timeout,
+    )
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 283, in request
+    return self._translate_and_retry(do_request, try_count, params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 595, in _translate_and_retry
+    return cls._translate_errors(fcn, post_params)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/v2/b2http.py", line 22, in _translate_errors
+    return super()._translate_errors(fcn, post_params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 519, in _translate_errors
+    raise interpret_b2_error(
+    ...<5 lines>...
+    )
+b2sdk._internal.exception.AccessDenied: This call with these parameters is not allowed for this auth token
+
+[2026-08-21 19:13:38] Traceback (most recent call last):
+  File "/home/agent/migration_agent/backup_to_b2.py", line 37, in <module>
+    bucket.upload_local_file(local_file=DB_FILE, file_name=remote_name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/logfury/_logfury/trace_call.py", line 86, in wrapper
+    return function(*wrapee_args, **wrapee_kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/version_utils.py", line 142, in wrapper
+    return func(*args, **kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/v2/bucket.py", line 89, in upload_local_file
+    return super().upload_local_file(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        local_file,
+        ^^^^^^^^^^^
+    ...<13 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/logfury/_logfury/trace_call.py", line 86, in wrapper
+    return function(*wrapee_args, **wrapee_kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/bucket.py", line 704, in upload_local_file
+    return self.concatenate(
+           ~~~~~~~~~~~~~~~~^
+        sources,
+        ^^^^^^^^
+    ...<9 lines>...
+        custom_upload_timestamp=custom_upload_timestamp,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/logfury/_logfury/trace_call.py", line 86, in wrapper
+    return function(*wrapee_args, **wrapee_kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/bucket.py", line 1238, in concatenate
+    return self.create_file(
+           ~~~~~~~~~~~~~~~~^
+        list(WriteIntent.wrap_sources_iterator(outbound_sources)),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<17 lines>...
+        content_language=content_language,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/logfury/_logfury/trace_call.py", line 86, in wrapper
+    return function(*wrapee_args, **wrapee_kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/bucket.py", line 1011, in create_file
+    return self._create_file(
+           ~~~~~~~~~~~~~~~~~^
+        self.api.services.emerger.emerge,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<18 lines>...
+        content_language=content_language,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/bucket.py", line 1158, in _create_file
+    return emerger_method(
+        self.id_,
+    ...<13 lines>...
+        **kwargs,
+    )
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/logfury/_logfury/trace_call.py", line 86, in wrapper
+    return function(*wrapee_args, **wrapee_kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/transfer/emerge/emerger.py", line 174, in emerge
+    return self._emerge(
+           ~~~~~~~~~~~~^
+        EmergePlanner.get_emerge_plan,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<14 lines>...
+        custom_upload_timestamp=custom_upload_timestamp,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/transfer/emerge/emerger.py", line 116, in _emerge
+    return self.emerge_executor.execute_emerge_plan(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        emerge_plan,
+        ^^^^^^^^^^^^
+    ...<12 lines>...
+        custom_upload_timestamp=custom_upload_timestamp,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/transfer/emerge/executor.py", line 82, in execute_emerge_plan
+    return execution.execute_plan(emerge_plan)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/transfer/emerge/executor.py", line 125, in execute_plan
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 450, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/transfer/outbound/upload_manager.py", line 218, in _upload_small_file
+    response = self.services.session.upload_file(
+        bucket_id,
+    ...<9 lines>...
+        custom_upload_timestamp=custom_upload_timestamp,
+    )
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/version_utils.py", line 142, in wrapper
+    return func(*args, **kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/v2/session.py", line 72, in upload_file
+    return super().upload_file(
+           ~~~~~~~~~~~~~~~~~~~^
+        bucket_id,
+        ^^^^^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 374, in upload_file
+    return self._wrap_token(
+           ~~~~~~~~~~~~~~~~^
+        self.raw_api.upload_file,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        custom_upload_timestamp=custom_upload_timestamp,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 473, in _wrap_token
+    return self._execute_with_auth_retry(partial_callback)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 486, in _execute_with_auth_retry
+    return callback()
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 566, in _upload_small
+    upload_url, upload_auth_token = self._get_upload_data(bucket_id)
+                                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 549, in _get_upload_data
+    response = self.get_upload_url(bucket_id)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 232, in get_upload_url
+    return self._wrap_default_token(self.raw_api.get_upload_url, bucket_id)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 467, in _wrap_default_token
+    return self._wrap_token(raw_api_method, TokenType.API, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 473, in _wrap_token
+    return self._execute_with_auth_retry(partial_callback)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 486, in _execute_with_auth_retry
+    return callback()
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/session.py", line 478, in _api_token_callback
+    return raw_api_method(api_url, account_auth_token, *args, **kwargs)
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/raw_api.py", line 742, in get_upload_url
+    return self._post_json(api_url, 'b2_get_upload_url', account_auth_token, bucketId=bucket_id)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/raw_api.py", line 558, in _post_json
+    return self.b2_http.post_json_return_json(url, headers, params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 387, in post_json_return_json
+    return self.post_content_return_json(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        url,
+        ^^^^
+    ...<7 lines>...
+        _timeout=timeout,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 357, in post_content_return_json
+    return self.request_content_return_json(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        'POST', url, headers, data, try_count, post_params, _timeout=_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 313, in request_content_return_json
+    response = self.request(
+        method,
+    ...<5 lines>...
+        _timeout=_timeout,
+    )
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 283, in request
+    return self._translate_and_retry(do_request, try_count, params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 595, in _translate_and_retry
+    return cls._translate_errors(fcn, post_params)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/v2/b2http.py", line 22, in _translate_errors
+    return super()._translate_errors(fcn, post_params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/agent/migration_agent/.venv/lib/python3.14/site-packages/b2sdk/_internal/b2http.py", line 519, in _translate_errors
+    raise interpret_b2_error(
+    ...<5 lines>...
+    )
+b2sdk._internal.exception.AccessDenied: This call with these parameters is not allowed for this auth token
+
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100      2 100      2   0      0     30      0                              0100      2 100      2   0      0     30      0                              0100      2 100      2   0      0     30      0                              0
+OK[2026-08-22 19:00:01] === OSINT ENGINE START ===
+[2026-08-22 19:00:01] === OSINT ENGINE START ===
+[2026-08-22 19:00:01] Starting RSS scan...
+[2026-08-22 19:00:01] Starting RSS scan...
+/home/agent/migration_agent/migration_agent_full.py:29: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading embedding model...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8522.57it/s]
+RSS feeds total: 22 | keywords: 72
+╔════════════════════════════════════════════╗
+║  OSINT Migration Intelligence Agent (Β.1) ║
+║  Semantic Deduplication + Title Check     ║
+╚════════════════════════════════════════════╝
+
+🔍 Scanning RSS feeds...
+📡 Scanning https://npasyria.com/en/feed/...
+  [CAT] Policy Change | ['Syria']
+  ✅ Saved: SDF’s Abdi says progress made on Kurdish-language education ...
+  [CAT] Humanitarian | ['Syria']
+  ✅ Saved: 16,000 families return to Syria’s Afrin, but shelter centers...
+  [CAT] Other | ['Israel', 'Syria']
+  ✅ Saved: Israeli drone strike injures person in Damascus countryside...
+  [CAT] Policy Change | ['Syria', 'US', 'Turkey', 'Lebanon']
+  ✅ Saved: Barrack says SDF integration with Syria still needs politica...
+  [CAT] Other | ['Syria', 'France']
+  ✅ Saved: Syria, France renew push for chemical weapons accountability...
+  [DUP-TITLE] Υπάρχει ήδη: Syria’s Ghouta survivors’ group documents 1,466 chemical att
+  [DUP-TITLE] Υπάρχει ήδη: Sword attack injures three at Swedish high school
+  [DUP-TITLE] Υπάρχει ήδη: Syrian FM rules out strategic Israel deal amid ongoing attac
+  [CAT] Other | ['Syria', 'Israel']
+  ✅ Saved: UN warns of concerning Israeli escalation in Syria, urges re...
+  [CAT] Humanitarian | ['Syria']
+  ✅ Saved: Syria renews pledge to hold Ghouta chemical attackers accoun...
+📡 Scanning https://english.enabbaladi.net/feed/...
+📡 Scanning https://syriadirect.org/feed/...
+  [DUP-TITLE] Υπάρχει ήδη: Ties of blood: The afterlife of Syria’s jihadist networks fr
+  [DUP-TITLE] Υπάρχει ήδη: Syria’s wells run dry, old grievances run deep
+  [DUP-TITLE] Υπάρχει ήδη: Rushed justice won’t bury Syria’s past
+  [DUP-TITLE] Υπάρχει ήδη: The Plunder of Syria: Syria’s greatest archaeological losses
+  [DUP-TITLE] Υπάρχει ήδη: From Exile to Damascus: Our new chapter begins
+  [DUP-TITLE] Υπάρχει ήδη: ‘Waiting for chaos’: IS adapts under pressure, betting on th
+  [DUP-TITLE] Υπάρχει ήδη: Outside the plan: Urban growth outpaces roads and services i
+  [DUP-TITLE] Υπάρχει ήδη: The living and the dead return home to Afrin
+  [DUP-TITLE] Υπάρχει ήδη: ‘A repellent environment’: How Israel is reshaping life in s
+  [DUP-TITLE] Υπάρχει ήδη: Child recruitment persists despite SDF-Damascus integration 
+📡 Scanning https://daraj.media/feed/...
+📡 Scanning https://al-akhbar.com/rss...
+📡 Scanning https://megaphone.com.lb/feed/...
+📡 Scanning https://www.lebanon24.com/rss...
+📡 Scanning https://www.evrensel.net/rss/haber.xml...
+📡 Scanning https://bianet.org/rss/english...
+  [DUP-TITLE] Υπάρχει ήδη: Turtle figurines found at 15,000-year-old ritual site in nor
+  [DUP-TITLE] Υπάρχει ήδη: Dozens of migrating storks die on power lines in northwester
+  [DUP-TITLE] Υπάρχει ήδη: Turkish military personnel were not at Syrian airbase 'durin
+  [DUP-TITLE] Υπάρχει ήδη: What does Israel's Abu al-Duhur attack mean?
+  [DUP-TITLE] Υπάρχει ήδη: Explosive drone hits police center in northeastern Turkey
+  [DUP-TITLE] Υπάρχει ήδη: Turkey condemns Israeli airstrikes on military airbase in Sy
+  [DUP-TITLE] Υπάρχει ήδη: Turkey plans to send cluster munitions to Ukraine, US congre
+📡 Scanning https://www.turkishminute.com/feed/...
+  [CAT] Other | ['Turkey']
+  ✅ Saved: Turkey detains 9 after mine collapse kills 1 worker, injures...
+  [CAT] Other | ['US', 'Israel', 'Turkey', 'Syria', 'Iraq']
+  ✅ Saved: US ambassador says Israel may have sought to ‘bait’ Turkey w...
+  [CAT] Other | ['Turkey']
+  ✅ Saved: Turkey fines 9 digital subscription companies $3.6 million...
+  [CAT] Other | ['Turkey', 'Israel']
+  ✅ Saved: Erdoğan, Netanyahu trade insults after Turkey seeks INTERPOL...
+  [DUP-TITLE] Υπάρχει ήδη: Main opposition leader says Turkey united against Netanyahu 
+  [DUP-TITLE] Υπάρχει ήδη: Turkey fines Meta over curbs on pro-Palestinian posts
+  [DUP-TITLE] Υπάρχει ήδη: Syria weighs joining Turkey-Saudi-Pakistan defense pact
+  [DUP-TITLE] Υπάρχει ήδη: Mayor of CHP stronghold Eskişehir quits party for Özel’s New
+  [DUP-TITLE] Υπάρχει ήδη: Turkey begins process for INTERPOL Red Notices for Netanyahu
+  [DUP-TITLE] Υπάρχει ήδη: Turkey releases singer Mabel Matiz under travel ban in obsce
+📡 Scanning https://www.gazeteduvar.com.tr/rss...
+📡 Scanning https://www.dailysabah.com/rss...
+📡 Scanning https://www.hurriyetdailynews.com/rss...
+📡 Scanning https://www.madamasr.com/en/feed/...
+  [DUP-TITLE] Υπάρχει ήδη: ‘Privacy chaos’: From fraudulent SIM registration to biometr
+📡 Scanning https://egyptianstreets.com/feed/...
+  [DUP-TITLE] Υπάρχει ήδη: Egypt Approves New Oil and Gas Free Zone in New Alamein
+  [DUP-TITLE] Υπάρχει ήδη: Meet the Egyptian Programmer Who Invented a Robot Tour Guide
+  [DUP-TITLE] Υπάρχει ήδη: Are Egyptian Workers Being Laid Off Across the UAE? Egypt Re
+  [DUP-TITLE] Υπάρχει ήδη: Egypt’s Nuclear Regulator Responds to Safety Concerns Over E
+  [DUP-TITLE] Υπάρχει ήδη: Sailing in Style: Inside Egypt’s New Wave of Luxury Nile Cru
+  [DUP-TITLE] Υπάρχει ήδη: El-Sisi, Jared Kushner Stress Need to Uphold Gaza Ceasefire 
+  [DUP-TITLE] Υπάρχει ήδη: Crossing the Threshold, Where Two Worlds Meet  Gayer-Anderso
+  [DUP-TITLE] Υπάρχει ήδη: Egypt, Turkey Sign Cooperation Agreements in Alamein, Discus
+📡 Scanning https://www.thenewhumanitarian.org/rss...
+📡 Scanning https://feeds.bbci.co.uk/arabic/rss.xml...
+📡 Scanning https://www.aljazeera.com/xml/rss/all.xml...
+  [CAT] Policy Change | ['Israel', 'Turkiye', 'Syria']
+  ✅ Saved: Israel, Turkiye and the new regional reordering...
+  [CAT] Humanitarian | ['Israel', 'Syria']
+  ✅ Saved: Israeli drone strike on ‘civilian vehicle’ injures several i...
+📡 Scanning https://www.middleeasteye.net/rss...
+  [CAT] Other | ['Israel', 'Turkey']
+  ✅ Saved: Israel has no intention of escalating tensions with Turkey, ...
+  [CAT] Humanitarian | ['Syria']
+  ✅ Saved: Blast on security forces’ bus near Damascus causes injuries...
+  [CAT] Humanitarian | ['Israel', 'Lebanon']
+  ✅ Saved: Israeli forces reportedly use phosphorus shells in attacks o...
+  [CAT] Humanitarian | ['Syria', 'Israel']
+  ✅ Saved: Syria condemns Israeli strike on 'civilian vehicle' near Dam...
+  [DUP-TITLE] Υπάρχει ήδη: Israeli forces reportedly use phosphorus shells in attacks o
+  [CAT] Other | ['Israel', 'Syria', 'Turkey']
+  ✅ Saved: Israel says Syria air base strike motivated by alleged Turki...
+  [CAT] Humanitarian | ['Israel', 'Syria']
+  ✅ Saved: Israeli army claims attack in southern Syria...
+  [CAT] Humanitarian | ['Israel', 'Syria']
+  ✅ Saved: Israeli drone strike in Syria wounds at least one person...
+  [CAT] Policy Change | ['US', 'Turkey', 'Israel', 'Syria']
+  ✅ Saved: US ambassador to Turkey breaks with Washington on Israel's o...
+📡 Scanning https://www.al-monitor.com/rss...
+  [DUP-TITLE] Υπάρχει ήδη: Turkey to seek Interpol notice for Netanyahu in Gaza flotill
+📡 Scanning https://www.infomigrants.net/en/rss...
+📡 Scanning https://arij.net/feed/...
+
+✅ Added 21 new signals
+
+📊 Exporting to CSV...
+📊 Exported 2882 signals to /home/agent/migration_agent/migration_data.csv
+
+✅ Done!
+[2026-08-22 19:04:03] ✅ RSS scan complete
+[2026-08-22 19:04:03] ✅ RSS scan complete
+[2026-08-22 19:04:03] Starting Telegram scan...
+[2026-08-22 19:04:03] Starting Telegram scan...
+[2026-08-22 19:09:03] ⚠️  Telegram scan had issues
+[2026-08-22 19:09:03] ⚠️  Telegram scan had issues
+[2026-08-22 19:09:03] Running entity extraction & Gemini enrichment...
+[2026-08-22 19:09:03] Running entity extraction & Gemini enrichment...
+Enriching 34 signals...
+✅ Enriched 34 signals
+[2026-08-22 19:12:04] ✅ Entity extraction complete
+[2026-08-22 19:12:04] ✅ Entity extraction complete
+[2026-08-22 19:12:04] Exporting CSV...
+[2026-08-22 19:12:04] Exporting CSV...
+Exported 2898 records to CSV
+[2026-08-22 19:12:04] Generating Migration Pressure Index...
+[2026-08-22 19:12:04] Generating Migration Pressure Index...
+✅ Pressure Index v2: 18.8 (MINIMAL)
+   Anchor (αφίξεις): 18.5 | Gate (ροές): 0.5 | Conflict: +8.0
+   Ρυθμός: ~200/μήνα vs baseline 565/μήνα
+   Αναφορές άμεσων ροών (14δ): 0
+   Transit/staging signals (14δ): 0 → bump +0
+
+   7-day forecast:
+   Παρ 2026-08-22 | █           18.8 | MINIMAL
+   Σαβ 2026-08-23 | █           17.3 | MINIMAL
+   Κυρ 2026-08-24 | █           17.3 | MINIMAL
+   Δευ 2026-08-25 | █           18.8 | MINIMAL
+   Τρι 2026-08-26 | █           18.8 | MINIMAL
+   Τετ 2026-08-27 | █           18.8 | MINIMAL
+   Πεμ 2026-08-28 | █           18.8 | MINIMAL
+[2026-08-22 19:12:06] ✅ Pressure Index complete
+[2026-08-22 19:12:06] ✅ Pressure Index complete
+[2026-08-22 19:12:06] Logging prediction for validation...
+[2026-08-22 19:12:06] Logging prediction for validation...
+
+╔══════════════════════════════════════════════════════════════╗
+║  ΕΠΙΚΥΡΩΣΗ ΜΟΝΤΕΛΟΥ — Δεικτης Μεταναστευτικης Πιεσης          ║
+╚══════════════════════════════════════════════════════════════╝
+
+================================================================
+1. ANCHOR CALIBRATION — εναντι πραγματικων ιστορικων αφιξεων
+================================================================
+Περιοδος                 Ρυθμος/μ  Anchor   Κατηγορια  Match
+----------------------------------------------------------------
+2022 (peak κρισης)           1792    85.0        HIGH     OK
+2023                          889    63.7    MODERATE     OK
+2024 (baseline)               567    50.1    MODERATE     OK
+2025 (Ιαν-Ιουλ ann.)          202    18.8     MINIMAL     OK
+----------------------------------------------------------------
+Συμφωνια κατηγοριων: 4/4 (100%)
+
+Ερμηνεια: Το anchor αναπαραγει σωστα τη σειρα και τις κατηγοριες
+κινδυνου των γνωστων ιστορικων περιοδων. Η βαθμονομηση (50 στο
+baseline 2024) δινει αποτελεσματα συμβατα με την αναδρομικη γνωση.
+
+================================================================
+2. SENSITIVITY ANALYSIS — ευρωστια στις παραμετρους
+================================================================
+Ερωτημα: αλλαζει το ΣΥΜΠΕΡΑΣΜΑ αν πειραξουμε τις 'αυθαιρετες'
+παραμετρους; Εξεταζουμε τον τρεχοντα ρυθμο (~200/μηνα).
+
+Σεναριο                            Anchor    Κατηγορια
+----------------------------------------------------------------
+Κεντρικο (baseline=565, coef=21)     18.5      MINIMAL
+
+Μεταβολη baseline ±20%:
+  baseline=452                          25.3          LOW
+  baseline=508                          21.8          LOW
+  baseline=565                          18.5      MINIMAL
+  baseline=621                          15.7      MINIMAL
+  baseline=678                          13.0      MINIMAL
+
+Μεταβολη coef ±30%:
+  coef=14.7                            28.0          LOW
+  coef=17.8                            23.3          LOW
+  coef=21                              18.5      MINIMAL
+  coef=24.1                            13.9      MINIMAL
+  coef=27.3                             9.1      MINIMAL
+
+Ευρος κατηγοριων σε ολο το grid (±20% baseline, ±30% coef): ['LOW', 'MINIMAL']
+
+✅ ΕΥΡΩΣΤΟ: Το συμπερασμα 'χαμηλη/ελαχιστη πιεση' παραμενει σταθερο
+   ακομα κι οταν πειραξουμε σημαντικα τις παραμετρους. Οι ακριβεις
+   τιμες (21, 565) ΔΕΝ ειναι κρισιμες — το μοντελο δεν ειναι ευθραυστο.
+
+================================================================
+3. PROSPECTIVE VALIDATION — καταγραφη προβλεψης
+================================================================
+✅ Καταγραφηκε η προβλεψη της 2026-08-22: index=18.8 (MINIMAL)
+   Συνολο καταγεγραμμενων προβλεψεων: 65
+
+Πως δουλευει η prospective επικυρωση:
+  • Καθε μερα καταγραφεται η προβλεψη (μαζι με την auto_run).
+  • Οταν γινονται γνωστες οι πραγματικες αφιξεις (μηνιαια, απο
+    UNHCR/CyStat), συμπληρωνεται το πεδιο 'actual_arrivals'.
+  • Μετα απο ~2-3 μηνες, συγκρινουμε προβλεψεις vs πραγματικοτητα
+    και υπολογιζουμε σφαλμα (MAE) — τοτε εχουμε ΠΡΑΓΜΑΤΙΚΗ επικυρωση.
+
+================================================================
+ΣΥΝΟΛΙΚΗ ΕΤΥΜΗΓΟΡΙΑ
+================================================================
+  Anchor calibration:  4/4 κατηγοριες σωστες
+  Ευρωστια:            ΝΑΙ (κατηγοριες: ['LOW', 'MINIMAL'])
+  Prospective log:     Ενεργο
+
+  Τι ΕΧΕΙ επικυρωθει: η βαθμονομηση του anchor (κυριαρχος παραγοντας)
+  ειναι συμβατη με ιστορικα δεδομενα ΚΑΙ ευρωστη στις παραμετρους.
+
+  Τι ΔΕΝ εχει επικυρωθει ακομα: η προγνωστικη ακριβεια του πληρους
+  μοντελου (gates) — απαιτει prospective δεδομενα 2-3 μηνων.
+
+[2026-08-22 19:12:06] ✅ Validation log updated
+[2026-08-22 19:12:06] ✅ Validation log updated
+[2026-08-22 19:12:06] Generating daily PDF report...
+[2026-08-22 19:12:06] Generating daily PDF report...
+✅ PDF: /home/agent/migration_agent/reports/OSINT_Report_2026-08-22.pdf (37 signals)
+[2026-08-22 19:12:06] ✅ Daily report complete
+[2026-08-22 19:12:06] ✅ Daily report complete
+[2026-08-22 19:12:06] Checking email alerts...
+[2026-08-22 19:12:06] Checking email alerts...
+
+── Φάση Δ: Email System (Resend) ──
+  Ώρα Κύπρου: 22/08/2026 22:12
+  Αποστολέας: OSINT Migration Intelligence <osint@cypronetwork.com>
+  Παραλήπτες: 7
+
+1. Έλεγχος high alerts (score ≥ 8)...
+  Βρέθηκαν 11 νέα high alerts — αποστολή email...
+  ✅ Στάλθηκε σε όλους τους 7 παραλήπτες
+
+2. Έλεγχος pressure index (≥ 50)...
+  Δείκτης 18.8 < 50 — δεν απαιτείται ειδοποίηση.
+
+3. Αποστολή Ημερήσιας Αναφοράς PDF...
+  Αποστολή αναφοράς 2026-08-22 (OSINT_Report_2026-08-22.pdf)...
+  ✅ Στάλθηκε σε όλους τους 7 παραλήπτες
+
+✅ Email system complete.
+[2026-08-22 19:12:11] ✅ Email alerts complete
+[2026-08-22 19:12:11] ✅ Email alerts complete
+[2026-08-22 19:12:11] === OSINT ENGINE END ===
+[2026-08-22 19:12:11] === OSINT ENGINE END ===
+[2026-08-22 19:12:11] Backing up database to B2...
+[2026-08-22 19:12:11] Backing up database to B2...
+[2026-08-22 19:12:11] Starting B2 backup...
+[2026-08-22 19:12:11] Starting B2 backup...
+[2026-08-22 19:12:12] Uploading to B2: backups/migration_data_2026-08-22_19-12-12.db
+[2026-08-22 19:12:12] Uploading to B2: backups/migration_data_2026-08-22_19-12-12.db
+[2026-08-22 19:12:13] ✅ Backup successful: backups/migration_data_2026-08-22_19-12-12.db
+[2026-08-22 19:12:13] ✅ Backup successful: backups/migration_data_2026-08-22_19-12-12.db
+[2026-08-22 19:12:13] Pushing to GitHub...
+[2026-08-22 19:12:13] Pushing to GitHub...
