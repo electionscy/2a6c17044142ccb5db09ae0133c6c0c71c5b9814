@@ -30084,3 +30084,312 @@ baseline 2024) δινει αποτελεσματα συμβατα με την α
 [2026-09-06 19:11:46] ✅ Backup successful: backups/migration_data_2026-09-06_19-11-45.db
 [2026-09-06 19:11:46] Pushing to GitHub...
 [2026-09-06 19:11:46] Pushing to GitHub...
+[master c1ccaa4] Auto-sync 2026-09-06 19:11:46
+ 11 files changed, 518 insertions(+), 24 deletions(-)
+ create mode 100644 reports/OSINT_Report_2026-09-06.pdf
+ create mode 100644 reports/Weekly_OSINT_Report_2026-W35.pdf
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/electionscy/2a6c17044142ccb5db09ae0133c6c0c71c5b9814.git/'
+[2026-09-06 19:11:47] ⚠️  Origin push had issues
+[2026-09-06 19:11:47] ⚠️  Origin push had issues
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/electionscy/migration-agent-dashboard.git/'
+[2026-09-06 19:11:47] ⚠️  Dashboard push had issues
+[2026-09-06 19:11:47] ⚠️  Dashboard push had issues
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100      2 100      2   0      0     82      0                              0100      2 100      2   0      0     81      0                              0100      2 100      2   0      0     81      0                              0
+OK[2026-09-06 19:11:47] ✅ ALL TASKS COMPLETED
+[2026-09-06 19:11:47] ✅ ALL TASKS COMPLETED
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100      2 100      2   0      0     34      0                              0100      2 100      2   0      0     34      0                              0100      2 100      2   0      0     33      0                              0
+OK[2026-09-07 19:00:01] === OSINT ENGINE START ===
+[2026-09-07 19:00:01] === OSINT ENGINE START ===
+[2026-09-07 19:00:01] Starting RSS scan...
+[2026-09-07 19:00:01] Starting RSS scan...
+/home/agent/migration_agent/migration_agent_full.py:29: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading embedding model...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 17853.83it/s]
+RSS feeds total: 22 | keywords: 72
+╔════════════════════════════════════════════╗
+║  OSINT Migration Intelligence Agent (Β.1) ║
+║  Semantic Deduplication + Title Check     ║
+╚════════════════════════════════════════════╝
+
+🔍 Scanning RSS feeds...
+📡 Scanning https://npasyria.com/en/feed/...
+  [CAT] Border Crisis | ['Syria', 'Jordan']
+  ✅ Saved: Syria foils major drug shipment bound for Jordan...
+  [CAT] Humanitarian | ['Syria']
+  ✅ Saved: 234 displaced families leave northern Syria camps for home a...
+  [CAT] Humanitarian | ['Israel', 'Syria']
+  ✅ Saved: Israeli forces enter Syria’s Quneitra village, throw smoke g...
+  [CAT] Other | ['Syria']
+  ✅ Saved: Syria’s Internal Security arrests former senior government o...
+  [CAT] Other | ['Syria']
+  ✅ Saved: Al-Shaibani says Arab rights in Golan remain non-negotiable...
+  [CAT] Policy Change | ['Syria']
+  ✅ Saved: Kurdish students continue protests over Syria education deci...
+  [CAT] Humanitarian | ['Syria']
+  ✅ Saved: 871 schools in Raqqa need rehabilitation...
+  [CAT] Other | ['Syria']
+  ✅ Saved: Shooting at Latakia Criminal Court kills one, wounds police ...
+  [CAT] Border Crisis | ['Israel', 'Syria']
+  ✅ Saved: Israeli army foils explosive device plot on Syria border...
+  [CAT] Humanitarian | ['Syria']
+  ✅ Saved: New school year begins in Syria’s Afrin...
+📡 Scanning https://english.enabbaladi.net/feed/...
+📡 Scanning https://syriadirect.org/feed/...
+  [CAT] Other | ['Syria']
+  ✅ Saved: Damascus University’s Political Science Faculty confronts it...
+  [DUP-TITLE] Υπάρχει ήδη: The Libyan odyssey: For Syrians stranded in Libya, Assad’s f
+  [DUP-TITLE] Υπάρχει ήδη: New archaeological finds in Afrin amid reports of looting an
+  [DUP-TITLE] Υπάρχει ήδη: Ties of blood: The afterlife of Syria’s jihadist networks fr
+  [DUP-TITLE] Υπάρχει ήδη: Syria’s wells run dry, old grievances run deep
+  [DUP-TITLE] Υπάρχει ήδη: Rushed justice won’t bury Syria’s past
+  [DUP-TITLE] Υπάρχει ήδη: The Plunder of Syria: Syria’s greatest archaeological losses
+  [DUP-TITLE] Υπάρχει ήδη: From Exile to Damascus: Our new chapter begins
+  [DUP-TITLE] Υπάρχει ήδη: ‘Waiting for chaos’: IS adapts under pressure, betting on th
+  [DUP-TITLE] Υπάρχει ήδη: Outside the plan: Urban growth outpaces roads and services i
+📡 Scanning https://daraj.media/feed/...
+📡 Scanning https://al-akhbar.com/rss...
+📡 Scanning https://megaphone.com.lb/feed/...
+📡 Scanning https://www.lebanon24.com/rss...
+📡 Scanning https://www.evrensel.net/rss/haber.xml...
+📡 Scanning https://bianet.org/rss/english...
+  [CAT] Humanitarian | ['Syria']
+  ✅ Saved: TV peace journalism: Journalists and academics gathered for ...
+  [CAT] Other | ['Turkey', 'Italy']
+  ✅ Saved: Turkey beats Italy to retain European women’s volleyball tit...
+  [DUP-TITLE] Υπάρχει ήδη: Two companies sent over 14 million barrels of oil from Ceyha
+  [DUP-TITLE] Υπάρχει ήδη: Northern Cyprus ferry capsizing: 9 suspects appeared before 
+  [DUP-TITLE] Υπάρχει ήδη: In Pursuit of Rights-Based Peace Journalism on Television: T
+  [DUP-TITLE] Υπάρχει ήδη: Northern Cyprus opposition party Group Deputy Chairman: Filo
+  [DUP-TITLE] Υπάρχει ήδη: Over 2 million square meters to be expropriated for rare ele
+  [DUP-TITLE] Υπάρχει ήδη: At least 8 dead after boat capsizes off the coast of Norther
+  [DUP-TITLE] Υπάρχει ήδη: DEM Party calls to invite Mazloum Abdi and İlham Ahmed to Tu
+📡 Scanning https://www.turkishminute.com/feed/...
+  [CAT] Other | ['Turkey', 'Denmark']
+  ✅ Saved: Turkey partners with Danish company to develop thorium nucle...
+  [CAT] Other | ['Turkey']
+  ✅ Saved: 15-hour hearings in İstanbul mayor’s trial may amount to tor...
+  [CAT] Other | ['Turkey']
+  ✅ Saved: Turkish court releases former Habertürk executive in celebri...
+  [CAT] Humanitarian | ['Turkey']
+  ✅ Saved: Turkey detains 45 in fifth wave of operations targeting AHBA...
+  [CAT] Other | ['Turkey']
+  ✅ Saved: Turkey seizes 1,200 bank accounts in illegal betting operati...
+  [CAT] Other | ['Turkey']
+  ✅ Saved: 10 detained as Turkey reopens probe into ex-intel officer’s ...
+  [CAT] Other | ['Turkey', 'Italy']
+  ✅ Saved: Turkey beats Italy to win second straight European volleybal...
+📡 Scanning https://www.gazeteduvar.com.tr/rss...
+📡 Scanning https://www.dailysabah.com/rss...
+📡 Scanning https://www.hurriyetdailynews.com/rss...
+📡 Scanning https://www.madamasr.com/en/feed/...
+  [DUP-TITLE] Υπάρχει ήδη: What’s behind the US sanctions on Banque Misr UAE?
+  [DUP-TITLE] Υπάρχει ήδη: Future of Egypt to take over subsidized fertilizer system
+  [DUP-TITLE] Υπάρχει ήδη: As streets close to welcome Xi, Egypt seeks space for strate
+📡 Scanning https://egyptianstreets.com/feed/...
+  [CAT] Other | ['Egypt']
+  ✅ Saved: Egypt’s Trade Deficit Widens 58.5 Percent as Imports Surge...
+  [CAT] Other | ['Egypt']
+  ✅ Saved: Masr! What the World Cup Taught Me About Being Egyptian...
+  [CAT] Humanitarian | ['Egypt', 'Saudi Arabia']
+  ✅ Saved: Egyptian Pilgrims Among Dead and Injured in Saudi Bus Crash...
+  [DUP-TITLE] Υπάρχει ήδη: EgyptAir Launches New Direct Route Between Cairo and Zanziba
+  [DUP-TITLE] Υπάρχει ήδη: Egypt’s Dar al-Iftaa Launches ‘Sakan’ Platform for Family Af
+  [DUP-TITLE] Υπάρχει ήδη: How a TV Crime Show Hostess Went From the Screen to a Death 
+  [DUP-TITLE] Υπάρχει ήδη: Egypt and Italy Talk Expanding Trade, Energy and Labour Coop
+  [DUP-TITLE] Υπάρχει ήδη: Egypt Ends 2026 Mediterranean Games in Fifth Place
+📡 Scanning https://www.thenewhumanitarian.org/rss...
+📡 Scanning https://feeds.bbci.co.uk/arabic/rss.xml...
+📡 Scanning https://www.aljazeera.com/xml/rss/all.xml...
+  [CAT] Economic Migration | ['Egypt']
+  ✅ Saved: Egyptian wrestlers keep vanishing abroad amid a sport in cri...
+  [CAT] Border Crisis | ['Israel', 'Lebanon']
+  ✅ Saved: Claimed Israeli capture of Lebanese ridge reshapes negotiati...
+📡 Scanning https://www.middleeasteye.net/rss...
+  [CAT] Humanitarian | ['Lebanon', 'Israel']
+  ✅ Saved: Lebanese president denounces Israeli attacks and destruction...
+  [CAT] Humanitarian | ['Israel', 'Lebanon']
+  ✅ Saved: Israeli strikes kill 11 in southern Lebanese village, includ...
+📡 Scanning https://www.al-monitor.com/rss...
+  [CAT] Other | ['Syria']
+  ✅ Saved: Secret Assad-era Syrian nuclear reactor was almost complete:...
+  [CAT] Other | ['Syria', 'Israel']
+  ✅ Saved: Syrian nuclear reactor could have been useful for weapons, I...
+  [CAT] Humanitarian | ['Lebanon', 'Israel']
+  ✅ Saved: Lebanon says Israel conducts wave of deadly strikes...
+📡 Scanning https://www.infomigrants.net/en/rss...
+📡 Scanning https://arij.net/feed/...
+
+✅ Added 30 new signals
+
+📊 Exporting to CSV...
+📊 Exported 3486 signals to /home/agent/migration_agent/migration_data.csv
+
+✅ Done!
+[2026-09-07 19:05:51] ✅ RSS scan complete
+[2026-09-07 19:05:51] ✅ RSS scan complete
+[2026-09-07 19:05:51] Starting Telegram scan...
+[2026-09-07 19:05:51] Starting Telegram scan...
+[2026-09-07 19:10:51] ⚠️  Telegram scan had issues
+[2026-09-07 19:10:51] ⚠️  Telegram scan had issues
+[2026-09-07 19:10:51] Running entity extraction & Gemini enrichment...
+[2026-09-07 19:10:51] Running entity extraction & Gemini enrichment...
+Enriching 40 signals...
+✅ Enriched 40 signals
+[2026-09-07 19:14:05] ✅ Entity extraction complete
+[2026-09-07 19:14:05] ✅ Entity extraction complete
+[2026-09-07 19:14:05] Exporting CSV...
+[2026-09-07 19:14:05] Exporting CSV...
+Exported 3496 records to CSV
+[2026-09-07 19:14:06] Generating Migration Pressure Index...
+[2026-09-07 19:14:06] Generating Migration Pressure Index...
+✅ Pressure Index v2: 17.3 (MINIMAL)
+   Anchor (αφίξεις): 18.5 | Gate (ροές): 0.5 | Conflict: +8.0
+   Ρυθμός: ~200/μήνα vs baseline 565/μήνα
+   Αναφορές άμεσων ροών (14δ): 0
+   Transit/staging signals (14δ): 0 → bump +0
+
+   7-day forecast:
+   Κυρ 2026-09-07 | █           17.3 | MINIMAL
+   Δευ 2026-09-08 | █           15.8 | MINIMAL
+   Τρι 2026-09-09 | █           17.3 | MINIMAL
+   Τετ 2026-09-10 | █           17.3 | MINIMAL
+   Πεμ 2026-09-11 | █           17.3 | MINIMAL
+   Παρ 2026-09-12 | █           17.3 | MINIMAL
+   Σαβ 2026-09-13 | █           17.3 | MINIMAL
+[2026-09-07 19:14:07] ✅ Pressure Index complete
+[2026-09-07 19:14:07] ✅ Pressure Index complete
+[2026-09-07 19:14:07] Logging prediction for validation...
+[2026-09-07 19:14:07] Logging prediction for validation...
+
+╔══════════════════════════════════════════════════════════════╗
+║  ΕΠΙΚΥΡΩΣΗ ΜΟΝΤΕΛΟΥ — Δεικτης Μεταναστευτικης Πιεσης          ║
+╚══════════════════════════════════════════════════════════════╝
+
+================================================================
+1. ANCHOR CALIBRATION — εναντι πραγματικων ιστορικων αφιξεων
+================================================================
+Περιοδος                 Ρυθμος/μ  Anchor   Κατηγορια  Match
+----------------------------------------------------------------
+2022 (peak κρισης)           1792    85.0        HIGH     OK
+2023                          889    63.7    MODERATE     OK
+2024 (baseline)               567    50.1    MODERATE     OK
+2025 (Ιαν-Ιουλ ann.)          202    18.8     MINIMAL     OK
+----------------------------------------------------------------
+Συμφωνια κατηγοριων: 4/4 (100%)
+
+Ερμηνεια: Το anchor αναπαραγει σωστα τη σειρα και τις κατηγοριες
+κινδυνου των γνωστων ιστορικων περιοδων. Η βαθμονομηση (50 στο
+baseline 2024) δινει αποτελεσματα συμβατα με την αναδρομικη γνωση.
+
+================================================================
+2. SENSITIVITY ANALYSIS — ευρωστια στις παραμετρους
+================================================================
+Ερωτημα: αλλαζει το ΣΥΜΠΕΡΑΣΜΑ αν πειραξουμε τις 'αυθαιρετες'
+παραμετρους; Εξεταζουμε τον τρεχοντα ρυθμο (~200/μηνα).
+
+Σεναριο                            Anchor    Κατηγορια
+----------------------------------------------------------------
+Κεντρικο (baseline=565, coef=21)     18.5      MINIMAL
+
+Μεταβολη baseline ±20%:
+  baseline=452                          25.3          LOW
+  baseline=508                          21.8          LOW
+  baseline=565                          18.5      MINIMAL
+  baseline=621                          15.7      MINIMAL
+  baseline=678                          13.0      MINIMAL
+
+Μεταβολη coef ±30%:
+  coef=14.7                            28.0          LOW
+  coef=17.8                            23.3          LOW
+  coef=21                              18.5      MINIMAL
+  coef=24.1                            13.9      MINIMAL
+  coef=27.3                             9.1      MINIMAL
+
+Ευρος κατηγοριων σε ολο το grid (±20% baseline, ±30% coef): ['LOW', 'MINIMAL']
+
+✅ ΕΥΡΩΣΤΟ: Το συμπερασμα 'χαμηλη/ελαχιστη πιεση' παραμενει σταθερο
+   ακομα κι οταν πειραξουμε σημαντικα τις παραμετρους. Οι ακριβεις
+   τιμες (21, 565) ΔΕΝ ειναι κρισιμες — το μοντελο δεν ειναι ευθραυστο.
+
+================================================================
+3. PROSPECTIVE VALIDATION — καταγραφη προβλεψης
+================================================================
+✅ Καταγραφηκε η προβλεψη της 2026-09-07: index=17.3 (MINIMAL)
+   Συνολο καταγεγραμμενων προβλεψεων: 81
+
+Πως δουλευει η prospective επικυρωση:
+  • Καθε μερα καταγραφεται η προβλεψη (μαζι με την auto_run).
+  • Οταν γινονται γνωστες οι πραγματικες αφιξεις (μηνιαια, απο
+    UNHCR/CyStat), συμπληρωνεται το πεδιο 'actual_arrivals'.
+  • Μετα απο ~2-3 μηνες, συγκρινουμε προβλεψεις vs πραγματικοτητα
+    και υπολογιζουμε σφαλμα (MAE) — τοτε εχουμε ΠΡΑΓΜΑΤΙΚΗ επικυρωση.
+
+================================================================
+ΣΥΝΟΛΙΚΗ ΕΤΥΜΗΓΟΡΙΑ
+================================================================
+  Anchor calibration:  4/4 κατηγοριες σωστες
+  Ευρωστια:            ΝΑΙ (κατηγοριες: ['LOW', 'MINIMAL'])
+  Prospective log:     Ενεργο
+
+  Τι ΕΧΕΙ επικυρωθει: η βαθμονομηση του anchor (κυριαρχος παραγοντας)
+  ειναι συμβατη με ιστορικα δεδομενα ΚΑΙ ευρωστη στις παραμετρους.
+
+  Τι ΔΕΝ εχει επικυρωθει ακομα: η προγνωστικη ακριβεια του πληρους
+  μοντελου (gates) — απαιτει prospective δεδομενα 2-3 μηνων.
+
+[2026-09-07 19:14:07] ✅ Validation log updated
+[2026-09-07 19:14:07] ✅ Validation log updated
+[2026-09-07 19:14:07] Generating daily PDF report...
+[2026-09-07 19:14:07] Generating daily PDF report...
+✅ PDF: /home/agent/migration_agent/reports/OSINT_Report_2026-09-07.pdf (40 signals)
+[2026-09-07 19:14:07] ✅ Daily report complete
+[2026-09-07 19:14:07] ✅ Daily report complete
+[2026-09-07 19:14:07] Checking email alerts...
+[2026-09-07 19:14:07] Checking email alerts...
+
+── Φάση Δ: Email System (Resend) ──
+  Ώρα Κύπρου: 07/09/2026 22:14
+  Αποστολέας: OSINT Migration Intelligence <osint@cypronetwork.com>
+  Παραλήπτες: 7
+
+1. Έλεγχος high alerts (score ≥ 8)...
+  Βρέθηκαν 12 νέα high alerts — αποστολή email...
+  ✅ Στάλθηκε σε όλους τους 7 παραλήπτες
+
+2. Έλεγχος pressure index (≥ 50)...
+  Δείκτης 17.3 < 50 — δεν απαιτείται ειδοποίηση.
+
+3. Αποστολή Ημερήσιας Αναφοράς PDF...
+  Αποστολή αναφοράς 2026-09-07 (OSINT_Report_2026-09-07.pdf)...
+  ✅ Στάλθηκε σε όλους τους 7 παραλήπτες
+
+✅ Email system complete.
+[2026-09-07 19:14:12] ✅ Email alerts complete
+[2026-09-07 19:14:12] ✅ Email alerts complete
+[2026-09-07 19:14:12] === OSINT ENGINE END ===
+[2026-09-07 19:14:12] === OSINT ENGINE END ===
+[2026-09-07 19:14:12] Backing up database to B2...
+[2026-09-07 19:14:12] Backing up database to B2...
+[2026-09-07 19:14:12] Starting B2 backup...
+[2026-09-07 19:14:12] Starting B2 backup...
+[2026-09-07 19:14:13] Uploading to B2: backups/migration_data_2026-09-07_19-14-13.db
+[2026-09-07 19:14:13] Uploading to B2: backups/migration_data_2026-09-07_19-14-13.db
+[2026-09-07 19:14:15] ✅ Backup successful: backups/migration_data_2026-09-07_19-14-13.db
+[2026-09-07 19:14:15] ✅ Backup successful: backups/migration_data_2026-09-07_19-14-13.db
+[2026-09-07 19:14:15] Pushing to GitHub...
+[2026-09-07 19:14:15] Pushing to GitHub...
