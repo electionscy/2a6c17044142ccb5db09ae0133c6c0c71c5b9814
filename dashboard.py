@@ -245,7 +245,8 @@ def load_data():
         try:
             conn = sqlite3.connect(db_path)
             df = pd.read_sql_query("""
-                SELECT source        AS Source,
+                SELECT id            AS ID,
+                       source        AS Source,
                        score         AS "Risk Score",
                        summary       AS Summary,
                        date          AS Date,
@@ -276,6 +277,7 @@ def load_data():
     df['Date'] = pd.to_datetime(df['date'] if 'date' in df.columns else df['Date']).dt.date
     # Normalize column names from CSV to match DB query aliases
     col_map = {
+        'id': 'ID',
         'source': 'Source', 'score': 'Risk Score', 'summary': 'Summary',
         'link': 'Link', 'country': 'Country', 'category': 'Category',
         'countries': 'Countries', 'organizations': 'Organizations',
@@ -426,6 +428,147 @@ def load_status():
 df = load_data()
 status = load_status()
 
+# ── 4.0: Σύστημα Αξιολόγησης Ειδήσεων (1–5) ────────────────────────────────
+# Ο χρήστης ταυτοποιείται από το Nginx Basic Auth (header X-Remote-User).
+# Μόνο οι ονομαστικοί λογαριασμοί του Υφυπουργείου αξιολογούν· όλοι βλέπουν
+# τη μέση αξιολόγηση. Αποθήκευση στον πίνακα `ratings` του migration_data.db.
+
+RATERS = {"crousos", "lkaoullas", "phadjinicolaou", "anikolaidou", "sviolari", "cypronetwork"}
+RATER_NAMES = {
+    "crousos":        "Χ. Ρούσος",
+    "lkaoullas":      "Λ. Καούλλας",
+    "phadjinicolaou": "Π. Χατζηνικολάου",
+    "anikolaidou":    "Α. Νικολαΐδου",
+    "sviolari":       "Σ. Βιολάρη",
+    "cypronetwork":   "Cypronetwork",
+}
+RATING_LABELS = {1: "1 · Άσχετη", 2: "2", 3: "3", 4: "4", 5: "5 · Πολύ σημαντική"}
+
+def _db_path():
+    HERE = os.path.dirname(os.path.abspath(__file__))
+    for p in [os.path.join(HERE, "migration_data.db"),
+              "/home/agent/migration_agent/migration_data.db",
+              "migration_data.db"]:
+        if os.path.exists(p):
+            return p
+    return None
+
+def get_current_user():
+    """Username από το Nginx (X-Remote-User). Κενό αν λείπει (π.χ. τοπικό run)."""
+    try:
+        u = st.context.headers.get("X-Remote-User", "") or ""
+        return str(u).strip().lower()
+    except Exception:
+        return ""
+
+CURRENT_USER = get_current_user()
+CAN_RATE = CURRENT_USER in RATERS
+
+@st.cache_data(ttl=30)
+def load_ratings():
+    """Όλες οι αξιολογήσεις (join με signals) — cache 30''."""
+    p = _db_path()
+    if not p:
+        return pd.DataFrame(columns=["signal_id", "username", "rating", "rated_at"])
+    try:
+        conn = sqlite3.connect(p)
+        r = pd.read_sql_query("""
+            SELECT r.signal_id, r.username, r.rating, r.rated_at,
+                   s.date AS Date, s.source AS Source, s.score AS "Risk Score",
+                   s.country AS Country, s.category AS Category, s.summary AS Summary
+            FROM ratings r LEFT JOIN signals s ON s.id = r.signal_id
+        """, conn)
+        conn.close()
+        return r
+    except Exception as e:
+        logging.error(f"load_ratings failed: {e}")
+        return pd.DataFrame(columns=["signal_id", "username", "rating", "rated_at"])
+
+def save_rating(signal_id, username, rating):
+    p = _db_path()
+    if not p or not username or rating is None:
+        return
+    try:
+        conn = sqlite3.connect(p)
+        conn.execute("""
+            INSERT INTO ratings (signal_id, username, rating, rated_at)
+            VALUES (?, ?, ?, datetime('now'))
+            ON CONFLICT(signal_id, username)
+            DO UPDATE SET rating = excluded.rating, rated_at = excluded.rated_at
+        """, (int(signal_id), username, int(rating)))
+        conn.commit()
+        conn.close()
+        logging.info(f"RATING | user={username} signal={signal_id} rating={rating}")
+        load_ratings.clear()
+    except Exception as e:
+        logging.error(f"save_rating failed: {e}")
+
+_ratings_df = load_ratings()
+if not _ratings_df.empty:
+    _agg = _ratings_df.groupby("signal_id")["rating"].agg(["mean", "count"])
+    RATING_AGG = {int(k): (float(v["mean"]), int(v["count"])) for k, v in _agg.iterrows()}
+    MY_RATINGS = {int(k): int(v) for k, v in
+                  _ratings_df[_ratings_df["username"] == CURRENT_USER]
+                  .set_index("signal_id")["rating"].items()} if CURRENT_USER else {}
+else:
+    RATING_AGG, MY_RATINGS = {}, {}
+
+def rating_badge(signal_id):
+    """HTML badge με τη μέση αξιολόγηση, π.χ. ★ 4.3 (3)."""
+    try:
+        sid = int(signal_id)
+    except Exception:
+        return ""
+    if sid not in RATING_AGG:
+        return ""
+    avg, n = RATING_AGG[sid]
+    color = "#16a34a" if avg >= 4 else "#d97706" if avg >= 2.5 else "#9ca3af"
+    return (f'<span style="font-size:10px;color:{color};font-weight:600;margin-left:6px;'
+            f'font-family:\'JetBrains Mono\',monospace" title="Μέση αξιολόγηση ({n} χρήστες)">'
+            f'★ {avg:.1f} ({n})</span>')
+
+def _on_rate(key, signal_id):
+    val = st.session_state.get(key)
+    if val is not None:
+        save_rating(signal_id, CURRENT_USER, int(val))
+
+def render_rating(row, prefix):
+    """Widget 1–5 κάτω από μια είδηση — μόνο για χρήστες με δικαίωμα αξιολόγησης."""
+    if not CAN_RATE:
+        return
+    sid = row.get("ID", None)
+    if sid is None or pd.isna(sid):
+        return
+    sid = int(sid)
+    key = f"rt_{prefix}_{sid}"
+    existing = MY_RATINGS.get(sid)
+    idx = (existing - 1) if existing else None
+    c1, c2 = st.columns([1, 6])
+    with c1:
+        st.markdown('<div class="rate-label">Αξιολόγηση</div>', unsafe_allow_html=True)
+    with c2:
+        st.radio(
+            "Αξιολόγηση", options=[1, 2, 3, 4, 5],
+            format_func=lambda v: RATING_LABELS[v],
+            index=idx, horizontal=True, key=key,
+            label_visibility="collapsed",
+            on_change=_on_rate, args=(key, sid),
+        )
+
+st.markdown("""
+<style>
+.rate-label { font-size:10px; font-weight:700; color:#94a3b8; letter-spacing:0.8px;
+              text-transform:uppercase; padding-top:6px; }
+div[data-testid="stRadio"] { margin-top:-6px; margin-bottom:6px; }
+div[data-testid="stRadio"] [role="radiogroup"] { gap: 18px; }
+div[data-testid="stRadio"] label { font-size:11px !important; cursor:pointer; }
+div[data-testid="stRadio"] label p, div[data-testid="stRadio"] label span,
+div[data-testid="stRadio"] label div[data-testid="stMarkdownContainer"] * { color:#374151 !important; font-size:12px !important; font-weight:500 !important; }
+div[data-testid="stRadio"] label > div:first-child { background:#ffffff !important; border:2px solid #94a3b8 !important; width:16px; height:16px; }
+div[data-testid="stRadio"] label > div:first-child > div { background:#1e3a5f !important; }
+</style>
+""", unsafe_allow_html=True)
+
 # ── Sidebar ──────────────────────────────────────────────────
 with st.sidebar:
     st.markdown("**Φίλτρα**")
@@ -544,14 +687,15 @@ st.markdown(f"""
 """, unsafe_allow_html=True)
 
 # ── Tabs ─────────────────────────────────────────────────────
-tab1, tab2, tab3, tab4, tab5, tab6, tab7 = st.tabs([
+tab1, tab2, tab3, tab4, tab5, tab6, tab7, tab8 = st.tabs([
     "Cyprus Alerts",
     "Intelligence Feed",
     "Trend Analysis",
     "Geospatial",
     "Κυπριακα Δεδομενα",
     "Προβλεψη Πιεσης",
-    "Αρχειο PDF"
+    "Αρχειο PDF",
+    "Αξιολογησεις"
 ])
 
 def render_link(link):
@@ -623,17 +767,19 @@ with tab1:
                 country = row.get('Country', '')
                 link = render_link(row.get('Link', ''))
                 cred = credibility_badge(source)
+                rb = rating_badge(row.get('ID'))
                 st.markdown(f"""
                 <div class="alert-card">
                   <div class="alert-card-header">
                     <span class="score-badge badge-danger">{score}</span>
                     <span class="alert-source">{source}</span>{cred}
-                    <span class="tag">{country}</span>
+                    <span class="tag">{country}</span>{rb}
                   </div>
                   <div class="alert-summary">{summary}</div>
                   {link}
                 </div>
                 """, unsafe_allow_html=True)
+                render_rating(row, "al")
 
         st.markdown('<div class="section-label" style="margin-top:20px">Border Info — Score 6–7</div>', unsafe_allow_html=True)
         border_df = df_today[(df_today[sc] >= 6) & (df_today[sc] < 8)].sort_values(sc, ascending=False)
@@ -647,16 +793,18 @@ with tab1:
                 country = row.get('Country', '')
                 link = render_link(row.get('Link', ''))
                 cred = credibility_badge(source)
+                rb = rating_badge(row.get('ID'))
                 st.markdown(f"""
                 <div class="signal-row">
                   <span class="score-badge badge-warning">{score}</span>
                   <div class="signal-body">
                     <div class="signal-title">{summary}</div>
-                    <div class="signal-meta"><span class="tag">{country}</span><span class="tag">{source}</span>{cred}</div>
+                    <div class="signal-meta"><span class="tag">{country}</span><span class="tag">{source}</span>{cred}{rb}</div>
                     {link.replace('alert-link','signal-link')}
                   </div>
                 </div>
                 """, unsafe_allow_html=True)
+                render_rating(row, "bd")
 
 # ── TAB 2: Intelligence Feed ─────────────────────────────────
 with tab2:
@@ -690,16 +838,18 @@ with tab2:
             link = render_link(row.get('Link', ''))
             badge = 'badge-danger' if score >= 8 else 'badge-warning' if score >= 4 else 'badge-neutral'
             cred = credibility_badge(source)
+            rb = rating_badge(row.get('ID'))
             st.markdown(f"""
             <div class="signal-row">
               <span class="score-badge {badge}">{score}</span>
               <div class="signal-body">
                 <div class="signal-title">{summary}</div>
-                <div class="signal-meta"><span class="tag">{country}</span><span class="tag">{source}</span>{cred} {dt}</div>
+                <div class="signal-meta"><span class="tag">{country}</span><span class="tag">{source}</span>{cred} {dt}{rb}</div>
                 {link.replace('alert-link','signal-link')}
               </div>
             </div>
             """, unsafe_allow_html=True)
+            render_rating(row, "fd")
 
 # ── TAB 3: Trend Analysis ─────────────────────────────────────
 with tab3:
@@ -1652,6 +1802,100 @@ with tab7:
             st.markdown('<div class="empty-state">Δεν βρέθηκαν αρχεία.</div>', unsafe_allow_html=True)
     else:
         st.markdown('<div class="empty-state">Ο φάκελος reports δεν έχει δημιουργηθεί.</div>', unsafe_allow_html=True)
+
+# ── TAB 8: Αξιολογήσεις ──────────────────────────────────────
+with tab8:
+    st.markdown('<div class="section-label">Αξιολόγηση Ειδήσεων από το Υφυπουργείο — Σύγκριση με AI Score</div>', unsafe_allow_html=True)
+
+    who = RATER_NAMES.get(CURRENT_USER, CURRENT_USER or "—")
+    if CAN_RATE:
+        st.markdown(f'<div style="font-size:12px;color:#374151;margin-bottom:12px">Συνδεδεμένος ως <b>{who}</b> — μπορείτε να αξιολογήσετε ειδήσεις στα tabs <i>Cyprus Alerts</i> και <i>Intelligence Feed</i> (1 = άσχετη, 5 = πολύ σημαντική).</div>', unsafe_allow_html=True)
+    else:
+        st.markdown(f'<div style="font-size:12px;color:#94a3b8;margin-bottom:12px">Συνδεδεμένος ως <b>{who}</b> — προβολή μόνο. Η αξιολόγηση γίνεται από τους ονομαστικούς λογαριασμούς του Υφυπουργείου.</div>', unsafe_allow_html=True)
+
+    rdf = load_ratings()
+    if rdf.empty:
+        st.markdown('<div class="empty-state">Δεν υπάρχουν ακόμη αξιολογήσεις.<br><span style="font-size:11px;color:#d1d5db;margin-top:4px;display:block">Μόλις οι χρήστες αξιολογήσουν ειδήσεις, εδώ θα εμφανίζονται στατιστικά και η σύγκριση με το AI score.</span></div>', unsafe_allow_html=True)
+    else:
+        rdf = rdf.copy()
+        rdf["Risk Score"] = pd.to_numeric(rdf["Risk Score"], errors="coerce")
+        n_r = len(rdf)
+        n_users = rdf["username"].nunique()
+        n_signals = rdf["signal_id"].nunique()
+        avg_r = rdf["rating"].mean()
+        # Συσχέτιση AI score (1–10) με μέση ανθρώπινη αξιολόγηση (1–5) ανά είδηση
+        per_sig = rdf.groupby("signal_id").agg(
+            ai=("Risk Score", "first"), human=("rating", "mean"), n=("rating", "count")
+        ).dropna()
+        corr = per_sig["ai"].corr(per_sig["human"]) if len(per_sig) >= 5 else None
+        corr_txt = f"{corr:.2f}" if corr is not None and pd.notna(corr) else "—"
+        corr_cls = "success" if corr is not None and pd.notna(corr) and corr >= 0.5 else "warning" if corr is not None and pd.notna(corr) else ""
+
+        st.markdown(f"""
+        <div class="kpi-grid">
+          <div class="kpi info"><div class="kpi-label">Αξιολογήσεις</div><div class="kpi-value info">{n_r}</div><div class="kpi-delta">{n_signals} ειδήσεις</div></div>
+          <div class="kpi"><div class="kpi-label">Αξιολογητές</div><div class="kpi-value">{n_users}</div><div class="kpi-delta">από {len(RATERS)} λογαριασμούς</div></div>
+          <div class="kpi success"><div class="kpi-label">Μέση αξιολόγηση</div><div class="kpi-value success">{avg_r:.2f}</div><div class="kpi-delta">κλίμακα 1–5</div></div>
+          <div class="kpi {corr_cls}"><div class="kpi-label">Συσχέτιση AI ↔ Ανθρωπος</div><div class="kpi-value {corr_cls}">{corr_txt}</div><div class="kpi-delta">Pearson r (≥5 ειδήσεις)</div></div>
+        </div>
+        """, unsafe_allow_html=True)
+
+        col_a, col_b = st.columns(2)
+        with col_a:
+            st.markdown('<div class="section-label">AI Score vs Ανθρώπινη Αξιολόγηση</div>', unsafe_allow_html=True)
+            if not per_sig.empty:
+                fig_r = go.Figure()
+                fig_r.add_trace(go.Scatter(
+                    x=per_sig["ai"], y=per_sig["human"], mode="markers",
+                    marker=dict(size=8 + 4 * per_sig["n"], color="#1e3a5f", opacity=0.65),
+                    text=[f"{int(n)} αξιολ." for n in per_sig["n"]], hoverinfo="x+y+text", name="Ειδήσεις"
+                ))
+                fig_r.update_layout(height=300, margin=dict(l=10, r=10, t=10, b=10),
+                                    xaxis=dict(title="AI Score (1–10)", range=[0.5, 10.5]),
+                                    yaxis=dict(title="Μέση αξιολόγηση (1–5)", range=[0.5, 5.5]),
+                                    plot_bgcolor="#fff", paper_bgcolor="#fff", font=dict(size=11))
+                st.plotly_chart(fig_r, use_container_width=True)
+        with col_b:
+            st.markdown('<div class="section-label">Μέση αξιολόγηση ανά AI Score</div>', unsafe_allow_html=True)
+            by_ai = rdf.dropna(subset=["Risk Score"]).groupby("Risk Score")["rating"].agg(["mean", "count"]).reset_index()
+            if not by_ai.empty:
+                fig_b = go.Figure(go.Bar(x=by_ai["Risk Score"], y=by_ai["mean"],
+                                         text=[f"n={int(c)}" for c in by_ai["count"]], textposition="outside",
+                                         marker_color="#2563eb"))
+                fig_b.update_layout(height=300, margin=dict(l=10, r=10, t=10, b=10),
+                                    xaxis=dict(title="AI Score", dtick=1), yaxis=dict(title="Μέση αξιολόγηση", range=[0, 5.8]),
+                                    plot_bgcolor="#fff", paper_bgcolor="#fff", font=dict(size=11))
+                st.plotly_chart(fig_b, use_container_width=True)
+
+        col_c, col_d, col_e = st.columns(3)
+        with col_c:
+            st.markdown('<div class="section-label">Ανά πηγή</div>', unsafe_allow_html=True)
+            by_src = rdf.groupby("Source")["rating"].agg(["mean", "count"]).sort_values("mean", ascending=False)
+            by_src.columns = ["Μέση", "Πλήθος"]
+            st.dataframe(by_src.round(2), use_container_width=True, height=260)
+        with col_d:
+            st.markdown('<div class="section-label">Ανά κατηγορία</div>', unsafe_allow_html=True)
+            by_cat = rdf.fillna({"Category": "—"}).groupby("Category")["rating"].agg(["mean", "count"]).sort_values("mean", ascending=False)
+            by_cat.columns = ["Μέση", "Πλήθος"]
+            st.dataframe(by_cat.round(2), use_container_width=True, height=260)
+        with col_e:
+            st.markdown('<div class="section-label">Ανά αξιολογητή</div>', unsafe_allow_html=True)
+            by_usr = rdf.groupby("username")["rating"].agg(["mean", "count"])
+            by_usr.index = [RATER_NAMES.get(u, u) for u in by_usr.index]
+            by_usr.columns = ["Μέση", "Πλήθος"]
+            st.dataframe(by_usr.round(2), use_container_width=True, height=260)
+
+        st.markdown('<div class="section-label" style="margin-top:16px">Πρόσφατες αξιολογήσεις</div>', unsafe_allow_html=True)
+        recent = rdf.sort_values("rated_at", ascending=False).head(30)[
+            ["rated_at", "username", "rating", "Risk Score", "Source", "Summary"]].copy()
+        recent["username"] = recent["username"].map(lambda u: RATER_NAMES.get(u, u))
+        recent["Summary"] = recent["Summary"].astype(str).str.slice(0, 140)
+        recent.columns = ["Ώρα (UTC)", "Αξιολογητής", "Βαθμός", "AI Score", "Πηγή", "Είδηση"]
+        st.dataframe(recent, use_container_width=True, hide_index=True, height=360)
+
+        csv_bytes = rdf.to_csv(index=False).encode("utf-8-sig")
+        st.download_button("Λήψη όλων των αξιολογήσεων (CSV)", data=csv_bytes,
+                           file_name=f"ratings_{now_cy().strftime('%Y-%m-%d')}.csv", mime="text/csv", key="dl_ratings")
 
 st.markdown("""
 <div style="text-align:center;padding:32px 0 8px;font-size:11px;color:#d1d5db;">
