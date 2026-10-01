@@ -1,25 +1,16 @@
 {
-  "generated_at": "2026-09-30 22:12",
-  "today_index": 17.3,
+  "generated_at": "2026-10-01 22:13",
+  "today_index": 14.3,
   "today_risk": "MINIMAL",
   "today_risk_color": "#0891b2",
   "forecast": [
-    {
-      "date": "2026-09-30",
-      "day": "Τρι",
-      "index": 17.3,
-      "risk": "MINIMAL",
-      "risk_color": "#0891b2",
-      "confidence": 1.0,
-      "wave_height": 0.38
-    },
     {
       "date": "2026-10-01",
       "day": "Τετ",
       "index": 14.3,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.91,
+      "confidence": 1.0,
       "wave_height": 0.72
     },
     {
@@ -28,17 +19,17 @@
       "index": 14.3,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.82,
-      "wave_height": 0.54
+      "confidence": 0.91,
+      "wave_height": 0.52
     },
     {
       "date": "2026-10-03",
       "day": "Παρ",
-      "index": 14.3,
+      "index": 15.8,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.73,
-      "wave_height": 0.52
+      "confidence": 0.82,
+      "wave_height": 0.46
     },
     {
       "date": "2026-10-04",
@@ -46,8 +37,8 @@
       "index": 15.8,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.64,
-      "wave_height": 0.36
+      "confidence": 0.73,
+      "wave_height": 0.28
     },
     {
       "date": "2026-10-05",
@@ -55,8 +46,8 @@
       "index": 15.8,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.55,
-      "wave_height": 0.22
+      "confidence": 0.64,
+      "wave_height": 0.18
     },
     {
       "date": "2026-10-06",
@@ -64,8 +55,17 @@
       "index": 15.8,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
+      "confidence": 0.55,
+      "wave_height": 0.22
+    },
+    {
+      "date": "2026-10-07",
+      "day": "Τρι",
+      "index": 15.8,
+      "risk": "MINIMAL",
+      "risk_color": "#0891b2",
       "confidence": 0.46,
-      "wave_height": 0.2
+      "wave_height": 0.14
     }
   ],
   "components": {
