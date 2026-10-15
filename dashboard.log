@@ -356,3 +356,23 @@
 2026-10-14 19:10:36,596 | INFO | Email '[Migration Alert] 7 High-Priority Signals — 2026-10-14' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
 2026-10-14 19:10:36,618 | INFO | Attached: OSINT_Report_2026-10-14.pdf
 2026-10-14 19:10:38,987 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 14/10/2026' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
+2026-10-15 18:33:24,550 | INFO | DB load OK: 4723 records
+2026-10-15 18:33:35,966 | WARNING | DTM API failed: No secrets found. Valid paths for a secrets.toml file or secret directories are: /home/agent/.streamlit/secrets.toml, /home/agent/migration_agent/.streamlit/secrets.toml
+2026-10-15 18:45:47,251 | INFO | RATING | user=cypronetwork signal=8554 rating=5
+2026-10-15 18:45:47,322 | INFO | DB load OK: 4723 records
+2026-10-15 18:45:56,565 | INFO | RATING | user=cypronetwork signal=8560 rating=1
+2026-10-15 18:46:03,815 | INFO | RATING | user=cypronetwork signal=8549 rating=1
+2026-10-15 18:46:12,476 | INFO | RATING | user=cypronetwork signal=8556 rating=2
+2026-10-15 18:46:18,731 | INFO | RATING | user=cypronetwork signal=8558 rating=1
+2026-10-15 18:46:27,247 | INFO | RATING | user=cypronetwork signal=8559 rating=2
+2026-10-15 18:46:36,514 | INFO | RATING | user=cypronetwork signal=8563 rating=4
+2026-10-15 18:46:43,315 | INFO | RATING | user=cypronetwork signal=8557 rating=1
+2026-10-15 18:46:47,488 | INFO | RATING | user=cypronetwork signal=8562 rating=4
+2026-10-15 18:46:53,392 | INFO | RATING | user=cypronetwork signal=8564 rating=4
+2026-10-15 18:46:56,843 | INFO | RATING | user=cypronetwork signal=8565 rating=4
+2026-10-15 18:47:00,039 | INFO | RATING | user=cypronetwork signal=8567 rating=4
+2026-10-15 18:47:09,315 | INFO | RATING | user=cypronetwork signal=8553 rating=2
+2026-10-15 18:47:21,662 | INFO | RATING | user=cypronetwork signal=8561 rating=3
+2026-10-15 19:11:08,197 | INFO | Email '[Migration Alert] 7 High-Priority Signals — 2026-10-15' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
+2026-10-15 19:11:08,220 | INFO | Attached: OSINT_Report_2026-10-15.pdf
+2026-10-15 19:11:10,682 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 15/10/2026' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
