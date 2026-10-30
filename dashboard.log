@@ -415,3 +415,7 @@
 2026-10-28 19:01:12,043 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 28/10/2026' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
 2026-10-29 19:01:05,368 | INFO | Attached: OSINT_Report_2026-10-29.pdf
 2026-10-29 19:01:07,850 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 29/10/2026' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
+2026-10-30 05:46:16,398 | INFO | DB load OK: 5144 records
+2026-10-30 05:46:22,270 | WARNING | DTM API failed: No secrets found. Valid paths for a secrets.toml file or secret directories are: /home/agent/.streamlit/secrets.toml, /home/agent/migration_agent/.streamlit/secrets.toml
+2026-10-30 19:01:09,781 | INFO | Attached: OSINT_Report_2026-10-30.pdf
+2026-10-30 19:01:12,148 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 30/10/2026' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
