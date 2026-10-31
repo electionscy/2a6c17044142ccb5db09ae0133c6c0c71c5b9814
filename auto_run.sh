@@ -21,12 +21,40 @@ curl -m 10 "$HEALTHCHECK_START" || true
 cd "$PROJECT_DIR" || { echo "❌ Cannot cd to $PROJECT_DIR"; exit 1; }
 source .venv/bin/activate
 
+RUN_START_LINE=$(wc -l < "$LOG_FILE")
+GEMINI_OK=1
 log "=== OSINT ENGINE START ==="
 
 # RSS Scan
 log "Starting RSS scan..."
 python migration_agent_full.py >> "$LOG_FILE" 2>&1
 log "✅ RSS scan complete"
+
+# ── Guard: Gemini credits / quota ─────────────────────────────────────────
+if tail -n +"$RUN_START_LINE" "$LOG_FILE" | grep -qE "RESOURCE_EXHAUSTED|Error: 4(02|29) |RATE_LIMIT|quota exceeded"; then
+    GEMINI_OK=0
+    log "🚨 GEMINI API FAILURE detected in this run — Ministry report/alerts will be SKIPPED"
+    python - >> "$LOG_FILE" 2>&1 << 'PYEOF'
+import os, smtplib, ssl
+from email.mime.text import MIMEText
+env={}
+for l in open("/home/agent/migration_agent/.env", encoding="utf-8"):
+    if "=" in l and not l.startswith("#"):
+        k,v=l.strip().split("=",1); env.setdefault(k.strip(),v.strip())
+msg=MIMEText("Το migration agent εντόπισε αποτυχία Gemini API (RESOURCE_EXHAUSTED / quota) στο σημερινό run.\n"
+             "Η ημερήσια αναφορά και τα alerts προς το Υφυπουργείο ΔΕΝ στάλθηκαν.\n\n"
+             "Έλεγξε credits: https://ai.studio/projects\n"
+             "Μετά την ανανέωση: python rescore.py --from <ημ/νία> --to <ημ/νία> --apply\n", "plain", "utf-8")
+msg["Subject"]="🚨 [migagent] Gemini API failure — αναφορά ΔΕΝ στάλθηκε"
+msg["From"]=env.get("MAIL_FROM","osint@cypronetwork.com"); msg["To"]="mixalispolidorou@gmail.com"
+try:
+    s=smtplib.SMTP(env["SMTP_HOST"], int(env.get("SMTP_PORT","587")), timeout=20); s.ehlo(); s.starttls(context=ssl.create_default_context()); s.ehlo()
+    s.login(env["SMTP_USER"], env["SMTP_PASS"]); s.sendmail(msg["From"], ["mixalispolidorou@gmail.com"], msg.as_string()); s.quit()
+    print("Admin alert email sent")
+except Exception as e:
+    print("Admin alert email FAILED:", e)
+PYEOF
+fi
 
 # Telegram Scan
 log "Starting Telegram scan..."
@@ -111,15 +139,19 @@ log "Logging prediction for validation..."
 python validate_model.py >> "$LOG_FILE" 2>&1
 log "✅ Validation log updated"
 
-# Daily PDF Report
-log "Generating daily PDF report..."
-python daily_report.py >> "$LOG_FILE" 2>&1
-log "✅ Daily report complete"
+if [ "$GEMINI_OK" = "1" ]; then
+    # Daily PDF Report
+    log "Generating daily PDF report..."
+    python daily_report.py >> "$LOG_FILE" 2>&1
+    log "✅ Daily report complete"
 
-# Email Alerts — Cyprus Alerts (score >= 8) + Pressure Index (>= 50)
-log "Checking email alerts..."
-python email_alerts.py >> "$LOG_FILE" 2>&1
-log "✅ Email alerts complete"
+    # Email Alerts — Cyprus Alerts (score >= 8) + Pressure Index (>= 50)
+    log "Checking email alerts..."
+    python email_alerts.py >> "$LOG_FILE" 2>&1
+    log "✅ Email alerts complete"
+else
+    log "⏭️  Daily report & email alerts SKIPPED (Gemini failure)"
+fi
 
 log "=== OSINT ENGINE END ==="
 

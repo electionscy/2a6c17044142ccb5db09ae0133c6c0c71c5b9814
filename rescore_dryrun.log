@@ -1,0 +1,78 @@
+Φόρτωση συναρτήσεων συστήματος (score_signal, extract_entities)...
+/home/agent/migration_agent/migration_agent_full.py:29: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+Loading embedding model...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 12907.75it/s]
+RSS feeds total: 22 | keywords: 72
+✅ Gemini απαντά (probe score=6)
+Σήματα προς επαναβαθμολόγηση: 60 (2026-10-27 → 2026-10-30, μόνο score=5)
+  [8954] 2026-10-27 bianet.org             5→5 =  Other→Other  Turkey  | Dozens detained in raids across Turkey over alleged links to
+  [8955] 2026-10-27 www.turkishminute.com  5→1 ↓  Other→Policy Change  Turkey  | Erdoğan ally urges Turkey, Azerbaijan to prevent lasting rif
+  [8956] 2026-10-27 www.turkishminute.com  5→1 ↓  Other→Other  Turkey  | Turkey’s main opposition plans European court challenge to c
+  [8957] 2026-10-27 www.turkishminute.com  5→1 ↓  Other→Policy Change  Greece  | Egypt, Bahrain, UAE back Greece against Turkey-Libya maritim
+  [8958] 2026-10-27 www.turkishminute.com  5→4 ↓  Other→Other  Turkey  | Turkey detains journalist over posts criticizing Azerbaijan’
+  [8959] 2026-10-27 www.turkishminute.com  5→6 ↑  Other→Humanitarian  Turkey  | Tornado kills 4 construction workers, injures another in sou
+  [8960] 2026-10-27 www.turkishminute.com  5→2 ↓  Other→Economic Migration  Turkey  | Erdoğan warns opponents against organizing mass protests lik
+  [8961] 2026-10-27 www.turkishminute.com  5→9 ↑  Other→Economic Migration  Turkey  | Turkey’s broadly defined unemployment rises to 31.2 percent 
+  [8962] 2026-10-27 www.turkishminute.com  5→1 ↓  Other→Other  Turkey  | Turkey detains 85 in raids on gang suspected in Poland Starl
+  [8963] 2026-10-27 egyptianstreets.com    5→6 ↑  Other→Other  Egypt  | Egypt Court Fines Mada Masr Editor-in-Chief Lina Attalah EGP
+  [8964] 2026-10-27 egyptianstreets.com    5→1 ↓  Other→Policy Change  Egypt  | Grand Egyptian Museum Announces New Ticket Price Increase
+  [8965] 2026-10-27 egyptianstreets.com    5→8 ↑  Other→Other  Egypt  | EgyptAir Adds Direct Flights Between Cairo and Birmingham
+  [8966] 2026-10-27 www.aljazeera.com      5→9 ↑  Other→Humanitarian  Syria  | Funeral held for family killed in Jordanian airstrikes in Sy
+  [8967] 2026-10-27 www.aljazeera.com      5→3 ↓  Other→Other  Israel  | Israeli military detains Egyptian national who crossed borde
+  [8968] 2026-10-27 www.middleeasteye.net  5→4 ↓  Other→Other  Egypt  | Egypt jails Mada Masr editor and orders outlet closed
+  [8969] 2026-10-27 www.al-monitor.com     5→8 ↑  Other→Humanitarian  Egypt  | Egypt orders closure of Mada Masr as court convicts editor L
+  [8970] 2026-10-27 www.al-monitor.com     5→9 ↑  Other→Border Crisis  -  | Syria slams Jordan over crossborder strikes, denies coordina
+  [8971] 2026-10-28 bianet.org             5→8 ↑  Other→Policy Change  -  | Looming Turkey-Armenia border opening presents new possibili
+  [8972] 2026-10-28 www.turkishminute.com  5→1 ↓  Other→Policy Change  Turkey  | Turkey says ready to sign maritime boundary deal with Egypt
+  [8973] 2026-10-28 www.turkishminute.com  5→6 ↑  Other→Other  Turkey  | Turkey’s media regulator again fines TV stations over journa
+  [8974] 2026-10-28 www.turkishminute.com  5→3 ↓  Other→Other  Turkey  | Turkey calls for halt to Black Sea ship attacks after fresh 
+  [8975] 2026-10-28 www.turkishminute.com  5→4 ↓  Other→Policy Change  Libya  | Turkey hosted talks on reunifying Libya’s rival administrati
+  [8976] 2026-10-28 www.turkishminute.com  5→1 ↓  Other→Policy Change  Turkey  | Turkey expects repayments to investors affected by fund scan
+  [8977] 2026-10-28 egyptianstreets.com    5→8 ↑  Other→Humanitarian  Egypt  | Egypt’s Ageing Population Exposes Gaps in Social Protection
+  [8978] 2026-10-28 egyptianstreets.com    5→8 ↑  Other→Other  Egypt  | El-Sisi’s Russia Visit: What’s in It for Egypt?
+  [8979] 2026-10-28 egyptianstreets.com    5→1 ↓  Other→Other  Egypt  | Egypt Sweeps All Seven Golds at African Table Tennis Champio
+  [8980] 2026-10-28 egyptianstreets.com    5→9 ↑  Other→Refugee Flow  Egypt  | Syrian Kitchens Turned Egypt into a Levantine Feast
+  [8981] 2026-10-28 egyptianstreets.com    5→1 ↓  Other→Other  Egypt  | Egyptian MP Seeks Details on Stray Dog Campaign Spending
+  [8982] 2026-10-28 egyptianstreets.com    5→2 ↓  Other→Other  Egypt  | A Statement From Egyptian Streets on Independent Media in Eg
+  [8983] 2026-10-28 egyptianstreets.com    5→1 ↓  Other→Other  Egypt  | Trevor Noah Is Coming to the Grand Egyptian Museum
+  [8984] 2026-10-28 www.al-monitor.com     5→9 ↑  Other→Other  Israel  | Israel's high-turnout vote brushed aside in rest of the Midd
+  [8985] 2026-10-28 www.al-monitor.com     5→8 ↑  Other→Other  -  | Iraq's Zaidi meets Sharaa on first Syria visit: What to know
+  [8986] 2026-10-28 www.al-monitor.com     5→8 ↑  Other→Policy Change  Syria  | Mona Lisa scrubbed from Syrian textbooks as critics slam con
+  [8987] 2026-10-29 www.turkishminute.com  5→9 ↑  Other→Policy Change  Turkey  | Senior PKK figure says Turkey’s peace process is ‘frozen,’ b
+  [8988] 2026-10-29 www.turkishminute.com  5→2 ↓  Other→Other  Turkey  | Aliyev to skip Ankara summit despite Erdoğan’s invitation am
+  [8989] 2026-10-29 www.turkishminute.com  5→1 ↓  Other→Other  Turkey  | 3 killed in rock formation collapse in Turkey’s Cappadocia r
+  [8990] 2026-10-29 www.turkishminute.com  5→6 ↑  Other→Policy Change  Canada  | Canadian senator slams Carney’s Turkey visit over Erdoğan’s 
+  [8991] 2026-10-29 www.turkishminute.com  5→1 ↓  Other→Other  Turkey  | Opposition district mayor in İstanbul released after 90 days
+  [8992] 2026-10-29 www.turkishminute.com  5→6 ↑  Other→Policy Change  Turkey  | Turkey plans $10 billion rail expansion to link China and Eu
+  [8993] 2026-10-29 egyptianstreets.com    5→2 ↓  Other→Policy Change  Egypt  | Egypt Moves to Raise Fines for False News, Reviews Digital S
+  [8994] 2026-10-29 www.aljazeera.com      5→9 ↑  Other→Humanitarian  Syria  | Damascus, Amman contradict each other on attack that killed 
+  [8995] 2026-10-29 www.al-monitor.com     5→9 ↑  Other→Other  -  | Egyptian man who fire-bombed pro-Israel rally in Colorado pl
+  [8996] 2026-10-29 www.al-monitor.com     5→1 ↓  Other→Other  Turkey  | Fairy chimney rockfall kills two at Turkey's Cappadocia tour
+  [8997] 2026-10-29 www.al-monitor.com     5→1 ↓  Other→Humanitarian  Turkey  | Rock collapse near UNESCO-listed site in Turkey’s Cappadocia
+  [8998] 2026-10-29 arij.net               5→6 ↑  Other→Humanitarian  Lebanon  | تحذيرات أميركية سابقة من غارات محتملة على بيروت تُتداول باعت
+  [8999] 2026-10-30 bianet.org             5→9 ↑  Other→Humanitarian  Turkey  | Women’s prison population in Turkey rises nearly 12-fold ove
+  [9000] 2026-10-30 www.turkishminute.com  5→2 ↓  Other→Other  Turkey  | Turkey detains 10 over alleged Gülen links in 3 provinces
+  [9001] 2026-10-30 www.turkishminute.com  5→1 ↓  Other→Other  Turkey  | French woman among 3 killed in Cappadocia rock spire collaps
+  [9002] 2026-10-30 www.turkishminute.com  5→6 ↑  Other→Other  Germany  | German court appoints provisional insolvency administrator f
+  [9003] 2026-10-30 www.turkishminute.com  5→9 ↑  Other→Policy Change  Turkey  | Zelensky to visit Turkey on Saturday for talks with Erdoğan
+  [9004] 2026-10-30 www.turkishminute.com  5→6 ↑  Other→Other  Turkey  | Turkish intelligence captures ISIL suspect in Afghanistan-Pa
+  [9005] 2026-10-30 www.turkishminute.com  5→1 ↓  Other→Other  Greece  | Greek PM calls Turkey-Libya maritime deal ‘void,’ urges Blac
+  [9006] 2026-10-30 www.turkishminute.com  5→8 ↑  Other→Humanitarian  Turkey  | Erdoğan, Trump discuss ties, Ukraine and Middle East in succ
+  [9007] 2026-10-30 www.turkishminute.com  5→2 ↓  Other→Other  Israel  | Turkey denies interference in Israeli election amid dispute 
+  [9008] 2026-10-30 egyptianstreets.com    5→2 ↓  Other→Other  Egypt  | Three Dead, 25 Injured as Bus Hits Truck on Egypt’s Red Sea 
+  [9009] 2026-10-30 egyptianstreets.com    5→1 ↓  Other→Other  Egypt  | Digital Billboard Hack Causes Inappropriate Footage to Appea
+  [9010] 2026-10-30 egyptianstreets.com    5→1 ↓  Other→Other  Egypt  | Simone, Nour, and the Unbothered Woman in Egyptian Pop
+  [9011] 2026-10-30 www.middleeasteye.net  5→7 ↑  Other→Other  Lebanon  | Lebanese court charges 13 over Hezbollah explosives shipment
+  [9012] 2026-10-30 www.al-monitor.com     5→2 ↓  Other→Other  Brazil  | Brazil's Lula to attend UN COP31 climate summit in Turkey
+  [9013] 2026-10-30 www.al-monitor.com     5→9 ↑  Other→Humanitarian  Syria  | Syria flash floods kill at least 5, force hundreds of famili
+
+(dry-run) Θα άλλαζαν 60 σήματα: ↑28 ↓31 =1. Τρέξε με --apply για εφαρμογή.
