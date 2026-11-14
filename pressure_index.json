@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-13 21:11",
+  "generated_at": "2026-11-14 21:08",
   "today_index": 14.3,
   "today_risk": "MINIMAL",
   "today_risk_color": "#0891b2",
   "forecast": [
     {
-      "date": "2026-11-13",
-      "day": "Πεμ",
+      "date": "2026-11-14",
+      "day": "Παρ",
       "index": 14.3,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
@@ -14,22 +14,13 @@
       "wave_height": 0.14
     },
     {
-      "date": "2026-11-14",
-      "day": "Παρ",
-      "index": 14.3,
-      "risk": "MINIMAL",
-      "risk_color": "#0891b2",
-      "confidence": 0.91,
-      "wave_height": 0.12
-    },
-    {
       "date": "2026-11-15",
       "day": "Σαβ",
       "index": 14.3,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.82,
-      "wave_height": 0.18
+      "confidence": 0.91,
+      "wave_height": 0.16
     },
     {
       "date": "2026-11-16",
@@ -37,8 +28,8 @@
       "index": 14.3,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.73,
-      "wave_height": 0.26
+      "confidence": 0.82,
+      "wave_height": 0.46
     },
     {
       "date": "2026-11-17",
@@ -46,26 +37,35 @@
       "index": 14.3,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.64,
-      "wave_height": 0.22
+      "confidence": 0.73,
+      "wave_height": 0.48
     },
     {
       "date": "2026-11-18",
       "day": "Τρι",
-      "index": 14.3,
+      "index": 12.8,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.55,
-      "wave_height": 0.2
+      "confidence": 0.64,
+      "wave_height": 0.54
     },
     {
       "date": "2026-11-19",
       "day": "Τετ",
-      "index": 10.8,
+      "index": 12.8,
+      "risk": "MINIMAL",
+      "risk_color": "#0891b2",
+      "confidence": 0.55,
+      "wave_height": 0.72
+    },
+    {
+      "date": "2026-11-20",
+      "day": "Πεμ",
+      "index": 12.8,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
       "confidence": 0.46,
-      "wave_height": 1.68
+      "wave_height": 0.84
     }
   ],
   "components": {
