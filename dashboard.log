@@ -491,3 +491,27 @@
 2026-11-18 19:10:57,753 | INFO | Email '[Migration Alert] 12 High-Priority Signals — 2026-11-18' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
 2026-11-18 19:10:57,775 | INFO | Attached: OSINT_Report_2026-11-18.pdf
 2026-11-18 19:11:00,060 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 18/11/2026' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
+2026-11-18 20:41:36,123 | INFO | DB load OK: 5704 records
+2026-11-18 20:41:40,118 | WARNING | DTM API failed: No secrets found. Valid paths for a secrets.toml file or secret directories are: /home/agent/.streamlit/secrets.toml, /home/agent/migration_agent/.streamlit/secrets.toml
+2026-11-18 20:41:57,127 | INFO | RATING | user=cypronetwork signal=9534 rating=4
+2026-11-18 20:42:02,581 | INFO | RATING | user=cypronetwork signal=9542 rating=4
+2026-11-18 20:42:39,065 | INFO | RATING | user=cypronetwork signal=9539 rating=3
+2026-11-18 20:42:46,826 | INFO | RATING | user=cypronetwork signal=9540 rating=4
+2026-11-18 20:42:50,611 | INFO | RATING | user=cypronetwork signal=9541 rating=4
+2026-11-18 20:42:54,124 | INFO | RATING | user=cypronetwork signal=9543 rating=2
+2026-11-18 20:43:04,916 | INFO | RATING | user=cypronetwork signal=9545 rating=3
+2026-11-18 20:43:13,909 | INFO | RATING | user=cypronetwork signal=9531 rating=2
+2026-11-18 20:43:16,809 | INFO | RATING | user=cypronetwork signal=9536 rating=4
+2026-11-18 20:43:22,777 | INFO | RATING | user=cypronetwork signal=9538 rating=4
+2026-11-18 20:43:25,598 | INFO | RATING | user=cypronetwork signal=9544 rating=4
+2026-11-18 20:43:30,152 | INFO | RATING | user=cypronetwork signal=9554 rating=4
+2026-11-18 20:43:34,632 | INFO | RATING | user=cypronetwork signal=9530 rating=3
+2026-11-18 20:43:37,784 | INFO | RATING | user=cypronetwork signal=9546 rating=3
+2026-11-18 20:43:42,044 | INFO | RATING | user=cypronetwork signal=9547 rating=5
+2026-11-18 20:43:45,011 | INFO | RATING | user=cypronetwork signal=9550 rating=5
+2026-11-18 20:43:47,090 | INFO | RATING | user=cypronetwork signal=9555 rating=5
+2026-11-19 16:05:21,403 | INFO | DB load OK: 5704 records
+2026-11-19 16:05:25,231 | WARNING | DTM API failed: No secrets found. Valid paths for a secrets.toml file or secret directories are: /home/agent/.streamlit/secrets.toml, /home/agent/migration_agent/.streamlit/secrets.toml
+2026-11-19 19:10:34,067 | INFO | Email '[Migration Alert] 5 High-Priority Signals — 2026-11-19' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
+2026-11-19 19:10:34,091 | INFO | Attached: OSINT_Report_2026-11-19.pdf
+2026-11-19 19:10:36,388 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 19/11/2026' → ΟΛΟΙ οι 7 παραλήπτες δέχτηκαν
