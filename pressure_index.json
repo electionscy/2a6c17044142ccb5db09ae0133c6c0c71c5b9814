@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-20 21:10",
+  "generated_at": "2026-11-21 21:07",
   "today_index": 20.9,
   "today_risk": "LOW",
   "today_risk_color": "#16a34a",
   "forecast": [
     {
-      "date": "2026-11-20",
-      "day": "Πεμ",
+      "date": "2026-11-21",
+      "day": "Παρ",
       "index": 20.9,
       "risk": "LOW",
       "risk_color": "#16a34a",
@@ -14,31 +14,22 @@
       "wave_height": 1.1
     },
     {
-      "date": "2026-11-21",
-      "day": "Παρ",
-      "index": 20.9,
-      "risk": "LOW",
-      "risk_color": "#16a34a",
-      "confidence": 0.91,
-      "wave_height": 1.06
-    },
-    {
       "date": "2026-11-22",
       "day": "Σαβ",
       "index": 20.9,
       "risk": "LOW",
       "risk_color": "#16a34a",
-      "confidence": 0.82,
-      "wave_height": 0.72
+      "confidence": 0.91,
+      "wave_height": 0.78
     },
     {
       "date": "2026-11-23",
       "day": "Κυρ",
-      "index": 22.4,
+      "index": 20.9,
       "risk": "LOW",
       "risk_color": "#16a34a",
-      "confidence": 0.73,
-      "wave_height": 0.36
+      "confidence": 0.82,
+      "wave_height": 0.52
     },
     {
       "date": "2026-11-24",
@@ -46,8 +37,8 @@
       "index": 20.9,
       "risk": "LOW",
       "risk_color": "#16a34a",
-      "confidence": 0.64,
-      "wave_height": 0.78
+      "confidence": 0.73,
+      "wave_height": 0.86
     },
     {
       "date": "2026-11-25",
@@ -55,8 +46,8 @@
       "index": 20.9,
       "risk": "LOW",
       "risk_color": "#16a34a",
-      "confidence": 0.55,
-      "wave_height": 0.58
+      "confidence": 0.64,
+      "wave_height": 0.66
     },
     {
       "date": "2026-11-26",
@@ -64,8 +55,17 @@
       "index": 20.9,
       "risk": "LOW",
       "risk_color": "#16a34a",
+      "confidence": 0.55,
+      "wave_height": 0.52
+    },
+    {
+      "date": "2026-11-27",
+      "day": "Πεμ",
+      "index": 22.4,
+      "risk": "LOW",
+      "risk_color": "#16a34a",
       "confidence": 0.46,
-      "wave_height": 0.56
+      "wave_height": 0.42
     }
   ],
   "components": {
