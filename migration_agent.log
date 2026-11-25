@@ -21443,3 +21443,63 @@
 2026-11-24 19:08:52,672 | INFO | AFC is enabled with max remote calls: 10.
 2026-11-24 19:09:00,290 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
 2026-11-24 19:09:00,296 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:07:09,889 | INFO | Connecting to 149.154.167.92:443/TcpFull...
+2026-11-25 19:07:09,903 | INFO | Connection to 149.154.167.92:443/TcpFull complete!
+2026-11-25 19:07:10,692 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:07:19,379 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:07:19,404 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:07:29,422 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:07:29,553 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:07:37,167 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:07:37,174 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:07:44,545 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:07:44,570 | WARNING | TG CYPRUS ALERT score=8: @lebanonnews2 — [BORDER INFO] Τρεις πολύ ισχυρές εκρήξεις σημειώθηκαν στην πόλη Αλ-Καντάρα του Ν
+2026-11-25 19:07:44,570 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:07:52,829 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:07:52,850 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:07:59,335 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:07:59,342 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:08:11,929 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:08:11,955 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:08:24,614 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:08:24,634 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:08:46,686 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:08:46,708 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:08:58,047 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:08:58,064 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:09:11,967 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:09:11,984 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:09:24,534 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:09:24,545 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:09:42,029 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:09:42,038 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:09:51,075 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:09:51,080 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:10:01,320 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:10:01,336 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:10:14,501 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:10:14,513 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:10:27,560 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:10:27,566 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:10:38,028 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:10:38,046 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:10:46,750 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:10:46,768 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:10:55,894 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:10:55,912 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:11:02,290 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:11:02,295 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:11:10,542 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:11:10,548 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:11:18,662 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:11:18,671 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:11:27,432 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:11:27,449 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:11:35,780 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:11:35,785 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:11:43,574 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:11:43,592 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:11:56,940 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:11:56,948 | INFO | AFC is enabled with max remote calls: 10.
+2026-11-25 19:12:03,672 | INFO | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-11-25 19:12:03,827 | INFO | AFC is enabled with max remote calls: 10.
