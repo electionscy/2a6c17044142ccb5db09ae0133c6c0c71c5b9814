@@ -1,82 +1,82 @@
 {
-  "generated_at": "2026-11-30 21:10",
-  "today_index": 20.9,
-  "today_risk": "LOW",
-  "today_risk_color": "#16a34a",
+  "generated_at": "2026-12-01 21:12",
+  "today_index": 18.6,
+  "today_risk": "MINIMAL",
+  "today_risk_color": "#0891b2",
   "forecast": [
-    {
-      "date": "2026-11-30",
-      "day": "Κυρ",
-      "index": 20.9,
-      "risk": "LOW",
-      "risk_color": "#16a34a",
-      "confidence": 1.0,
-      "wave_height": 0.84
-    },
     {
       "date": "2026-12-01",
       "day": "Δευ",
-      "index": 19.9,
+      "index": 18.6,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.91,
-      "wave_height": 0.88
+      "confidence": 1.0,
+      "wave_height": 0.94
     },
     {
       "date": "2026-12-02",
       "day": "Τρι",
-      "index": 19.9,
+      "index": 18.6,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.82,
-      "wave_height": 0.96
+      "confidence": 0.91,
+      "wave_height": 0.92
     },
     {
       "date": "2026-12-03",
       "day": "Τετ",
-      "index": 19.9,
+      "index": 18.6,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.73,
-      "wave_height": 1.06
+      "confidence": 0.82,
+      "wave_height": 1.1
     },
     {
       "date": "2026-12-04",
       "day": "Πεμ",
-      "index": 19.9,
+      "index": 18.6,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.64,
-      "wave_height": 0.8
+      "confidence": 0.73,
+      "wave_height": 0.86
     },
     {
       "date": "2026-12-05",
       "day": "Παρ",
-      "index": 19.9,
+      "index": 18.6,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.55,
-      "wave_height": 0.52
+      "confidence": 0.64,
+      "wave_height": 0.58
     },
     {
       "date": "2026-12-06",
       "day": "Σαβ",
-      "index": 19.9,
+      "index": 18.6,
+      "risk": "MINIMAL",
+      "risk_color": "#0891b2",
+      "confidence": 0.55,
+      "wave_height": 0.88
+    },
+    {
+      "date": "2026-12-07",
+      "day": "Κυρ",
+      "index": 18.6,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
       "confidence": 0.46,
-      "wave_height": 1.12
+      "wave_height": 0.98
     }
   ],
   "components": {
-    "arrivals_anchor": 34.9,
+    "arrivals_anchor": 32.2,
     "flow_gate": 0.5,
     "flow_mentions_14d": 0,
     "transit_bump": 0.0,
     "transit_mentions_14d": 0,
     "conflict_modifier": 8.0,
-    "latest_monthly_rate": 343.0,
+    "latest_monthly_rate": 314.0,
     "baseline_monthly": 565
   },
-  "interpretation": "Χαμηλή πίεση. Ρυθμός ~343/μήνα. Παρακολούθηση χωρίς ανησυχία."
+  "interpretation": "Ελάχιστη πίεση. Οι αφίξεις (~314/μήνα) παραμένουν δραματικά μειωμένες έναντι του baseline 2024. 0 αναφορές άμεσων ροών το 14ήμερο."
 }
