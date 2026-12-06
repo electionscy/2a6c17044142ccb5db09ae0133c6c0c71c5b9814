@@ -433,13 +433,14 @@ status = load_status()
 # Μόνο οι ονομαστικοί λογαριασμοί του Υφυπουργείου αξιολογούν· όλοι βλέπουν
 # τη μέση αξιολόγηση. Αποθήκευση στον πίνακα `ratings` του migration_data.db.
 
-RATERS = {"crousos", "lkaoullas", "phadjinicolaou", "anikolaidou", "sviolari", "cypronetwork"}
+RATERS = {"crousos", "lkaoullas", "phadjinicolaou", "anikolaidou", "sviolari", "lantoniou", "cypronetwork"}
 RATER_NAMES = {
     "crousos":        "Χ. Ρούσος",
     "lkaoullas":      "Λ. Καούλλας",
     "phadjinicolaou": "Π. Χατζηνικολάου",
     "anikolaidou":    "Α. Νικολαΐδου",
     "sviolari":       "Σ. Βιολάρη",
+    "lantoniou":      "Λ. Αντωνίου",
     "cypronetwork":   "Cypronetwork",
 }
 RATING_LABELS = {1: "1 · Άσχετη", 2: "2", 3: "3", 4: "4", 5: "5 · Πολύ σημαντική"}

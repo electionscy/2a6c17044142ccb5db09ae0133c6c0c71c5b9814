@@ -69,6 +69,7 @@ RECIPIENTS = [
     "phadjinicolaou@mip.gov.cy",
     "anikolaidou@pio.moi.gov.cy",
     "sviolari@asylum.mip.gov.cy",
+    "lantoniou@asylum.mip.gov.cy",
 ]
 
 DB_PATH     = os.path.join(BASE_DIR, "migration_data.db")
