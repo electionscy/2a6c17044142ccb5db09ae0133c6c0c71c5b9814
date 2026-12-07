@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06 21:02",
+  "generated_at": "2026-12-07 21:02",
   "today_index": 18.6,
   "today_risk": "MINIMAL",
   "today_risk_color": "#0891b2",
   "forecast": [
     {
-      "date": "2026-12-06",
-      "day": "Σαβ",
+      "date": "2026-12-07",
+      "day": "Κυρ",
       "index": 18.6,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
@@ -14,22 +14,13 @@
       "wave_height": 1.2
     },
     {
-      "date": "2026-12-07",
-      "day": "Κυρ",
-      "index": 16.6,
-      "risk": "MINIMAL",
-      "risk_color": "#0891b2",
-      "confidence": 0.91,
-      "wave_height": 1.26
-    },
-    {
       "date": "2026-12-08",
       "day": "Δευ",
       "index": 18.6,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.82,
-      "wave_height": 0.9
+      "confidence": 0.91,
+      "wave_height": 0.94
     },
     {
       "date": "2026-12-09",
@@ -37,8 +28,8 @@
       "index": 20.1,
       "risk": "LOW",
       "risk_color": "#16a34a",
-      "confidence": 0.73,
-      "wave_height": 0.38
+      "confidence": 0.82,
+      "wave_height": 0.46
     },
     {
       "date": "2026-12-10",
@@ -46,7 +37,7 @@
       "index": 20.1,
       "risk": "LOW",
       "risk_color": "#16a34a",
-      "confidence": 0.64,
+      "confidence": 0.73,
       "wave_height": 0.48
     },
     {
@@ -55,8 +46,8 @@
       "index": 16.6,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.55,
-      "wave_height": 1.86
+      "confidence": 0.64,
+      "wave_height": 1.72
     },
     {
       "date": "2026-12-12",
@@ -64,8 +55,17 @@
       "index": 16.6,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
+      "confidence": 0.55,
+      "wave_height": 1.36
+    },
+    {
+      "date": "2026-12-13",
+      "day": "Σαβ",
+      "index": 16.6,
+      "risk": "MINIMAL",
+      "risk_color": "#0891b2",
       "confidence": 0.46,
-      "wave_height": 1.42
+      "wave_height": 1.66
     }
   ],
   "components": {
