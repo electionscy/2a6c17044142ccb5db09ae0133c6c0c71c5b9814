@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-08 21:03",
-  "today_index": 18.6,
+  "generated_at": "2026-12-09 21:03",
+  "today_index": 17.7,
   "today_risk": "MINIMAL",
   "today_risk_color": "#0891b2",
   "forecast": [
     {
-      "date": "2026-12-08",
-      "day": "Δευ",
-      "index": 18.6,
+      "date": "2026-12-09",
+      "day": "Τρι",
+      "index": 17.7,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
       "confidence": 1.0,
-      "wave_height": 0.94
-    },
-    {
-      "date": "2026-12-09",
-      "day": "Τρι",
-      "index": 20.1,
-      "risk": "LOW",
-      "risk_color": "#16a34a",
-      "confidence": 0.91,
-      "wave_height": 0.48
+      "wave_height": 0.46
     },
     {
       "date": "2026-12-10",
       "day": "Τετ",
-      "index": 18.6,
+      "index": 17.7,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.82,
-      "wave_height": 0.6
+      "confidence": 0.91,
+      "wave_height": 0.48
     },
     {
       "date": "2026-12-11",
       "day": "Πεμ",
-      "index": 16.6,
+      "index": 16.2,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.73,
-      "wave_height": 1.26
+      "confidence": 0.82,
+      "wave_height": 1.16
     },
     {
       "date": "2026-12-12",
       "day": "Παρ",
-      "index": 18.6,
+      "index": 16.2,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.64,
-      "wave_height": 1.0
+      "confidence": 0.73,
+      "wave_height": 1.04
     },
     {
       "date": "2026-12-13",
       "day": "Σαβ",
-      "index": 16.6,
+      "index": 14.2,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.55,
-      "wave_height": 1.58
+      "confidence": 0.64,
+      "wave_height": 1.36
     },
     {
       "date": "2026-12-14",
       "day": "Κυρ",
-      "index": 16.6,
+      "index": 16.2,
+      "risk": "MINIMAL",
+      "risk_color": "#0891b2",
+      "confidence": 0.55,
+      "wave_height": 1.16
+    },
+    {
+      "date": "2026-12-15",
+      "day": "Δευ",
+      "index": 16.2,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
       "confidence": 0.46,
-      "wave_height": 1.34
+      "wave_height": 0.64
     }
   ],
   "components": {
@@ -74,7 +74,7 @@
     "flow_mentions_14d": 0,
     "transit_bump": 0.0,
     "transit_mentions_14d": 0,
-    "conflict_modifier": 8.0,
+    "conflict_modifier": 3.2,
     "latest_monthly_rate": 314.0,
     "baseline_monthly": 565
   },
