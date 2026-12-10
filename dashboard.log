@@ -570,3 +570,17 @@
 2026-12-08 19:03:11,098 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 08/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
 2026-12-09 19:03:40,785 | INFO | Attached: OSINT_Report_2026-12-09.pdf
 2026-12-09 19:03:43,184 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 09/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
+2026-12-10 07:10:50,216 | INFO | DB load OK: 6360 records
+2026-12-10 07:10:55,577 | WARNING | DTM API failed: No secrets found. Valid paths for a secrets.toml file or secret directories are: /home/agent/.streamlit/secrets.toml, /home/agent/migration_agent/.streamlit/secrets.toml
+2026-12-10 08:06:54,035 | INFO | DB load OK: 6360 records
+2026-12-10 08:54:42,967 | INFO | RATING | user=cypronetwork signal=10143 rating=1
+2026-12-10 08:54:43,063 | INFO | DB load OK: 6360 records
+2026-12-10 08:54:44,693 | INFO | RATING | user=cypronetwork signal=10143 rating=2
+2026-12-10 08:54:47,736 | INFO | RATING | user=cypronetwork signal=10143 rating=3
+2026-12-10 08:54:50,796 | INFO | RATING | user=cypronetwork signal=10143 rating=4
+2026-12-10 08:54:52,225 | INFO | RATING | user=cypronetwork signal=10143 rating=5
+2026-12-10 08:58:35,639 | INFO | RATING | user=cypronetwork signal=10143 rating=4
+2026-12-10 08:58:36,678 | INFO | RATING | user=cypronetwork signal=10143 rating=5
+2026-12-10 17:47:57,383 | INFO | DB load OK: 6360 records
+2026-12-10 19:03:32,416 | INFO | Attached: OSINT_Report_2026-12-10.pdf
+2026-12-10 19:03:34,971 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 10/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
