@@ -1,0 +1,109 @@
+/home/agent/migration_agent/compare_prompts.py:23: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+Μοντέλο: models/gemini-2.5-flash
+A) Πρόσφατα RSS (από 2/12): 40   B) Με ανθρώπινη αξιολόγηση: 41
+
+===== A) ΠΡΟΣΦΑΤΑ RSS ΣΗΜΑΤΑ (μετά την αλλαγή μοντέλου) =====
+   id ημ/νία     DB ΠΑΛΙΟ  ΝΕΟ  πηγή             | τίτλος
+10234 2026-12-10  2     2    3  www.al-monitor.c | What is Lebanon's Hezbollah?
+10233 2026-12-10  2     2    2  www.al-monitor.c | Trump floats sanctions waiver for buyer of Turkey's Russian S-400s
+10232 2026-12-10  4     4    5  www.al-monitor.c | Egypt raises fuel prices 10% as Iran war strains budget: What to know
+10231 2026-12-10  2     2    1  www.al-monitor.c | Turkey reinstates two pro-Kurdish mayors previously removed from offic
+10230 2026-12-10  7     8    1  www.al-monitor.c | US ending deportation protections for Lebanese nationals
+10229 2026-12-10  2     8    6  www.middleeastey | US-backed Hezbollah crackdown makes a showdown inevitable
+10228 2026-12-10  2     3    5  www.middleeastey | Lebanese cabinet meeting postponed after Hezbollah supporters block ro
+10227 2026-12-10  2     5    5  www.middleeastey | Israel bombing Zawar al-Sharqiyah in southern Lebanon
+10226 2026-12-10  3     7    2  www.middleeastey | 'We’ll flog you': Egyptian women dissidents facing constant harassment
+10225 2026-12-10  3     5    5  www.aljazeera.co | Why has Egypt raised petrol prices by 10 percent again?
+10224 2026-12-10  5     5    5  egyptianstreets. | Egypt Raises Fuel Prices by Up to 19% in Second Increase of 2026
+10223 2026-12-10  2     2    5  egyptianstreets. | Egyptians Face Higher Public Transport Fares Following Fuel Price Incr
+10222 2026-12-10  2     1    1  egyptianstreets. | El-Sisi Directs Study Into Featuring Women Quran Reciters on the Radio
+10221 2026-12-10  1     1    1  www.turkishminut | Turkey’s central bank holds key interest rate at 36 percent
+10220 2026-12-10  1     1    1  www.turkishminut | Turkish court orders 69 accounts blocked over posts about former minis
+10219 2026-12-10  1     1    1  www.turkishminut | Turkey seeks up to 20 years for 31 suspects over alleged searches of E
+10218 2026-12-10  3     3    1  www.turkishminut | Turkey restores 2 Kurdish mayors it removed from office
+10217 2026-12-10  1     1    1  bianet.org       | How much poorer have people with disabilities in Turkey become in real
+10216 2026-12-10  1     1    1  bianet.org       | Gas bills strain households in Turkey amid cold wave as government den
+10215 2026-12-10  5     6    3  bianet.org       | Turkey reinstates two Kurdish mayors in unprecedented move amid peace 
+10192 2026-12-09  2     1    5  www.al-monitor.c | Hezbollah supporters block roads for hours in show of force against go
+10191 2026-12-09  2     1    3  www.al-monitor.c | Rubio cites cooperation between Syria and Israel
+10190 2026-12-09  2     2    1  www.al-monitor.c | 'Loss of innocence': Saudis adjust to life in the shadow of war
+10189 2026-12-09  1     1    3  www.middleeastey | Iran’s embassy accuses US of undermining Lebanon’s security
+10188 2026-12-09  1     1    2  www.middleeastey | Turkey nears deal to sell Russian S-400s as it eyes US F-35 jets
+10187 2026-12-09  1     1    1  egyptianstreets. | Egypt Police Arrest Three Men After Video Shows Assault on Young Woman
+10186 2026-12-09  2     1    1  egyptianstreets. | Egypt Allocates Red Sea Land to Back Sukuk and Reduce Public Debt
+10185 2026-12-09  1     1    1  egyptianstreets. | Child Arrested After Filmed Running on Moving Train Roof in Alexandria
+10184 2026-12-09  2     2    1  egyptianstreets. | Egyptian Among 13 Injured in Houthi Strike on Riyadh Tower
+10183 2026-12-09  1     1    1  www.turkishminut | Turkey’s top appeals court rejects challenge to opposition leader’s ou
+10182 2026-12-09  1     1    1  www.turkishminut | Turkey’s civil and criminal courts trail European benchmarks for speed
+10181 2026-12-09  1     2    1  www.turkishminut | Turkish court orders social media block on news outlet covering fund s
+10180 2026-12-09  2     1    1  www.turkishminut | Turkey was main route for JCB machinery sent to Russia after UK sancti
+10179 2026-12-09  3     2    2  www.turkishminut | 2,347 deaths, 2,477 torture or mistreatment cases in Turkey in 11 mont
+10178 2026-12-09  1     1    1  www.turkishminut | World Cup, Gemini top Google’s 2026 search trends in Turkey
+10177 2026-12-09  4     5    1  www.turkishminut | Armenia expects Turkey border to reopen as US-backed transport project
+10176 2026-12-09  1     2    1  www.turkishminut | İstanbul earthquake could kill 70,000 in worst-case scenario: study
+10175 2026-12-09  2     2    1  www.turkishminut | ECtHR finds Turkey violated Greek Orthodox foundations’ property right
+10174 2026-12-09  2     2    1  www.turkishminut | Turkish state mining company to begin gold production in Niger
+10173 2026-12-09  1     1    1  bianet.org       | Explosion in coal mine in northern Turkey leaves 14 workers injured
+
+  Μέσος όρος: παλιό 2.5 | νέο 2.1
+  Alerts (>=8): παλιό 2 | νέο 0  (σε 40 ειδήσεις)
+  Score 7:      παλιό 1 | νέο 0
+
+===== B) ΣΗΜΑΤΑ ΜΕ ΑΝΘΡΩΠΙΝΗ ΑΞΙΟΛΟΓΗΣΗ =====
+   id ημ/νία     DB ΠΑΛΙΟ  ΝΕΟ ΑΝΘΡ  πηγή             | τίτλος
+10143 2026-12-08  8     7    5  5.0  syriadirect.org  | Syria’s transition: Why 2027 is the make-or-break year
+ 9545 2026-11-18  9     7    3  3.0  www.al-monitor.c | Turkey turns up pressure over integration of Kurdish-led forces in Syr
+ 9544 2026-11-18  8     2    1  4.0  www.al-monitor.c | OPEC speaks up for fossil fuels at COP31 climate talks
+ 9543 2026-11-18  9     4    1  2.0  www.al-monitor.c | Iraq sentences six French ISIS members to life in prison: What to know
+ 9542 2026-11-18 10     8    3  4.0  www.middleeastey | Israeli defence minister says Israel will indefinitely occupy Gaza, Le
+ 9541 2026-11-18  9     5    6  4.0  www.aljazeera.co | Israeli forces demolish homes in southern Lebanon
+ 9540 2026-11-18  9     3    5  4.0  www.aljazeera.co | World Bank official says Lebanon reconstruction making slow progress
+ 9539 2026-11-18  9     4    3  3.0  www.turkishminut | Jailed PKK founder’s proposed peace council to include politicians fro
+ 9538 2026-11-18  8     5    1  4.0  www.turkishminut | Turkey offers 5-year residence permits for investments of $200,000
+ 9536 2026-11-18  8     2    1  4.0  www.turkishminut | Turkey blocks 1,072 social media accounts over alleged Gülen links in 
+ 9534 2026-11-18 10     8    7  4.0  www.turkishminut | Returns to Syria from Turkey exceed 775,000 since Assad’s fall: minist
+ 9531 2026-11-18  8     1    1  2.0  www.turkishminut | Divisions deepen as COP31 in Turkey struggles for climate deal
+ 9530 2026-11-18  7     1    1  3.0  bianet.org       | İstanbul prosecutors seek permission to investigate former banking reg
+ 9013 2026-10-30  7     6    5  4.0  www.al-monitor.c | Syria flash floods kill at least 5, force hundreds of families from ca
+ 9005 2026-10-30  8     3    3  3.0  www.turkishminut | Greek PM calls Turkey-Libya maritime deal ‘void,’ urges Black Sea ship
+ 9004 2026-10-30  8     2    1  2.0  www.turkishminut | Turkish intelligence captures ISIL suspect in Afghanistan-Pakistan reg
+ 9003 2026-10-30  6     2    1  2.0  www.turkishminut | Zelensky to visit Turkey on Saturday for talks with Erdoğan
+ 9002 2026-10-30  6     1    1  2.0  www.turkishminut | German court appoints provisional insolvency administrator for 3 Tera-
+ 9000 2026-10-30  7     2    1  3.0  www.turkishminut | Turkey detains 10 over alleged Gülen links in 3 provinces
+ 8999 2026-10-30  8     1    1  3.0  bianet.org       | Women’s prison population in Turkey rises nearly 12-fold over two deca
+ 8998 2026-10-29  9     2    3  4.0  arij.net         | تحذيرات أميركية سابقة من غارات محتملة على بيروت تُتداول باعتبارها جديد
+ 8563 2026-10-14  8     2    4  4.0  www.al-monitor.c | UN peacekeeping chief says talks on future of Lebanon mission must beg
+ 8562 2026-10-14  7     3    5  4.0  www.middleeastey | UN says wants Lebanon stability as end of peacekeepers' mandate looms
+ 8561 2026-10-14  6     1    3  3.0  www.aljazeera.co | Suspected Israeli online operations cause alarm in Iran and Lebanon
+ 8560 2026-10-14  9     5    1  1.0  feeds.bbci.co.uk | العلاقات المصرية السودانية: تاريخ من التقارب والتباعد تحدده ملفات الأم
+ 8559 2026-10-14  8     1    1  2.0  egyptianstreets. | Egyptian Students to Receive Free Year of Google AI Access
+ 8558 2026-10-14  8     5    2  1.0  www.madamasr.com | Sudan, Egypt to pursue joint border security, as public tensions flare
+ 8557 2026-10-14  7     1    1  1.0  www.turkishminut | Turkish court rejects Kavala’s release and retrial despite ECtHR rulin
+ 8556 2026-10-14  8     2    1  2.0  www.turkishminut | ‘No legal protection left’: Turkey’s Halk TV takeover sparks press fre
+ 8554 2026-10-14  9     5    3  5.0  www.turkishminut | Turkey drafts data protection reforms in renewed push for EU visa-free
+ 8553 2026-10-14  6     2    2  2.0  www.turkishminut | Cyprus president plans first Turkey visit in a decade for UN climate s
+ 8549 2026-10-14  8     2    1  1.0  bianet.org       | Pro-Kurdish Mezopotamya Agency’s X account blocked in Turkey
+ 7929 2026-09-24  8     7    1  3.0  www.al-monitor.c | Turkey warns Greece-Cyprus-Israel power cable needs Ankara's approval
+ 7928 2026-09-24  9     3    3  5.0  www.middleeastey | Lebanon's prime minister tells Iranian president country cannot be are
+ 7926 2026-09-24  8     1    1  1.0  egyptianstreets. | Egypt’s First Local Industrial Robot Is Here
+ 7924 2026-09-24  8     2    5  2.0  www.turkishminut | EBRD cuts Turkey’s 2026 growth forecast to 3 percent
+ 7921 2026-09-24  8     2    1  2.0  www.turkishminut | Turkey blocks X account of prominent digital rights advocate Yaman Akd
+ 7919 2026-09-24  6     2    3  3.0  www.turkishminut | Turkey, Lebanon revisit gas and power links amid shortages
+ 7918 2026-09-24  6     1    1  2.0  www.turkishminut | Turkey rebukes Israeli minister’s ‘paper sultan’ attack over Gaza
+ 7917 2026-09-24  6     1    1  3.0  bianet.org       | Magnitude 5.4 earthquake in southeastern Turkey
+ 7916 2026-09-24  9     4    1  2.0  bianet.org       | Kurdish writer Suzan Samancı given travel ban after returning to Turke
+
+  Μέσος όρος: παλιό 3.1 | νέο 2.3
+  Alerts (>=8): παλιό 2 | νέο 0  (σε 41 ειδήσεις)
+  Score 7:      παλιό 3 | νέο 1
+  Συμφωνία με ανθρώπινη αξιολόγηση (Spearman): παλιό 0.43 | νέο 0.59   (1 = τέλεια, 0 = καμία)
+
+ΤΕΛΟΣ — δεν γράφτηκε τίποτα στη βάση.

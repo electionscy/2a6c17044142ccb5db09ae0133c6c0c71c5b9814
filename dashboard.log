@@ -584,3 +584,27 @@
 2026-12-10 17:47:57,383 | INFO | DB load OK: 6360 records
 2026-12-10 19:03:32,416 | INFO | Attached: OSINT_Report_2026-12-10.pdf
 2026-12-10 19:03:34,971 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 10/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
+2026-12-11 12:29:15,724 | INFO | DB load OK: 6395 records
+2026-12-11 12:29:23,309 | WARNING | DTM API failed: No secrets found. Valid paths for a secrets.toml file or secret directories are: /home/agent/.streamlit/secrets.toml, /home/agent/migration_agent/.streamlit/secrets.toml
+2026-12-11 12:29:42,204 | INFO | RATING | user=crousos signal=10230 rating=4
+2026-12-11 12:30:16,049 | INFO | RATING | user=crousos signal=10143 rating=4
+2026-12-11 12:30:26,815 | INFO | RATING | user=crousos signal=10152 rating=1
+2026-12-11 12:30:39,417 | INFO | RATING | user=crousos signal=10126 rating=4
+2026-12-11 12:30:50,679 | INFO | RATING | user=crousos signal=10092 rating=2
+2026-12-11 12:31:04,165 | INFO | RATING | user=crousos signal=10165 rating=2
+2026-12-11 12:31:09,646 | INFO | RATING | user=crousos signal=10040 rating=2
+2026-12-11 12:31:14,710 | INFO | RATING | user=crousos signal=9994 rating=1
+2026-12-11 12:31:22,161 | INFO | RATING | user=crousos signal=10146 rating=3
+2026-12-11 12:31:27,860 | INFO | RATING | user=crousos signal=10159 rating=2
+2026-12-11 12:31:35,897 | INFO | RATING | user=crousos signal=10167 rating=5
+2026-12-11 12:31:45,274 | INFO | RATING | user=crousos signal=10168 rating=2
+2026-12-11 12:31:52,708 | INFO | RATING | user=crousos signal=10138 rating=1
+2026-12-11 12:31:55,922 | INFO | RATING | user=crousos signal=10140 rating=1
+2026-12-11 12:32:00,946 | INFO | RATING | user=crousos signal=10142 rating=2
+2026-12-11 12:32:09,313 | INFO | RATING | user=crousos signal=10106 rating=2
+2026-12-11 12:32:16,796 | INFO | RATING | user=crousos signal=10059 rating=5
+2026-12-11 12:32:28,280 | INFO | RATING | user=crousos signal=10069 rating=2
+2026-12-11 12:32:33,757 | INFO | RATING | user=crousos signal=9999 rating=5
+2026-12-11 19:03:01,488 | INFO | Email '[Migration Alert] 2 High-Priority Signals — 2026-12-11' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
+2026-12-11 19:03:01,502 | INFO | Attached: OSINT_Report_2026-12-11.pdf
+2026-12-11 19:03:04,065 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 11/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν

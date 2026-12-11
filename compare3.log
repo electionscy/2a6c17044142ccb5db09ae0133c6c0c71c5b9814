@@ -1,0 +1,63 @@
+/home/agent/migration_agent/compare_prompts.py:23: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+Μοντέλο: models/gemini-2.5-flash
+A) Πρόσφατα RSS (από 2/12): 40   B) Με ανθρώπινη αξιολόγηση: 41
+
+Δοκιμή 2 — σχετικές ειδήσεις (RSS + Telegram) από 15/11: 40
+Στήλη DB: πριν την 1/12 = παλιό μοντέλο· TG = δικό του prompt.
+
+===== Γ) ΣΧΕΤΙΚΕΣ ΕΙΔΗΣΕΙΣ — RSS + TELEGRAM =====
+   id ημ/νία     DB ΠΑΛΙΟ  ΝΕΟ  πηγή             | τίτλος
+10240 2026-12-10  3     1    3  TG: ليبانون نيوز | [MACRO INFO] Ισραηλινά μέσα ενημέρωσης εκτιμούν ότι μη επανδρωμένο αερ
+10235 2026-12-10  4     5    5  TG: ليبانون نيوز | [MACRO INFO] Ο Νουάφ Σαλάμ δηλώνει ότι η Χεζμπολάχ φέρει την πολιτική 
+10230 2026-12-10  7     8    3  www.al-monitor.c | US ending deportation protections for Lebanese nationals
+10199 2026-12-09  3     1    5  TG: ليبانون نيوز | [MACRO INFO] Ισραηλινά μη επανδρωμένα αεροσκάφη έριξαν εκρηκτικά δοχεί
+10193 2026-12-09  7     2    7  TG: ليبانون نيوز | [BORDER INFO] Όχημα της Χεζμπολάχ στον αυτοκινητόδρομο Άσαντ στο Λίβαν
+10177 2026-12-09  4     5    2  www.turkishminut | Armenia expects Turkey border to reopen as US-backed transport project
+10168 2026-12-08  6    10    1  TG: تلفزيون سوري | [BORDER INFO] Αναφορά στην πτώση του καθεστώτος Άσαντ στη Συρία στις 8
+10167 2026-12-08  6     8    2  TG: North Press  | [BORDER INFO] Η Ύπατη Αρμοστεία του ΟΗΕ για τους Πρόσφυγες ανακοινώνει
+10166 2026-12-08  4     1    5  TG: ليبانون نيوز | [MACRO INFO] Καταγράφονται τοπικές κινητοποιήσεις και προσπάθειες αποκ
+10165 2026-12-08  7     3    5  TG: ليبانون نيوز | [BORDER INFO] Ισραηλινός βομβαρδισμός σημειώθηκε στην περιοχή Καντάρα 
+10152 2026-12-08  8     6    7  www.turkishminut | Yazidi boy found dead after migrant boat sank on Turkey-Greece border:
+10142 2026-12-07  6     6    6  TG: Middle East  | [BORDER INFO] Κλείσιμο οδικών αρμοδιαιτήσεων και αποκλεισμός δρόμων σε
+10140 2026-12-07  6     8    2  TG: تلفزيون سوري | [BORDER INFO] Ανακοίνωση για την πτώση του καθεστώτος Άσαντ στη Συρία 
+10138 2026-12-07  6     9    1  TG: SANA English | [BORDER INFO] Αναφέρεται στην πτώση του καθεστώτος και την απελευθέρωσ
+10129 2026-12-07  3     1    5  TG: ليبانون نيوز | [MACRO INFO] Έκρηξη ισραηλινού μη επανδρωμένου αεροσκάφους σε οροφή κα
+10121 2026-12-07  2     2    1  www.turkishminut | Azerbaijan charges 16 over gold smuggling from Turkey
+10106 2026-12-06  6     9    8  TG: تلفزيون سوري | [BORDER INFO] Οι στρατιωτικές εξελίξεις και η πρόοδος των φατράσεων πρ  <-- ALERT
+10102 2026-12-06  3     3    3  TG: SANA English | [MACRO INFO] Ο Πάπας απηύθυνε έκκληση για επείγουσα ανθρωπιστική αντίδ
+10085 2026-12-06  5     5    3  egyptianstreets. | Egypt Opens New Relief Camp and Relocates Flood-Hit Gazan Families as 
+10081 2026-12-06  1     1    2  www.evrensel.net | Kıbrıs’ta oy sayımına başlandı
+10076 2026-12-05  4     1    3  TG: وكالة ستيب ا | [MACRO INFO] Η Κεντρική Διοίκηση των ΗΠΑ ανακοίνωσε την καταστροφή ιρα
+10075 2026-12-05  4     1    1  TG: وكالة ستيب ا | [MACRO INFO] Ο Τραμπ επιβεβαίωσε την ασφάλεια πιλότου μαχητικού αεροσκ
+10074 2026-12-05  4     1    3  TG: وكالة ستيب ا | [MACRO INFO] O Φρουρός της Επανάστασης του Ιράν ανακοίνωσε την κατάληψ
+10072 2026-12-05  3     1    3  TG: وكالة ستيب ا | [MACRO INFO] Ο συνασπισμός ζητά την εκκένωση σταθμού πετρελαίου στη Σα
+10069 2026-12-05  6     8    3  TG: تلفزيون سوري | [BORDER INFO] Αναφορές από συριακά μέσα για το χρονοδιάγραμμα διαφυγής
+10065 2026-12-05  4     1    1  TG: NORTH PRESS  | [MACRO INFO] Πτώση αμερικανικού μαχητικού αεροσκάφους F-16 κοντά στα Σ
+10060 2026-12-05  3     2    5  TG: North Press  | [MACRO INFO] Η Συρία και το Ισραήλ αντάλλαξαν κατηγορίες στον ΟΗΕ μετά
+10059 2026-12-05  6     8    7  TG: North Press  | [BORDER INFO] Η Ευρωπαϊκή Ένωση αναθεωρεί τις οδηγίες για το άσυλο στη
+10040 2026-12-04  7     3    5  TG: NORTH PRESS  | [BORDER INFO] Ισραηλινό πυροβολικό στοχεύει την περιοχή Χαντάθα στο νό
+ 9999 2026-12-03  6     4    6  TG: North Press  | [BORDER INFO] Η Ευρωπαϊκή Ένωση διαθέτει 175 εκατομμύρια ευρώ σε ανθρω
+ 9994 2026-12-03  7     3    5  TG: ليبانون نيوز | [BORDER INFO] Αναφορά σε γεγονότα και εξελίξεις στην περιοχή της Βηρυτ
+ 9993 2026-12-03  4     1    3  TG: ليبانون نيوز | [MACRO INFO] Αναφορά για εκρήξεις στα Στενά του Ορμούζ, χωρίς επιχειρη
+ 9985 2026-12-03  2     1    1  www.turkishminut | RSF urges Turkey to free journalists and reverse media takeovers
+ 9981 2026-12-03  2     2    3  www.turkishminut | Haftar’s forces to use Turkish-built patrol vessels in Libya
+ 9974 2026-12-03  3     4    5  bianet.org       | Turkey’s inflation stands at 30% in November as essential expenses ris
+ 9964 2026-12-02  3     1    3  TG: NORTH PRESS  | [MACRO INFO] Η Γενική Αρχή Λιμένων και Τελωνείων ανακοίνωσε την αποτρο
+ 9941 2026-12-02  2     6    3  bianet.org       | Will Turkey finally get F-35s a decade after it turned to Russia for a
+ 9939 2026-12-01  7     1    5  TG: ليبانون نيوز | [BORDER INFO] Ισραηλινή αεροπορική επιδρομή στόχευσε την πόλη Καφαρτιμ
+ 9929 2026-12-01  7     2    8  TG: Lebanese New | [BORDER INFO] Οι δυνάμεις ασφαλείας του Λιβάνου βρίσκονται σε υψηλή επ  <-- ALERT
+ 9926 2026-12-01  8     1    6  TG: Lebanese New | [BORDER INFO] Μια αποστολή όπλων της Χεζμπολάχ μεταφέρθηκε από την Κοι
+
+  Μέσος όρος: παλιό 3.6 | νέο 3.9
+  Alerts (>=8): παλιό 8 | νέο 2  (σε 40 ειδήσεις)
+  Score 7:      παλιό 0 | νέο 3
+
+ΤΕΛΟΣ — δεν γράφτηκε τίποτα στη βάση.
