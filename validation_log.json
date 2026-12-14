@@ -8542,5 +8542,53 @@
     },
     "actual_arrivals": null,
     "notes": ""
+  },
+  {
+    "logged_at": "2026-12-14 21:03",
+    "date": "2026-12-14",
+    "predicted_index": 14.6,
+    "predicted_risk": "MINIMAL",
+    "forecast_7d": [
+      {
+        "date": "2026-12-14",
+        "index": 14.6
+      },
+      {
+        "date": "2026-12-15",
+        "index": 16.6
+      },
+      {
+        "date": "2026-12-16",
+        "index": 16.6
+      },
+      {
+        "date": "2026-12-17",
+        "index": 16.6
+      },
+      {
+        "date": "2026-12-18",
+        "index": 16.6
+      },
+      {
+        "date": "2026-12-19",
+        "index": 18.1
+      },
+      {
+        "date": "2026-12-20",
+        "index": 16.6
+      }
+    ],
+    "components": {
+      "arrivals_anchor": 32.2,
+      "flow_gate": 0.5,
+      "flow_mentions_14d": 0,
+      "transit_bump": 0.0,
+      "transit_mentions_14d": 0,
+      "conflict_modifier": 4.0,
+      "latest_monthly_rate": 314.0,
+      "baseline_monthly": 565
+    },
+    "actual_arrivals": null,
+    "notes": ""
   }
 ]
