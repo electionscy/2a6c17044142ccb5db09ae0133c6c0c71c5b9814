@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-14 21:03",
-  "today_index": 14.6,
+  "generated_at": "2026-12-15 21:03",
+  "today_index": 16.2,
   "today_risk": "MINIMAL",
   "today_risk_color": "#0891b2",
   "forecast": [
     {
-      "date": "2026-12-14",
-      "day": "Κυρ",
-      "index": 14.6,
+      "date": "2026-12-15",
+      "day": "Δευ",
+      "index": 16.2,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
       "confidence": 1.0,
-      "wave_height": 1.6
-    },
-    {
-      "date": "2026-12-15",
-      "day": "Δευ",
-      "index": 16.6,
-      "risk": "MINIMAL",
-      "risk_color": "#0891b2",
-      "confidence": 0.91,
-      "wave_height": 0.92
+      "wave_height": 0.8
     },
     {
       "date": "2026-12-16",
       "day": "Τρι",
-      "index": 16.6,
+      "index": 16.2,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.82,
-      "wave_height": 0.66
+      "confidence": 0.91,
+      "wave_height": 0.76
     },
     {
       "date": "2026-12-17",
       "day": "Τετ",
-      "index": 16.6,
+      "index": 16.2,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.73,
-      "wave_height": 0.9
+      "confidence": 0.82,
+      "wave_height": 0.92
     },
     {
       "date": "2026-12-18",
       "day": "Πεμ",
-      "index": 16.6,
+      "index": 16.2,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.64,
+      "confidence": 0.73,
       "wave_height": 0.58
     },
     {
       "date": "2026-12-19",
       "day": "Παρ",
-      "index": 18.1,
+      "index": 17.7,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
-      "confidence": 0.55,
-      "wave_height": 0.34
+      "confidence": 0.64,
+      "wave_height": 0.26
     },
     {
       "date": "2026-12-20",
       "day": "Σαβ",
-      "index": 16.6,
+      "index": 16.2,
+      "risk": "MINIMAL",
+      "risk_color": "#0891b2",
+      "confidence": 0.55,
+      "wave_height": 0.72
+    },
+    {
+      "date": "2026-12-21",
+      "day": "Κυρ",
+      "index": 16.2,
       "risk": "MINIMAL",
       "risk_color": "#0891b2",
       "confidence": 0.46,
-      "wave_height": 0.82
+      "wave_height": 0.76
     }
   ],
   "components": {
@@ -74,7 +74,7 @@
     "flow_mentions_14d": 0,
     "transit_bump": 0.0,
     "transit_mentions_14d": 0,
-    "conflict_modifier": 4.0,
+    "conflict_modifier": 3.2,
     "latest_monthly_rate": 314.0,
     "baseline_monthly": 565
   },

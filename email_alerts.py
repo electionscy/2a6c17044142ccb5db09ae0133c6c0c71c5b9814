@@ -178,14 +178,17 @@ def send_email(subject, html_body, attachment_path=None, text_body=None):
 # ══════════════════════════════════════════════════════════════════
 # 1. High Alerts (score ≥ 8)
 # ══════════════════════════════════════════════════════════════════
-def check_high_alerts():
-    """Έλεγχος για signals score ≥ 8 που δεν έχουν σταλεί."""
+def check_high_alerts(day=None):
+    """Alert email κάθε βράδυ (v2, 15/12/2026).
+    Με ειδήσεις score ≥ 8 → alert όπως πριν. Χωρίς → οι 5 σημαντικότερες εξελίξεις της ημέρας."""
+    BRIEF_TOP_N = 5
     sent = load_sent_log()
     already_sent = set(sent.get("alert_ids", []))
+    brief_dates = set(sent.get("brief_dates", []))
 
     conn = sqlite3.connect(DB_PATH)
     cursor = conn.cursor()
-    today = now_cy().strftime("%Y-%m-%d")
+    today = day or now_cy().strftime("%Y-%m-%d")
     cursor.execute("""
         SELECT rowid, source, score, summary, link, country, category, date
         FROM signals
@@ -193,20 +196,49 @@ def check_high_alerts():
         ORDER BY score DESC
     """, (ALERT_THRESHOLD, today))
     rows = cursor.fetchall()
-    conn.close()
 
     new_alerts = [(r[0], r[1], r[2], r[3], r[4], r[5], r[6], r[7])
                   for r in rows if r[0] not in already_sent]
 
+    brief = False
     if not new_alerts:
-        print(f"  Κανένα νέο high alert σήμερα ({today}).")
+        if rows:
+            # Υπήρξαν alerts σήμερα αλλά έχουν ήδη σταλεί: δεν ξαναστέλνουμε.
+            conn.close()
+            print(f"  Τα high alerts της {today} έχουν ήδη σταλεί.")
+            return False
+        if today in brief_dates:
+            conn.close()
+            print(f"  Η ενημέρωση εξελίξεων της {today} έχει ήδη σταλεί.")
+            return False
+        cursor.execute("""
+            SELECT rowid, source, score, summary, link, country, category, date
+            FROM signals
+            WHERE date = ?
+            ORDER BY score DESC, rowid DESC
+            LIMIT ?
+        """, (today, BRIEF_TOP_N))
+        new_alerts = cursor.fetchall()
+        brief = True
+    conn.close()
+
+    if not new_alerts:
+        print(f"  Καμία είδηση για τη {today} — δεν στάλθηκε email.")
         return False
 
-    print(f"  Βρέθηκαν {len(new_alerts)} νέα high alerts — αποστολή email...")
+    if brief:
+        print(f"  Κανένα high alert σήμερα — αποστολή {len(new_alerts)} κορυφαίων εξελίξεων...")
+    else:
+        print(f"  Βρέθηκαν {len(new_alerts)} νέα high alerts — αποστολή email...")
 
     rows_html = ""
     for rid, src, score, summ, link, country, cat, date in new_alerts:
-        score_color = "#dc2626" if score >= 9 else "#d97706"
+        if score >= 9:
+            score_color = "#dc2626"
+        elif score >= 6:
+            score_color = "#d97706"
+        else:
+            score_color = "#64748b"
         link_html = (f'<a href="{link}" style="color:#2563eb">Πηγή →</a>'
                      if link and link.startswith("http") else "")
         rows_html += f"""
@@ -222,6 +254,25 @@ def check_high_alerts():
         </div>"""
 
     now_str = now_cy().strftime("%d/%m/%Y %H:%M")
+    if brief:
+        subtitle = "Ημερήσια Ενημέρωση Εξελίξεων"
+        banner = f"""
+      <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;
+                  padding:12px 16px;margin-bottom:16px">
+        <div style="color:#1e3a5f;font-size:13px;font-weight:600">
+          Σήμερα δεν καταγράφηκαν ειδοποιήσεις υψηλής προτεραιότητας (score ≥ {ALERT_THRESHOLD}).
+          Ακολουθούν οι {len(new_alerts)} σημαντικότερες εξελίξεις της ημέρας.</div>
+      </div>"""
+    else:
+        subtitle = "Ειδοποίηση Υψηλής Προτεραιότητας"
+        banner = f"""
+      <div style="background:#fef2f2;border:1px solid #fca5a5;border-radius:8px;
+                  padding:12px 16px;margin-bottom:16px">
+        <div style="color:#991b1b;font-size:13px;font-weight:600">
+          {len(new_alerts)} νέο{'ι' if len(new_alerts)>1 else ''} alert{'s' if len(new_alerts)>1 else ''}
+          score ≥ {ALERT_THRESHOLD} εντοπίστηκε{'αν' if len(new_alerts)>1 else ''} σήμερα</div>
+      </div>"""
+
     html = f"""
     <html><body style="font-family:Arial,sans-serif;background:#f1f5f9;padding:20px;margin:0">
     <div style="max-width:640px;margin:0 auto">
@@ -229,14 +280,8 @@ def check_high_alerts():
                   padding:20px 24px;margin-bottom:20px">
         <div style="color:#fff;font-size:18px;font-weight:700">Migration Intelligence — Cyprus</div>
         <div style="color:rgba(255,255,255,0.7);font-size:12px;margin-top:4px">
-          Ειδοποίηση Υψηλής Προτεραιότητας · {now_str}</div>
-      </div>
-      <div style="background:#fef2f2;border:1px solid #fca5a5;border-radius:8px;
-                  padding:12px 16px;margin-bottom:16px">
-        <div style="color:#991b1b;font-size:13px;font-weight:600">
-          {len(new_alerts)} νέο{'ι' if len(new_alerts)>1 else ''} alert{'s' if len(new_alerts)>1 else ''}
-          score ≥ {ALERT_THRESHOLD} εντοπίστηκε{'αν' if len(new_alerts)>1 else ''} σήμερα</div>
-      </div>
+          {subtitle} · {now_str}</div>
+      </div>{banner}
       {rows_html}
       <div style="text-align:center;padding:16px;font-size:11px;color:#94a3b8">
         Cypronetwork Consultancy Group · OSINT Migration Intelligence Agent<br>
@@ -244,15 +289,21 @@ def check_high_alerts():
       </div>
     </div></body></html>"""
 
-    subject = (f"[Migration Alert] {len(new_alerts)} High-Priority "
-               f"Signal{'s' if len(new_alerts)>1 else ''} — {today}")
+    if brief:
+        d_el = "/".join(reversed(today.split("-")))
+        subject = f"[Migration Alert] Κορυφαίες εξελίξεις ημέρας — {d_el}"
+    else:
+        subject = (f"[Migration Alert] {len(new_alerts)} High-Priority "
+                   f"Signal{'s' if len(new_alerts)>1 else ''} — {today}")
     ok = send_email(subject, html)
     if ok:
-        sent["alert_ids"] = list(already_sent | {r[0] for r in new_alerts})
-        sent["alert_ids"] = sent["alert_ids"][-500:]
+        if brief:
+            sent["brief_dates"] = sorted(brief_dates | {today})[-60:]
+        else:
+            sent["alert_ids"] = list(already_sent | {r[0] for r in new_alerts})
+            sent["alert_ids"] = sent["alert_ids"][-500:]
         save_sent_log(sent)
     return ok
-
 
 # ══════════════════════════════════════════════════════════════════
 # 2. Pressure Index Alert (≥ 50)

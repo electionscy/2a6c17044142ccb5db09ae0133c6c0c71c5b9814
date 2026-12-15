@@ -286,22 +286,44 @@ def scan_rss():
 # GEMINI SCORING
 # ═══════════════════════════════════════════════════════════════════════════
 
-def score_signal(title, summary):
-    """Score signal από 1-10 χρησιμοποιώντας Gemini"""
-    try:
-        prompt = f"""
-        Rate this migration-related signal from 1-10:
-        Title: {title}
-        Summary: {summary}
+def score_signal(title, summary, today=None):
+    """Score 1-10: σημασία για μεταναστευτική πίεση προς την Κύπρο (scoring prompt v2, 11/12/2026)"""
+    import re as _re
+    from datetime import date as _date
+    today = today or _date.today().isoformat()
+    prompt = f"""You are an intelligence analyst for the Deputy Ministry of Migration and International Protection of the Republic of Cyprus.
+Score how important this news item is for anticipating irregular migration pressure on the Republic of Cyprus in the coming days or weeks.
 
-        Scoring: 1-3 (low impact), 4-6 (medium), 7-10 (high impact)
-        Reply with ONLY a number.
-        """
+Main routes to Cyprus: boats from Lebanon (Tripoli, Akkar) and the Syrian coast (Tartus, Latakia, Arwad); from Turkey to the areas of Cyprus not under government control and then across the Green Line (the main route today); smaller flows from Turkey's southern coast (Mersin, Tasucu, Anamur), Egypt and eastern Libya.
+
+Scale:
+9-10  Direct, concrete event involving Cyprus or its routes: boat departures, interceptions, arrivals or shipwrecks linked to Cyprus; smuggling networks targeting Cyprus; large Green Line crossings; mass evacuation orders or sudden displacement of large populations in Lebanon or on the Syrian coast; a decision that directly changes the Cyprus route (Cyprus/EU agreements with Lebanon or Syria, border or asylum measures by Cyprus).
+7-8   Strong driver in a source or transit country: large-scale displacement in Lebanon or Syria; opening or closing of Syria-Lebanon or Turkey-Syria border crossings; EU or Cyprus asylum policy changes affecting Syrians; large-scale deportations or forced returns of Syrians from Lebanon or Turkey; migrant boat departures or interceptions elsewhere in the Eastern Mediterranean (Lebanon, Syria, Turkey's southern coast, eastern Libya, Egypt); student-visa or air-route patterns into the north of Cyprus.
+5-6   Relevant context: security incidents or military strikes in Lebanon or Syria without reported displacement; humanitarian conditions; UNHCR/IOM figures on refugees or returns; economic shocks that plausibly push emigration.
+3-4   General regional politics or conflict with no link to population movement.
+1-2   Unrelated: business, culture, sports, domestic politics, individual court or human-rights cases unrelated to migration, or a mere mention of Cyprus without migration content.
+
+Rules:
+- Today is {today}. Score only NEW developments. Anniversaries, commemorations, retrospectives, timelines of past events and historical background score 1-4, however dramatic the events they describe (example: posts marking the anniversary of the fall of the Assad regime in December 2024 are retrospective, not new events).
+- Ignore labels or tags in the text such as [BORDER INFO] or [MACRO INFO]; judge only the content.
+- Decisions by the EU or the EU Agency for Asylum (EUAA) on asylum for Syrians, or on returns to Syria, score at least 8: Cyprus applies them directly.
+- Use the full scale. Do not default to the middle. Judge relevance to Cyprus, not general newsworthiness.
+
+Title: {title}
+Summary: {summary}
+
+Reply with ONLY the integer score (1-10)."""
+    try:
         response = gemini_model.generate_content(prompt)
-        score_text = response.text.strip()
-        return int(''.join(filter(str.isdigit, score_text[:2]))) or 5
-    except:
+        text = response.text.strip()
+    except Exception as e:
+        print(f"❌ Error: {e}")
         return 5
+    m = _re.search(r"\b(10|[1-9])\b", text)
+    if not m:
+        print(f"  [SCORE-PARSE] μη αναγνώσιμη απάντηση: {text[:40]!r} -> 5")
+        return 5
+    return int(m.group(1))
 
 # ═══════════════════════════════════════════════════════════════════════════
 # EXPORT & REPORT
