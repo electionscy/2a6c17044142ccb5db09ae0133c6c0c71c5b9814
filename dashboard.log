@@ -617,3 +617,11 @@
 2026-12-15 19:03:19,227 | INFO | Email '[Migration Alert] Κορυφαίες εξελίξεις ημέρας — 15/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
 2026-12-15 19:03:19,241 | INFO | Attached: OSINT_Report_2026-12-15.pdf
 2026-12-15 19:03:21,695 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 15/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
+2026-12-15 23:09:22,521 | INFO | DB load OK: 6576 records
+2026-12-15 23:09:40,227 | WARNING | DTM API failed: No secrets found. Valid paths for a secrets.toml file or secret directories are: /home/agent/.streamlit/secrets.toml, /home/agent/migration_agent/.streamlit/secrets.toml
+2026-12-15 23:11:17,930 | INFO | RATING | user=lkaoullas signal=10419 rating=5
+2026-12-15 23:11:54,889 | INFO | RATING | user=lkaoullas signal=8736 rating=5
+2026-12-15 23:11:58,871 | INFO | RATING | user=lkaoullas signal=3885 rating=5
+2026-12-16 19:04:10,300 | INFO | Email '[Migration Alert] Κορυφαίες εξελίξεις ημέρας — 16/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
+2026-12-16 19:04:10,326 | INFO | Attached: OSINT_Report_2026-12-16.pdf
+2026-12-16 19:04:12,768 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 16/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
