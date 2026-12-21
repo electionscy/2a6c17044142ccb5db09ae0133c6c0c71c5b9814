@@ -654,3 +654,23 @@
 2026-12-20 19:03:05,660 | INFO | Email '[Migration Alert] 1 High-Priority Signal — 2026-12-20' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
 2026-12-20 19:03:05,685 | INFO | Attached: OSINT_Report_2026-12-20.pdf
 2026-12-20 19:03:08,151 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 20/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
+2026-12-21 06:50:52,848 | INFO | DB load OK: 6757 records
+2026-12-21 06:51:01,631 | WARNING | DTM API failed: No secrets found. Valid paths for a secrets.toml file or secret directories are: /home/agent/.streamlit/secrets.toml, /home/agent/migration_agent/.streamlit/secrets.toml
+2026-12-21 06:51:08,067 | INFO | RATING | user=crousos signal=10596 rating=5
+2026-12-21 06:51:16,969 | INFO | RATING | user=crousos signal=10605 rating=3
+2026-12-21 06:51:22,505 | INFO | RATING | user=crousos signal=10606 rating=3
+2026-12-21 06:51:40,418 | INFO | RATING | user=crousos signal=10519 rating=4
+2026-12-21 06:51:46,538 | INFO | RATING | user=crousos signal=10542 rating=2
+2026-12-21 06:51:59,613 | INFO | RATING | user=crousos signal=10321 rating=2
+2026-12-21 06:52:14,117 | INFO | RATING | user=crousos signal=10586 rating=4
+2026-12-21 06:52:19,052 | INFO | RATING | user=crousos signal=10554 rating=4
+2026-12-21 06:52:23,454 | INFO | RATING | user=crousos signal=10563 rating=4
+2026-12-21 06:52:27,136 | INFO | RATING | user=crousos signal=10564 rating=4
+2026-12-21 06:52:31,623 | INFO | RATING | user=crousos signal=10565 rating=2
+2026-12-21 06:52:40,847 | INFO | RATING | user=crousos signal=10348 rating=1
+2026-12-21 06:52:46,781 | INFO | RATING | user=crousos signal=10337 rating=3
+2026-12-21 06:52:52,031 | INFO | RATING | user=crousos signal=10341 rating=3
+2026-12-21 12:10:11,821 | INFO | DB load OK: 6757 records
+2026-12-21 19:03:32,697 | INFO | Email '[Migration Alert] Κορυφαίες εξελίξεις ημέρας — 21/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
+2026-12-21 19:03:32,723 | INFO | Attached: OSINT_Report_2026-12-21.pdf
+2026-12-21 19:03:35,172 | INFO | Email 'Ημερήσια Αναφορά Μεταναστευτικής Πίεσης — 21/12/2026' → ΟΛΟΙ οι 8 παραλήπτες δέχτηκαν
