@@ -1,0 +1,26 @@
+Φόρτωση συναρτήσεων συστήματος (score_signal, extract_entities)...
+/home/agent/migration_agent/migration_agent_full.py:29: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+Loading embedding model...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10815.81it/s]
+RSS feeds total: 22 | keywords: 72
+✅ Gemini απαντά (probe score=9)
+Σήματα προς επαναβαθμολόγηση: 5 (2026-12-28 → 2026-12-28, μόνο score=5)
+💾 Backup: migration_data.db.bak_rescore_20261230_070008
+  [10902] 2026-12-28 www.turkishminute.com  5→5 =  Economic Migration→Economic Migration  Τουρκία  | Economic confidence in Turkey falls to 27-month low
+  [10911] 2026-12-28 egyptianstreets.com    5→5 =  Policy Change→Policy Change  Συρία  | Egypt’s Foreign Minister Visits Syria for First Time Since A
+  [10913] 2026-12-28 feeds.bbci.co.uk       5→5 =  Humanitarian→Other  Λίβανος  | الجيش اللبناني يقول إنّ انفجارات الضاحية الجنوبية ناجمة عن ح
+  [10914] 2026-12-28 www.al-monitor.com     5→5 =  Humanitarian→Humanitarian  Λίβανος  | Israel military denies strikes that caused large fire near B
+  [10916] 2026-12-28 www.al-monitor.com     5→5 =  Other→Other  Λίβανος  | Lebanon army says fire triggered south Beirut blasts, lookin
+
+✅ Ενημερώθηκαν 5 σήματα. ↑0 ↓0 =5
+Νέα εικόνα ανά ημέρα (count, alerts≥8, avg):
+   ('2026-12-28', 17, 0, 2.6)

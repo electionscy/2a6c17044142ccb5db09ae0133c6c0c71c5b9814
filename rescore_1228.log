@@ -1,0 +1,35 @@
+Φόρτωση συναρτήσεων συστήματος (score_signal, extract_entities)...
+/home/agent/migration_agent/migration_agent_full.py:29: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+Loading embedding model...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14248.56it/s]
+RSS feeds total: 22 | keywords: 72
+✅ Gemini απαντά (probe score=9)
+Σήματα προς επαναβαθμολόγηση: 17 (2026-12-28 → 2026-12-28, μόνο score=5)
+  [10900] 2026-12-28 www.turkishminute.com  5→3 ↓  Other→Other  Κύπρος  | UN denies its helicopter violated northern Cyprus airspace a
+  [10901] 2026-12-28 www.turkishminute.com  5→2 ↓  Humanitarian→Humanitarian  Turkey  | Turkey’s failure to implement European court rulings has all
+  [10902] 2026-12-28 www.turkishminute.com  5→5 =  Economic Migration→Economic Migration  Τουρκία  | Economic confidence in Turkey falls to 27-month low
+  [10903] 2026-12-28 www.turkishminute.com  5→3 ↓  Other→Policy Change  Turkey  | Turkey put Hamas chief under protection over fears of Israel
+  [10904] 2026-12-28 www.turkishminute.com  5→2 ↓  Other→Other  Turkey  | Russia begins startup of Turkey’s first nuclear power plant,
+  [10905] 2026-12-28 www.turkishminute.com  5→1 ↓  Humanitarian→Humanitarian  Τουρκία  | 15 years on, families still seek justice for Turkey’s Robosk
+  [10906] 2026-12-28 www.turkishminute.com  5→1 ↓  Policy Change→Policy Change  Turkey  | Turkey calls US strikes on Cuba ‘unacceptable’
+  [10907] 2026-12-28 www.turkishminute.com  5→1 ↓  Policy Change→Policy Change  Τουρκία  | Turkish opposition urges action over China’s Uyghur language
+  [10908] 2026-12-28 www.turkishminute.com  5→1 ↓  Other→Other  Turkey  | Turkey’s ex-defense minister questioned over alleged links t
+  [10909] 2026-12-28 www.turkishminute.com  5→3 ↓  Border Crisis→Border Crisis  Σουδάν  | Turkey, five others warn Sudan war could spread
+  [10910] 2026-12-28 egyptianstreets.com    5→1 ↓  Humanitarian→Humanitarian  Αίγυπτος  | Egypt Allocates EGP 2.5 Billion to Prosthetics Complex
+  [10911] 2026-12-28 egyptianstreets.com    5→5 =  Policy Change→Policy Change  Συρία  | Egypt’s Foreign Minister Visits Syria for First Time Since A
+  [10912] 2026-12-28 egyptianstreets.com    5→3 ↓  Border Crisis→Border Crisis  Αίγυπτος  | Egypt Accuses Ethiopia of Deceiving Sudan as Six Nations War
+  [10913] 2026-12-28 feeds.bbci.co.uk       5→5 =  Other→Other  Λίβανος  | الجيش اللبناني يقول إنّ انفجارات الضاحية الجنوبية ناجمة عن ح
+  [10914] 2026-12-28 www.al-monitor.com     5→5 =  Other→Humanitarian  Λίβανος  | Israel military denies strikes that caused large fire near B
+  [10915] 2026-12-28 www.al-monitor.com     5→1 ↓  Other→Other  Τουρκία  | Russia's Rosatom prepares Turkey's first nuclear reactor for
+  [10916] 2026-12-28 www.al-monitor.com     5→3 ↓  Other→Other  Lebanon  | Lebanon army says fire triggered south Beirut blasts, lookin
+
+(dry-run) Θα άλλαζαν 17 σήματα: ↑0 ↓13 =4. Τρέξε με --apply για εφαρμογή.
